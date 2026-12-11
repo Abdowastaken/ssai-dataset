@@ -1,0 +1,1001 @@
+idClient,nom,adresse,segment,actif,idResponsableCommercial
+eeb4256d-80a7-561b-b8e1-4566bc086bf0,SARL Hajji Distribution Safi,"50 Rue Al Boustane, quartier Médina, Safi",REVENDEUR,False,b20773cd-3a3b-549c-b54c-8f6163a24407
+f84dd155-7157-50a8-be47-55b869c6146f,SNC El Khattabi Épicerie Fès,,PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+d3135d24-14a9-5c21-97dc-0e37a36da010,SA Daoudi Boulangerie Casablanca,"250 Résidence Zerktouni, quartier Bourgogne, Casablanca",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+65eaceeb-e214-59f6-94ca-09b4ae4c7712,SARL AU Benjelloun Textile Rabat,"344 Lot Al Boustane, quartier Aïn Sebaâ, Rabat",PME,True,438846f4-c485-546c-814c-db170e897112
+a3531482-fa0e-529c-9587-cbd1c85aa9bc,Douaa Kettani,"311 Lot Ibn Sina, quartier Sidi Ghanem, Casablanca",PARTICULIER,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+a0cb8939-04f2-53ce-b638-28ca713291ff,Auto-entrepreneur Tazi Pharmacie Casablanca,"388 Résidence Des Écoles, quartier Bourgogne, Casablanca",REVENDEUR,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+78a25d7a-cff7-5f2c-bdba-aac98b7ef1b4,SARL Ait Taleb Négoce Casablanca,"114 Allée Al Amal, quartier Bettana, Casablanca",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+1273898b-9448-5a62-b194-678b0ae80515,SA Lahlou Épicerie Meknès,"35 Lot Al Boustane, quartier Médina, Meknès",PME,False,207731dd-0852-5d7b-a189-fe311f1da192
+ace63426-ddea-5931-b15a-0b93acbbfa1b,SNC Guerraoui Négoce Salé,"23 Allée Hassan II, quartier Aïn Sebaâ, Salé",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+e6f45aef-6620-51a4-a6e1-a8dabfddc903,Amina Ouazzani,"291 Lot Mohammed V, quartier Sidi Ghanem, Tanger",PARTICULIER,True,438846f4-c485-546c-814c-db170e897112
+31841c34-4621-5137-a0a3-4f153a0071b0,Auto-entrepreneur Alaoui Grossiste Rabat,"223 Allée Al Amal, quartier Bourgogne, Rabat",REVENDEUR,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+9790bb50-adde-5a64-8fe8-7201efd5be5d,SA Sbai Négoce Fès,"164 Avenue Anfa, quartier Médina, Fès",REVENDEUR,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+06cfc5e9-c4f8-5c5a-9b1d-dcd5ae0d736c,Said Lamrani,"24 Résidence Oued Sebou, quartier Hay Hassani, Meknès",PARTICULIER,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+bd7e3123-4ba2-569a-ae6e-c56ec3928ca5,SARL Sefrioui Distribution Kénitra,"459 Allée Ibn Sina, quartier Tabriquet, Kénitra",GRAND_COMPTE,True,207731dd-0852-5d7b-a189-fe311f1da192
+db32a923-f5aa-5739-bb97-0f272201d93d,SNC Bouazza Épicerie Marrakech,"23 Lot Al Massira, quartier Médina, Marrakech",REVENDEUR,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+e2425e07-7962-583e-bc94-e06694adc25c,SARL Ouali Hôtellerie Meknès,"310 Rue Ibn Battouta, quartier Aïn Sebaâ, Meknès",PME,True,438846f4-c485-546c-814c-db170e897112
+a6066e03-5e02-56e3-b0b9-a490fc00b6d3,SNC Lahlou Distribution Tanger,"450 Boulevard Anfa, quartier Oulfa, Tanger",GRAND_COMPTE,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+fe4d7d21-ed85-550a-bf75-f0862c78178c,SARL El Khattabi Quincaillerie Tanger,"461 Boulevard Moulay Ismail, quartier Sidi Ghanem, Tanger",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+80ec7b6b-3187-529b-a6c9-b77c01b7bf05,SNC Bouhlal Quincaillerie Oujda,"442 Lot Des Palmiers, quartier Tabriquet, Oujda",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+5ed1b9d1-a350-58ff-b45c-5ab226cb3fe5,Amine Daoudi,"472 Allée Oued Sebou, quartier Narjiss, Rabat",PARTICULIER,True,207731dd-0852-5d7b-a189-fe311f1da192
+552c0762-848c-5fc6-afd6-09dfc6bb5ae9,SNC Ziani Électricité Rabat,"424 Allée Zerktouni, quartier Tabriquet, Rabat",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+5a75996e-04fb-5328-a74a-ff2aea2c3d5e,Imane El Idrissi,"128 Avenue Des Palmiers, quartier Oulfa, Casablanca",PARTICULIER,True,438846f4-c485-546c-814c-db170e897112
+b8365a48-58d1-5553-91fe-1b31c9391d30,Auto-entrepreneur El Idrissi Grossiste Tanger,"117 Résidence Ibn Sina, quartier Bourgogne, Tanger",REVENDEUR,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+50b436b8-8d60-53f7-b654-0a79f5371e72,SARL Bennani Boutique Marrakech,"374 Allée Zerktouni, quartier Bourgogne, Marrakech",REVENDEUR,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+9252df64-6221-5a06-b51d-97a0d2290351,Youssef Bouhaddou,"447 Allée Des Orangers, quartier Oulfa, Fès",PARTICULIER,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+4cb94cf3-f4da-53e6-95d5-520628d3c3ef,SARL AU Bennis Café Rabat,"251 Allée Al Boustane, quartier Oulfa, Rabat",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+52e8aced-9c9b-55a1-ba3a-2d7f058de431,SNC Lazrak Textile Casablanca,"427 Boulevard Oued Sebou, quartier Hay Hassani, Casablanca",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+3439ae3a-bb22-56c8-bac3-771c4dcc387b,Auto-entrepreneur Sefrioui Hôtellerie Oujda,"141 Allée Al Boustane, quartier Maârif, Oujda",PME,False,438846f4-c485-546c-814c-db170e897112
+99472028-bdf4-552e-a03f-95072117d93c,SNC El Khattabi Grossiste Casablanca,"418 Avenue Moulay Ismail, quartier Sidi Ghanem, Casablanca",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+e2ebad13-7687-58a5-abbf-cd9d66bb86ee,Chaimae Naciri,"300 Résidence Al Massira, quartier Narjiss, Safi",PARTICULIER,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+0b10b65b-b167-52c2-88de-64822ce3fd1c,SARL Ait Taleb Textile Casablanca,"186 Lot Des Palmiers, quartier Aïn Sebaâ, Casablanca",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+5b15566c-a3e0-5e56-bb84-1102dfa32062,SA Mansouri Supérette Marrakech,"92 Allée Al Boustane, quartier Maârif, Marrakech",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+9f647feb-c8aa-5fff-967d-64a8aa707dc3,SA Sefrioui Hôtellerie Tanger,,PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+7e50c2e0-9c50-57a6-b9d4-59d0163d57d3,SARL AU Guerraoui Grossiste Meknès,"447 Rue Hassan II, quartier Hay Hassani, Meknès",PME,True,438846f4-c485-546c-814c-db170e897112
+f97234fc-47ef-5a9b-9108-285c6669bf91,SARL AU Sefrioui Plomberie Casablanca,"121 Allée Moulay Ismail, quartier Sidi Ghanem, Casablanca",REVENDEUR,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+90b43443-5065-5700-9085-8be7d00cf9e9,Auto-entrepreneur Belghiti Négoce Tétouan,"416 Lot Anfa, quartier Bourgogne, Tétouan",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+ec028145-67b9-5af8-83cb-c7bbb77d339b,Auto-entrepreneur Bakkali Négoce Tanger,"249 Lot Al Qods, quartier Sidi Ghanem, Tanger",REVENDEUR,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+45280e7f-32a5-5861-8caa-b69b6fb39008,SA Zniber Pâtisserie Marrakech,"247 Allée Mohammed V, quartier Beausejour, Marrakech",REVENDEUR,True,207731dd-0852-5d7b-a189-fe311f1da192
+5ecd3920-b022-5693-ba8c-ef4b9b90b24e,SA Cherkaoui Café Tanger,"359 Boulevard Al Boustane, quartier Guéliz, Tanger",REVENDEUR,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+43c7053f-b5ce-5169-b5b9-2d11c34b3b2c,SA Boukhris Restauration Casablanca,"122 Rue Al Amal, quartier Beausejour, Casablanca",PME,True,438846f4-c485-546c-814c-db170e897112
+b848cb30-f594-50fa-af04-7ca8f0a63180,SA Guerraoui Épicerie Tanger,"440 Résidence Al Amal, quartier Maârif, Tanger",REVENDEUR,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+b1e6b993-183a-58a1-b8de-b29a4d7e9c79,Auto-entrepreneur Zniber Informatique Casablanca,"359 Avenue Al Boustane, quartier Narjiss, Casablanca",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+1cd2c30e-54a9-593e-96ad-3175e0d83619,SNC Hajji Épicerie Casablanca,"253 Rue Anfa, quartier Maârif, Casablanca",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+87f4d485-326e-554f-9055-1d2031352d69,SA Errahmani Informatique Fès,"245 Résidence Anfa, quartier Narjiss, Fès",REVENDEUR,True,207731dd-0852-5d7b-a189-fe311f1da192
+3baeafee-01a7-5b5e-b104-3e860a62806c,Auto-entrepreneur Mansouri Boulangerie Tanger,"444 Boulevard Al Amal, quartier Gauthier, Tanger",REVENDEUR,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+deadd4f6-e3b9-5256-9407-931cdda862b5,SARL AU Daoudi Négoce Casablanca,"130 Allée Hassan II, quartier Hay Hassani, Casablanca",PME,True,438846f4-c485-546c-814c-db170e897112
+22b6ea10-84ba-5f0f-8d4e-9bf1f27261d3,Karim Kabbaj,"472 Résidence Al Boustane, quartier Maârif, Casablanca",PARTICULIER,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+784b1b3d-3ad6-54be-b5f0-e25e9a512e65,SARL AU Bakkali Électricité Casablanca,"128 Avenue Zerktouni, quartier Gauthier, Casablanca",GRAND_COMPTE,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+591a6522-91aa-50c2-b292-12c3c4bdd194,SNC Moutawakil Boutique Casablanca,"240 Allée Mohammed V, quartier Gauthier, Casablanca",REVENDEUR,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+c02feb81-d576-53b6-9409-e59372f76683,Amina Naciri,"126 Résidence Des Orangers, quartier Médina, Marrakech",PARTICULIER,True,207731dd-0852-5d7b-a189-fe311f1da192
+3f47e292-fcce-5cde-a466-a05ca5f7e419,SARL Benslimane Distribution Casablanca,"10 Avenue Zerktouni, quartier Gauthier, Casablanca",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+b6b2246a-aa3d-5392-95dc-52e32420270c,Hamza Mekouar,"48 Résidence Des Palmiers, quartier Narjiss, Kénitra",PARTICULIER,True,438846f4-c485-546c-814c-db170e897112
+5a353c64-4322-55aa-87b1-e97607eecd5b,SARL AU Lamrani Quincaillerie Casablanca,"157 Avenue Zerktouni, quartier Beausejour, Casablanca",REVENDEUR,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+005dbf76-a5ec-52c9-a560-be2315a6adf3,SA Zniber Hôtellerie Casablanca,"470 Résidence Ibn Sina, quartier Hay Hassani, Casablanca",REVENDEUR,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+09eefd27-f640-55ab-b342-b893d18faf5f,SARL Berrada Garage Kénitra,"473 Boulevard Al Massira, quartier Gauthier, Kénitra",REVENDEUR,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+44b26668-7012-59f0-86d0-7300129fd909,SA Rami Distribution Casablanca,"152 Résidence Ibn Battouta, quartier Sidi Maârouf, Casablanca",REVENDEUR,True,207731dd-0852-5d7b-a189-fe311f1da192
+b9ce485c-b893-59e0-83bd-429c6439163a,SA Zeroual Plomberie Rabat,"147 Boulevard Zerktouni, quartier Sidi Maârouf, Rabat",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+e38681f7-0d16-56e4-b239-18ca9f9c33e9,SARL Sqalli Pâtisserie El Jadida,,REVENDEUR,True,438846f4-c485-546c-814c-db170e897112
+c5a182d8-aa17-546a-9650-ed155464a559,SA El Amrani Quincaillerie El Jadida,"69 Rue Al Qods, quartier Bourgogne, El Jadida",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+9a56a65f-6f3d-5708-9eb5-8fb3fb7babd7,Hafida Sbai,"423 Lot Anfa, quartier Narjiss, Salé",PARTICULIER,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+bf3b1050-b56d-5e58-95af-0c364d286974,SARL Bennis Textile Casablanca,"8 Lot Hassan II, quartier Bettana, Casablanca",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+3f6c266b-f557-5338-a918-1e8d2f24e0ca,Auto-entrepreneur Alaoui Textile Marrakech,"294 Avenue Al Qods, quartier Beausejour, Marrakech",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+41063e6e-8f54-5cc3-935b-40c479fd2768,Naoual Moutawakil,"190 Boulevard Al Boustane, quartier Hay Hassani, Nador",PARTICULIER,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+c5eda397-9054-583a-b12f-35f1c5895c75,SNC Bouazza Épicerie El Jadida,"192 Rue Ibn Sina, quartier Narjiss, El Jadida",PME,True,438846f4-c485-546c-814c-db170e897112
+35c40760-3d88-596d-9274-40edc24c5905,SNC Lahlou Boulangerie Casablanca,"122 Résidence Al Qods, quartier Sidi Ghanem, Casablanca",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+b206316f-8ddb-5c78-9de1-0e6675dc38c6,SARL AU Berrada Supérette Rabat,"450 Allée Oued Sebou, quartier Sidi Ghanem, Rabat",REVENDEUR,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+f4831b1d-b342-5122-b56a-5ea903244c74,SNC Ouali Hôtellerie Casablanca,"102 Avenue Hassan II, quartier Sidi Maârouf, Casablanca",PME,False,b20773cd-3a3b-549c-b54c-8f6163a24407
+ee44b2a6-461d-59d7-9723-7ac26c3b279a,SARL Ouazzani Boulangerie Casablanca,"186 Boulevard Oued Sebou, quartier Oulfa, Casablanca",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+6a396bdb-ec74-5fe4-9e15-56046431faa3,Auto-entrepreneur Kettani Électricité Salé,"238 Lot Ibn Battouta, quartier Tabriquet, Salé",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+f74ed828-174b-50b2-a26a-3baa93ff113c,SARL Sqalli Menuiserie Casablanca,"296 Boulevard Ibn Sina, quartier Bourgogne, Casablanca",PME,True,438846f4-c485-546c-814c-db170e897112
+d1f73efb-295b-5b8f-b63e-348393f189e9,SA El Idrissi Boulangerie Casablanca,"375 Rue Al Boustane, quartier Bourgogne, Casablanca",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+92d948cc-fdbd-583a-87ba-42c878df4cb5,SARL AU Bouhaddou Café Casablanca,"397 Allée Al Boustane, quartier Maârif, Casablanca",GRAND_COMPTE,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+f4c360d2-f39c-5e89-a6e1-4542c038389d,SARL AU Hassouni Garage Tanger,"172 Rue Des Palmiers, quartier Bettana, Tanger",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+ee88a12b-d221-5386-9a21-a5a7e82fff8b,SNC Kabbaj Négoce Casablanca,"76 Boulevard Zerktouni, quartier Sidi Maârouf, Casablanca",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+c45954f3-9ad6-5f81-a4b1-6e37ffae179b,SARL Benali Grossiste Rabat,"270 Allée Oued Sebou, quartier Tabriquet, Rabat",GRAND_COMPTE,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+7eec24c2-8146-5036-b715-609f81247a2f,SA Kabbaj Hôtellerie Casablanca,"373 Lot Al Amal, quartier Médina, Casablanca",REVENDEUR,True,438846f4-c485-546c-814c-db170e897112
+701549a7-cd22-5972-979a-a0ed6de0c9bf,SARL El Amrani Électricité El Jadida,"213 Lot Ibn Battouta, quartier Hay Hassani, El Jadida",REVENDEUR,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+2550a445-a83e-5398-b25a-271691926dd4,Auto-entrepreneur El Idrissi Hôtellerie Casablanca,"366 Boulevard Des Écoles, quartier Maârif, Casablanca",GRAND_COMPTE,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+781cc2a4-c695-59fd-966d-ad0e29c46f5d,Auto-entrepreneur Lazrak Hôtellerie Tanger,"277 Résidence Des Orangers, quartier Aïn Sebaâ, Tanger",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+42eb3c3a-29b3-541b-a54a-e424cf4566e9,Salima Boukhris,"421 Avenue Al Boustane, quartier Racine, Casablanca",PARTICULIER,True,207731dd-0852-5d7b-a189-fe311f1da192
+2e8df717-1dec-50e9-b40a-6f118989e4ed,SNC Bakkali Électricité Casablanca,"209 Avenue Des Palmiers, quartier Racine, Casablanca",REVENDEUR,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+d86ff43f-29b7-5e82-a71b-15c5318452b3,SARL AU Zeroual Distribution Casablanca,"449 Rue Des Palmiers, quartier Racine, Casablanca",PME,True,438846f4-c485-546c-814c-db170e897112
+d90192bf-ef77-52ad-bab7-dc8d46c5821e,SARL AU El Idrissi Épicerie Casablanca,"222 Lot Al Amal, quartier Sidi Maârouf, Casablanca",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+2c599850-1a89-5c06-b074-70be8c8bd1bb,SA Belghiti Café Casablanca,"130 Lot Al Boustane, quartier Sidi Maârouf, Casablanca",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+e70daab3-f1b4-52b9-bbe7-ab144ed62815,Marouane Lamrani,"162 Lot Des Orangers, quartier Sidi Ghanem, Tanger",PARTICULIER,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+7cf88bf1-739b-591b-9418-4eb680df7d7b,Kenza El Amrani,"380 Résidence Al Amal, quartier Tabriquet, Fès",PARTICULIER,True,207731dd-0852-5d7b-a189-fe311f1da192
+57c75423-2343-5b31-bf2d-34d5ef04a68f,Badr Bennani,"168 Lot Al Qods, quartier Tabriquet, Casablanca",PARTICULIER,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+245e610a-5dc5-55a1-aa5b-2ded78b3376f,SA Belkadi Boutique Rabat,"101 Allée Hassan II, quartier Sidi Ghanem, Rabat",PME,True,438846f4-c485-546c-814c-db170e897112
+c4dcddef-f2c8-51e8-b4d8-bd9dbabda4fb,SA Sbai Supérette Marrakech,"402 Allée Ibn Battouta, quartier Guéliz, Marrakech",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+86482440-495f-596e-bc05-e88035182230,Auto-entrepreneur Moutawakil Commerce Casablanca,"181 Résidence Al Boustane, quartier Narjiss, Casablanca",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+5a9b9ddf-553c-535a-b5ca-425c7c708d48,SA Ziani Textile Rabat,"60 Rue Des Palmiers, quartier Oulfa, Rabat",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+5d16480d-efc7-5d45-a4be-b735eb72b094,Auto-entrepreneur Sekkat Pharmacie Casablanca,"83 Allée Zerktouni, quartier Sidi Ghanem, Casablanca",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+0c7b003a-6c34-5bc5-ab89-7a742d850e89,Auto-entrepreneur Sbai Restauration Casablanca,"30 Boulevard Al Qods, quartier Tabriquet, Casablanca",REVENDEUR,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+48eaef47-a40c-54a3-b45c-ea2052755227,SARL AU Daoudi Garage Tanger,"236 Allée Zerktouni, quartier Maârif, Tanger",PME,True,438846f4-c485-546c-814c-db170e897112
+b6c30fc0-90ac-5e41-a4f1-bdc2bf3f0241,Loubna Bakkali,"125 Allée Mohammed V, quartier Sidi Ghanem, Nador",PARTICULIER,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+5882b765-63a4-5e21-a817-255950d6997a,SARL AU Tazi Boutique Nador,"401 Boulevard Mohammed V, quartier Maârif, Nador",GRAND_COMPTE,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+faf41984-9e5c-59e8-afbe-a20fd7f16e93,Auto-entrepreneur Mansouri Épicerie Béni Mellal,"423 Résidence Des Palmiers, quartier Médina, Béni Mellal",GRAND_COMPTE,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+fd092730-18c5-5223-9fe2-fdac9854095f,Ilyas Benslimane,"214 Avenue Al Boustane, quartier Racine, Rabat",PARTICULIER,True,207731dd-0852-5d7b-a189-fe311f1da192
+cfda5b4b-7c7b-5ae1-acf2-92a738e8569e,SA Bouhaddou Plomberie Casablanca,"180 Boulevard Des Orangers, quartier Gauthier, Casablanca",REVENDEUR,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+3bf87c3a-2f37-5275-a6be-5547ed077b84,SARL Bennis Distribution Casablanca,"477 Avenue Des Écoles, quartier Aïn Sebaâ, Casablanca",PME,True,438846f4-c485-546c-814c-db170e897112
+f8b448e2-c10d-5209-85b1-e36497bbfd11,SARL Boukhris Plomberie Casablanca,"270 Allée Al Qods, quartier Beausejour, Casablanca",REVENDEUR,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+c246568f-3fa3-5a86-91a4-3fe110f2e81f,SNC Sefrioui Négoce Casablanca,"332 Allée Al Massira, quartier Beausejour, Casablanca",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+e997a1cf-7453-50f1-9f2f-64045dcd6e5b,SARL AU Guerraoui Restauration Casablanca,"147 Résidence Des Écoles, quartier Gauthier, Casablanca",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+0625ee64-ba75-592f-bb0c-7b4fe5f4ab2f,SA Kabbaj Distribution Tanger,"122 Lot Moulay Ismail, quartier Tabriquet, Tanger",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+4d529592-1497-5567-9c48-873993bb7910,SNC Benjelloun Pâtisserie Casablanca,"167 Boulevard Ibn Battouta, quartier Maârif, Casablanca",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+af02534e-9222-5745-b704-3f2777aff3ec,SA Cherkaoui Épicerie Casablanca,"420 Allée Des Palmiers, quartier Racine, Casablanca",REVENDEUR,True,438846f4-c485-546c-814c-db170e897112
+9d7aa7df-027c-5d98-ac48-df8ac4e26dbb,SARL AU Fadili Commerce Salé,"23 Rue Ibn Battouta, quartier Sidi Maârouf, Salé",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+3e5a6927-bfd9-52af-af1a-c26f80569e9f,SARL AU El Fassi Pharmacie Rabat,"276 Allée Des Palmiers, quartier Sidi Ghanem, Rabat",REVENDEUR,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+198ae391-da5b-5781-a643-1fa00b2ffce5,SARL Ouazzani Plomberie Oujda,"469 Allée Al Amal, quartier Guéliz, Oujda",REVENDEUR,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+15a9714f-cbbf-54b2-be86-7a6357d503ad,SNC Daoudi Plomberie Casablanca,"437 Lot Ibn Battouta, quartier Tabriquet, Casablanca",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+8f2b53bd-6781-5d0b-9074-1d3be748d66e,SNC Benali Supérette Tanger,"90 Avenue Des Orangers, quartier Hay Hassani, Tanger",GRAND_COMPTE,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+d13100e3-5c46-5cf8-a7bd-da5a4eda4885,SARL AU Bouhaddou Boutique Casablanca,"76 Allée Moulay Ismail, quartier Sidi Maârouf, Casablanca",PME,True,438846f4-c485-546c-814c-db170e897112
+c3c6ce14-8826-5653-87cb-3ea295b42a18,SARL AU Chafik Pâtisserie Tanger,"338 Rue Moulay Ismail, quartier Maârif, Tanger",REVENDEUR,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+e661a869-c285-5446-8e0d-a6fd3432f3a7,SARL AU Lahlou Négoce Casablanca,"409 Avenue Moulay Ismail, quartier Narjiss, Casablanca",REVENDEUR,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+798e622b-b8b5-5494-85fe-9f8688813ff6,SNC Lazrak Électricité Casablanca,"46 Avenue Moulay Ismail, quartier Sidi Maârouf, Casablanca",REVENDEUR,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+d72576a0-faa4-5d93-914c-4e1154a80f17,SARL AU El Amrani Menuiserie Marrakech,"368 Allée Al Amal, quartier Sidi Ghanem, Marrakech",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+c23418cd-0951-5183-a348-d2a0f5477a65,SARL Errahmani Informatique Casablanca,"254 Allée Al Boustane, quartier Beausejour, Casablanca",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+2a1498b1-4655-5358-899e-6e69aa9828fd,SARL Chafik Informatique Casablanca,"457 Allée Hassan II, quartier Aïn Sebaâ, Casablanca",PME,True,438846f4-c485-546c-814c-db170e897112
+8cec4a85-4606-5669-8499-d667cc50ce15,SARL AU Lazrak Supérette Safi,"321 Lot Al Massira, quartier Racine, Safi",PME,False,f93a593b-2145-525e-9cd9-6c8feadf1e22
+ff0c2b04-54ab-5918-9dd8-ad685d7bd3c1,SA Rami Électricité Casablanca,"69 Résidence Al Massira, quartier Sidi Maârouf, Casablanca",REVENDEUR,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+1e0782a0-5be2-5b2e-b5dc-d0ad16a4fa32,SNC Naciri Grossiste Marrakech,"466 Allée Des Écoles, quartier Oulfa, Marrakech",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+442dc1bf-7fbc-5e9e-956b-a058604590c1,SNC Sekkat Commerce Marrakech,"141 Résidence Al Qods, quartier Bettana, Marrakech",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+aa6dfbac-1f6f-5a78-8c40-6dad406040ea,SARL El Khattabi Commerce Casablanca,"293 Rue Ibn Sina, quartier Racine, Casablanca",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+af2056cc-4f75-556e-8472-dffebe5c3342,SARL AU Kettani Restauration Tanger,"430 Lot Al Qods, quartier Maârif, Tanger",PME,True,438846f4-c485-546c-814c-db170e897112
+3eb6fbc2-99cd-57cb-932c-27837ca19b50,SNC El Khattabi Garage Casablanca,"235 Lot Ibn Battouta, quartier Oulfa, Casablanca",REVENDEUR,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+2453f120-af03-511f-b598-853ceb6832fb,SARL Tazi Informatique Salé,,PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+fb7744b3-1c82-5a62-a4ba-821f256bd0e4,Douaa El Amrani,"74 Rue Des Palmiers, quartier Aïn Sebaâ, Casablanca",PARTICULIER,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+444b2ec2-a899-5d10-9407-ccb8db3d532c,Sanaa El Amrani,"175 Résidence Oued Sebou, quartier Bourgogne, Casablanca",PARTICULIER,True,207731dd-0852-5d7b-a189-fe311f1da192
+5a644f98-e024-5947-80c9-95c36747a1ea,Mehdi Moutawakil,"284 Résidence Al Qods, quartier Maârif, Casablanca",PARTICULIER,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+cc394d05-dbff-5f9f-bb36-77f44a5a285a,SNC Lamrani Boutique Tétouan,"405 Lot Des Orangers, quartier Sidi Ghanem, Tétouan",REVENDEUR,True,438846f4-c485-546c-814c-db170e897112
+41a77295-c5f1-5018-8d1e-e9100c92ec74,SARL Lahlou Hôtellerie Agadir,"171 Allée Al Amal, quartier Bettana, Agadir",REVENDEUR,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+68c61f7d-a873-5238-aa25-2285b79447a8,Auto-entrepreneur Belghiti Électricité El Jadida,"77 Lot Al Massira, quartier Gauthier, El Jadida",REVENDEUR,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+5c2c6fda-f549-5ce3-b812-433298cf3ddd,SARL Fadili Informatique Fès,"369 Rue Mohammed V, quartier Médina, Fès",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+ce0b64f5-6915-56d0-9e2d-bf6f91b57d9d,SA El Idrissi Électricité Fès,"167 Lot Des Palmiers, quartier Gauthier, Fès",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+38134e18-44fc-5475-b1c5-004fd96bbea8,SNC Zeroual Commerce Tanger,"415 Avenue Mohammed V, quartier Bourgogne, Tanger",REVENDEUR,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+a6a9c07c-bf84-510b-8ece-7945469274be,SA Belghiti Quincaillerie Tétouan,"63 Lot Moulay Ismail, quartier Sidi Maârouf, Tétouan",GRAND_COMPTE,True,438846f4-c485-546c-814c-db170e897112
+443f36f6-02ac-5685-a682-7453a4767111,Auto-entrepreneur Cherkaoui Commerce Tanger,"301 Résidence Des Écoles, quartier Tabriquet, Tanger",GRAND_COMPTE,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+42cca416-3037-524a-a78c-01c30b450d0f,Hafida El Fassi,"297 Résidence Al Qods, quartier Bettana, Rabat",PARTICULIER,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+1675d86d-ea79-5b30-a02e-ba43d46a115b,SA Ouazzani Électricité Fès,"360 Allée Hassan II, quartier Médina, Fès",GRAND_COMPTE,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+b69ba5de-ce7b-5235-bbcc-826bf0980705,SARL Moutawakil Informatique Marrakech,"164 Allée Al Boustane, quartier Racine, Marrakech",PME,False,207731dd-0852-5d7b-a189-fe311f1da192
+1f759032-21a8-51ee-a088-1b977c55a010,SARL AU Bouhaddou Informatique Casablanca,"389 Lot Moulay Ismail, quartier Gauthier, Casablanca",REVENDEUR,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+eb15e721-b3da-54f0-864a-76aac640cb86,SNC Kabbaj Informatique Rabat,"111 Boulevard Al Amal, quartier Aïn Sebaâ, Rabat",PME,True,438846f4-c485-546c-814c-db170e897112
+45283aa6-a163-54f1-a506-368c1fc40aad,Douaa Lazrak,"347 Allée Ibn Sina, quartier Aïn Sebaâ, Casablanca",PARTICULIER,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+3de6bdf6-97d1-52cd-8559-62eb3cfb15a8,SA Lazrak Menuiserie Oujda,"400 Résidence Al Massira, quartier Narjiss, Oujda",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+898f5fcd-4d4e-5e15-b27d-886ce6b78b76,Yassine Errahmani,"320 Avenue Des Orangers, quartier Maârif, Rabat",PARTICULIER,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+32ab7525-f528-5d05-8b5d-d4519d26b31b,SARL AU Bakkali Pharmacie Meknès,,REVENDEUR,True,207731dd-0852-5d7b-a189-fe311f1da192
+0a62c6e3-2cb4-5784-83f4-3bdc8551b939,SA El Idrissi Menuiserie Rabat,"464 Résidence Al Boustane, quartier Tabriquet, Rabat",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+8e7254a6-f12c-5837-8088-cc41dfc699c5,SARL AU Mansouri Commerce Agadir,"80 Résidence Al Qods, quartier Racine, Agadir",PME,False,438846f4-c485-546c-814c-db170e897112
+07c64e80-7336-55cd-a1ae-e59bde964249,SARL AU Moutawakil Informatique Casablanca,"304 Boulevard Al Amal, quartier Hay Hassani, Casablanca",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+8441d0d2-a5b9-572b-afc5-faedc38270f2,SA Bennani Quincaillerie Safi,"207 Boulevard Ibn Sina, quartier Bettana, Safi",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+86fb282b-3c65-52ae-ade4-c401bd2a394b,SNC Berrada Grossiste Tanger,"446 Résidence Mohammed V, quartier Bettana, Tanger",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+9db7f4fb-f028-548d-8149-10a793ffb7ad,Reda Moutawakil,"15 Rue Oued Sebou, quartier Médina, Casablanca",PARTICULIER,True,207731dd-0852-5d7b-a189-fe311f1da192
+2b0c1b09-e8bd-54d3-9a84-05040d6328bf,SA Bennani Plomberie Casablanca,"238 Avenue Des Écoles, quartier Médina, Casablanca",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+4d2256fe-6302-515e-9770-b40b418ed9b9,Omar Belghiti,"172 Avenue Oued Sebou, quartier Oulfa, Casablanca",PARTICULIER,True,438846f4-c485-546c-814c-db170e897112
+2e9c4605-9aed-5149-81fb-e9126f8ed3c6,SA Lahlou Restauration Rabat,"353 Boulevard Al Amal, quartier Hay Hassani, Rabat",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+76157d82-dc8c-5fd2-b420-a9851c48c47a,Karim Sefrioui,"40 Rue Des Écoles, quartier Sidi Maârouf, Salé",PARTICULIER,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+0a2c67d7-07d1-5643-88ff-78effa033b60,SARL AU Daoudi Grossiste El Jadida,"334 Allée Hassan II, quartier Beausejour, El Jadida",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+7d89bd4c-c1b3-5eb3-9965-a817e2301bd1,SARL AU Daoudi Épicerie Fès,"396 Lot Ibn Sina, quartier Sidi Maârouf, Fès",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+2e3cc03f-4121-5391-881c-76426e1a8c44,Auto-entrepreneur Ouazzani Grossiste Marrakech,"160 Allée Al Amal, quartier Beausejour, Marrakech",REVENDEUR,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+1161078c-43f7-5dc3-878f-b61a4a751a26,SA Sbai Restauration Rabat,"342 Résidence Al Qods, quartier Guéliz, Rabat",GRAND_COMPTE,True,438846f4-c485-546c-814c-db170e897112
+0bcc24d9-8113-5a09-a2c6-6e06708ce8ce,Ikram Cherkaoui,"70 Rue Des Palmiers, quartier Sidi Maârouf, Meknès",PARTICULIER,False,f93a593b-2145-525e-9cd9-6c8feadf1e22
+caf06b20-022d-5ddf-bb9a-6e89dd7a993b,SA Bennani Négoce Oujda,"211 Résidence Ibn Battouta, quartier Médina, Oujda",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+f56e124f-0bd8-57c3-96cf-0bdcfd50c259,SARL Berrada Quincaillerie Casablanca,"21 Résidence Ibn Battouta, quartier Oulfa, Casablanca",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+140db683-9d3b-5188-a8cb-c30250342ab8,Auto-entrepreneur Benali Commerce El Jadida,"143 Allée Des Écoles, quartier Sidi Maârouf, El Jadida",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+dc3b8b34-06d5-5f7f-8ed0-fa102c2ea1f0,Auto-entrepreneur Ziani Garage Rabat,"460 Résidence Zerktouni, quartier Racine, Rabat",REVENDEUR,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+1a33f282-ede3-547b-b279-31677894efd5,SNC Mansouri Pharmacie Meknès,"261 Boulevard Des Écoles, quartier Bourgogne, Meknès",GRAND_COMPTE,True,438846f4-c485-546c-814c-db170e897112
+a37f6f36-f14f-513d-bd1d-64a9d19d0854,SA Belghiti Électricité Béni Mellal,"99 Rue Anfa, quartier Gauthier, Béni Mellal",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+70d10efd-925d-5d75-9774-914b072a889c,SARL Sqalli Pharmacie Salé,"201 Allée Moulay Ismail, quartier Gauthier, Salé",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+8eba02b1-9182-5065-9f9e-b377546c1d67,Auto-entrepreneur Rami Distribution Casablanca,,PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+45802939-a00d-56cf-8291-95ba6600bd20,Auto-entrepreneur Bouhaddou Épicerie Marrakech,"437 Avenue Des Orangers, quartier Maârif, Marrakech",GRAND_COMPTE,True,207731dd-0852-5d7b-a189-fe311f1da192
+471ea130-b43c-50c3-ab5c-9805dff84783,Youssef El Fassi,"110 Lot Ibn Battouta, quartier Guéliz, Casablanca",PARTICULIER,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+dbb07701-9bdb-5ea7-aed2-f2ce3e3475c8,SARL Zeroual Grossiste Agadir,"219 Boulevard Des Écoles, quartier Aïn Sebaâ, Agadir",PME,True,438846f4-c485-546c-814c-db170e897112
+40a2a69b-a437-5240-aef2-e302e515a22c,SARL Ait Taleb Café Casablanca,"95 Lot Des Palmiers, quartier Oulfa, Casablanca",REVENDEUR,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+49c0bfb9-5d31-5747-a6a9-8081d011be4e,SARL AU Mekouar Hôtellerie Salé,"81 Avenue Moulay Ismail, quartier Beausejour, Salé",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+c0506b05-70c6-564d-be38-7732106c7141,SA Rami Boutique Tétouan,"388 Rue Al Massira, quartier Narjiss, Tétouan",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+ecad5b63-ac64-5607-9ab8-1f8b27a44b7e,Auto-entrepreneur Belghiti Textile Casablanca,"434 Allée Anfa, quartier Hay Hassani, Casablanca",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+2010bc2c-de9f-5cc9-8dc3-2c25fe38fab3,SARL Mekouar Informatique Rabat,"142 Lot Oued Sebou, quartier Gauthier, Rabat",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+b064ca1f-16d0-585b-baf7-d0eb0e909ad8,SA Sqalli Quincaillerie Fès,"299 Allée Al Qods, quartier Guéliz, Fès",PME,True,438846f4-c485-546c-814c-db170e897112
+7c16704f-7a76-5193-9400-5c5f872384a8,Auto-entrepreneur Sqalli Menuiserie Rabat,"56 Résidence Oued Sebou, quartier Racine, Rabat",PME,False,f93a593b-2145-525e-9cd9-6c8feadf1e22
+86f3ed60-e297-5d04-ab21-1a905971aa45,SNC Benslimane Quincaillerie Casablanca,"74 Rue Anfa, quartier Sidi Maârouf, Casablanca",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+eb629068-65e6-5f29-ac5c-7c523e259eed,Said Boukhris,"336 Boulevard Mohammed V, quartier Sidi Ghanem, Casablanca",PARTICULIER,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+1ecb3d1a-9359-5e97-8ad6-6214679b837c,SARL Lahlou Restauration Rabat,"332 Résidence Al Amal, quartier Sidi Maârouf, Rabat",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+ed20cab2-0d90-50b0-a7f9-752d3080f0ba,SARL AU Lamrani Boulangerie Fès,"479 Résidence Ibn Battouta, quartier Guéliz, Fès",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+8131e924-4b5c-594f-a1b1-bd16560320d8,SNC Tazi Quincaillerie Marrakech,"352 Lot Des Écoles, quartier Sidi Maârouf, Marrakech",GRAND_COMPTE,True,438846f4-c485-546c-814c-db170e897112
+96556b59-160f-560d-9881-b2cd879cfe7f,SNC Naciri Plomberie Casablanca,,PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+75094b31-5cff-5852-b47f-03fa42414d47,SNC Sbai Pâtisserie Tanger,"478 Rue Anfa, quartier Bourgogne, Tanger",REVENDEUR,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+3393b687-f003-5189-8010-0a792e11b791,Auto-entrepreneur Boukhris Négoce Rabat,"203 Résidence Al Qods, quartier Médina, Rabat",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+d2c9aabc-73ed-5e04-ad18-30cab7fb2cde,SNC Mansouri Négoce Casablanca,"409 Lot Moulay Ismail, quartier Sidi Maârouf, Casablanca",REVENDEUR,True,207731dd-0852-5d7b-a189-fe311f1da192
+997ece70-22c5-56fb-b80c-be601673966e,SNC Bennani Quincaillerie Salé,,PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+156b8ace-fdbc-54a7-9426-7e87b492b273,SNC Lazrak Pâtisserie Casablanca,"363 Allée Al Qods, quartier Bourgogne, Casablanca",GRAND_COMPTE,True,438846f4-c485-546c-814c-db170e897112
+e91267fe-86a4-570e-8388-90740f3b8ee7,Younes Ait Taleb,"164 Boulevard Al Amal, quartier Hay Hassani, Marrakech",PARTICULIER,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+04396e99-778a-58de-b67c-45482f40c52f,SA Zniber Électricité Safi,"129 Boulevard Hassan II, quartier Bettana, Safi",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+6de8bb16-2d93-50ca-a8d1-f630a30a0dea,SARL Fadili Boulangerie Tanger,"136 Allée Anfa, quartier Tabriquet, Tanger",REVENDEUR,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+32deffeb-1f7c-5364-aa12-ad84fb84625d,SNC Hassouni Restauration Marrakech,"408 Rue Al Qods, quartier Bettana, Marrakech",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+400def57-34c5-57e6-9511-b8fbc7d746fc,Simo Guerraoui,"83 Allée Moulay Ismail, quartier Maârif, Casablanca",PARTICULIER,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+415d5d4b-9d3b-5c43-a872-329d086d21d6,Auto-entrepreneur Bennis Restauration Casablanca,"275 Résidence Al Qods, quartier Maârif, Casablanca",PME,True,438846f4-c485-546c-814c-db170e897112
+856622ae-fefc-554a-a4e5-967bc6a66dd2,Auto-entrepreneur Lazrak Restauration Casablanca,"5 Avenue Des Palmiers, quartier Sidi Ghanem, Casablanca",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+5ddb91be-79bf-59fa-9ba6-230f8c3e7df5,SARL Ouazzani Garage Agadir,"163 Avenue Des Palmiers, quartier Guéliz, Agadir",REVENDEUR,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+cc9bafeb-b307-55e7-92cc-809850471bd9,SNC Zeroual Distribution Meknès,"391 Boulevard Al Qods, quartier Bourgogne, Meknès",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+03510f1c-0657-5806-b6ed-219dceaa780c,SARL AU Ouazzani Informatique Casablanca,"20 Boulevard Zerktouni, quartier Aïn Sebaâ, Casablanca",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+f2433861-29d5-5cef-a6f9-88aa3c86eeb9,Amina Sekkat,"176 Résidence Anfa, quartier Beausejour, Casablanca",PARTICULIER,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+7c74b9c7-20b1-5442-a7b3-411406f46f4c,SARL AU Tazi Menuiserie Casablanca,"12 Allée Mohammed V, quartier Sidi Ghanem, Casablanca",REVENDEUR,True,438846f4-c485-546c-814c-db170e897112
+40e9ff0c-d638-53ee-a51d-9171a705ac3f,SA Errahmani Textile Marrakech,"28 Lot Al Qods, quartier Hay Hassani, Marrakech",REVENDEUR,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+b6a112cd-2dad-5356-9bc2-1e3a8552ff38,SA Rami Boulangerie Fès,,REVENDEUR,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+254bf995-0646-5587-a48a-b8c7a92c3815,Younes Benslimane,"61 Rue Mohammed V, quartier Narjiss, Fès",PARTICULIER,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+85ea4944-f10a-5132-b684-2674dc79715b,Rachid Sefrioui,"129 Lot Hassan II, quartier Gauthier, Tétouan",PARTICULIER,True,207731dd-0852-5d7b-a189-fe311f1da192
+828600cc-b62c-5e59-94a5-fa0fa8bd4803,SNC Kettani Garage Casablanca,"322 Lot Ibn Battouta, quartier Aïn Sebaâ, Casablanca",REVENDEUR,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+e95da5d1-0d0b-57e0-a9e8-c73270c42593,SA Zniber Négoce Fès,"260 Allée Anfa, quartier Maârif, Fès",PME,True,438846f4-c485-546c-814c-db170e897112
+559314bb-0d3e-57c2-8681-b0fa304dd495,SNC Lamrani Plomberie Marrakech,"273 Lot Al Amal, quartier Sidi Maârouf, Marrakech",GRAND_COMPTE,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+9a0d39b0-4e68-5eb4-9c65-27105ad389da,SARL AU Hajji Informatique Casablanca,"472 Allée Des Écoles, quartier Sidi Ghanem, Casablanca",REVENDEUR,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+ec19232d-2b3d-51dc-ad91-e56bd06dceb7,Sara Mekouar,"324 Résidence Moulay Ismail, quartier Bettana, Tétouan",PARTICULIER,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+b7072a9d-f7f4-51c1-9d13-afb51dceb5fd,SARL Cherkaoui Informatique Casablanca,"63 Allée Oued Sebou, quartier Oulfa, Casablanca",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+ce5278f3-045f-5b41-80a6-b2aab789272a,SARL Mekouar Hôtellerie Salé,"322 Lot Anfa, quartier Tabriquet, Salé",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+b4e0041a-5158-541f-b669-150d4b306134,Auto-entrepreneur Errahmani Électricité Salé,"23 Résidence Anfa, quartier Tabriquet, Salé",PME,True,438846f4-c485-546c-814c-db170e897112
+9b1b447c-9512-5930-b030-b41ce3b7b5ed,Auto-entrepreneur Lazrak Plomberie Tétouan,"298 Rue Ibn Battouta, quartier Maârif, Tétouan",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+e1b26319-884b-5181-9e13-8208229353fe,Amina Zniber,"18 Boulevard Des Palmiers, quartier Sidi Maârouf, Tanger",PARTICULIER,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+14947e11-2987-5e89-b16f-3e16eb474837,SA Mekouar Électricité Casablanca,"60 Avenue Al Amal, quartier Sidi Ghanem, Casablanca",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+8cd8280f-2f0f-5471-aa55-866ceb222794,SNC Bennis Grossiste Meknès,"343 Boulevard Ibn Battouta, quartier Sidi Maârouf, Meknès",REVENDEUR,True,207731dd-0852-5d7b-a189-fe311f1da192
+9516bb9f-d122-5dbb-8054-fa519e57da89,SARL Benslimane Menuiserie Agadir,"367 Rue Des Orangers, quartier Bourgogne, Agadir",REVENDEUR,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+c6a243a1-defe-5ab1-a3ba-faab36fd0f11,Ayoub Ouali,,PARTICULIER,True,438846f4-c485-546c-814c-db170e897112
+45426ca5-2c24-50f8-b973-1b62da81a8d2,SARL AU Mekouar Boutique Agadir,"351 Résidence Des Écoles, quartier Beausejour, Agadir",GRAND_COMPTE,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+dd4bceb7-1e2d-5d2c-a328-4dd63a0f0cd1,Karim Ouali,"52 Rue Des Orangers, quartier Aïn Sebaâ, Casablanca",PARTICULIER,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+50f8f9e0-ae53-5555-be9c-aee8e39e516a,Auto-entrepreneur Boukhris Commerce Marrakech,"312 Boulevard Des Orangers, quartier Bettana, Marrakech",REVENDEUR,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+c1a1b68a-f84d-5621-af49-9979f34f8c01,SARL AU Kettani Restauration Oujda,"229 Allée Ibn Battouta, quartier Aïn Sebaâ, Oujda",REVENDEUR,True,207731dd-0852-5d7b-a189-fe311f1da192
+c37cf813-0c54-5851-9d39-b742bf215086,Auto-entrepreneur Kabbaj Boutique Casablanca,"130 Rue Ibn Sina, quartier Gauthier, Casablanca",GRAND_COMPTE,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+3b2e57c9-d491-5b31-8142-6395fbe0ec70,SA Zeroual Textile Tanger,,PME,False,438846f4-c485-546c-814c-db170e897112
+6c83cbfc-4ef0-5c02-aa32-88dcba7e8118,Auto-entrepreneur Lazrak Électricité El Jadida,"273 Lot Oued Sebou, quartier Aïn Sebaâ, El Jadida",REVENDEUR,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+6956f916-1988-53d7-8e4a-e1da02754b5e,SARL Ouazzani Boutique Agadir,"305 Lot Ibn Battouta, quartier Médina, Agadir",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+268e1fa0-4689-51d2-8927-675da3fb76df,SARL AU Zniber Textile Kénitra,"263 Avenue Des Écoles, quartier Guéliz, Kénitra",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+1c058683-67d7-5984-b74f-2bc1aec0e931,SA Ouali Pharmacie Rabat,"423 Résidence Hassan II, quartier Aïn Sebaâ, Rabat",REVENDEUR,True,207731dd-0852-5d7b-a189-fe311f1da192
+a0f13dc5-ca3b-564e-a99e-99d5226331bd,SARL AU El Idrissi Boulangerie Nador,"26 Boulevard Hassan II, quartier Aïn Sebaâ, Nador",REVENDEUR,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+0abef9f8-8eaf-5367-aa10-4adbbaff1de5,SA Rami Supérette Casablanca,"449 Rue Des Écoles, quartier Bettana, Casablanca",GRAND_COMPTE,True,438846f4-c485-546c-814c-db170e897112
+eb2d536c-1f0e-56ae-9d89-469c12e516b8,SARL AU El Khattabi Café Tanger,"194 Résidence Hassan II, quartier Bettana, Tanger",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+37430a93-7612-55ae-9ee4-5d264897db51,SA El Amrani Négoce Tanger,"292 Rue Des Orangers, quartier Bourgogne, Tanger",PME,False,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+2ca50755-ab27-5006-a91e-87797d26cd10,Amine Mekouar,,PARTICULIER,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+120559dc-328a-5307-bf9f-474cf942620d,Hamza El Fassi,"257 Résidence Des Écoles, quartier Maârif, Tétouan",PARTICULIER,True,207731dd-0852-5d7b-a189-fe311f1da192
+e57285e3-b50e-51e6-afcc-f5a514147855,SA Ouazzani Restauration Salé,,PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+26be24c3-7b91-54c1-9866-8387be16afd3,SA Rami Négoce Fès,"68 Avenue Oued Sebou, quartier Guéliz, Fès",PME,True,438846f4-c485-546c-814c-db170e897112
+82008766-6866-54f0-bd57-d627c19db21c,SARL Benslimane Épicerie Rabat,"432 Lot Zerktouni, quartier Oulfa, Rabat",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+d650c24b-f774-5bad-ae52-1d6d4e648e3e,SARL AU Bennis Négoce Tanger,"13 Rue Des Écoles, quartier Narjiss, Tanger",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+46fb88b6-2917-5cdd-bda6-7bcf46036149,Hind Daoudi,"155 Boulevard Al Massira, quartier Bourgogne, Tanger",PARTICULIER,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+ed70f9a6-a91f-5efe-8370-da6b2d5614e3,SARL Kettani Quincaillerie Casablanca,"442 Lot Al Massira, quartier Guéliz, Casablanca",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+99e0fba4-04e5-5e07-ab8a-207c8b95ca9a,SARL AU El Amrani Commerce Tanger,"454 Résidence Des Écoles, quartier Aïn Sebaâ, Tanger",GRAND_COMPTE,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+a2e946f1-1529-555b-910c-42ebcdd13d23,Auto-entrepreneur Benjelloun Commerce Oujda,"247 Boulevard Zerktouni, quartier Oulfa, Oujda",GRAND_COMPTE,True,438846f4-c485-546c-814c-db170e897112
+6814477a-d3d9-5064-9845-420cde2ef888,SARL AU Daoudi Textile Salé,"49 Résidence Al Massira, quartier Beausejour, Salé",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+f0105325-deb3-5d43-b6aa-95d2a03bc540,Aziz Kabbaj,"208 Résidence Al Massira, quartier Narjiss, Agadir",PARTICULIER,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+68edcdbf-df92-50ce-ac32-567ee686ccd4,SARL Mansouri Restauration Rabat,"67 Rue Al Qods, quartier Aïn Sebaâ, Rabat",REVENDEUR,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+98094c72-891d-5bc1-ad86-0011c65bb08a,SNC Ait Taleb Quincaillerie Tanger,"205 Lot Al Massira, quartier Sidi Ghanem, Tanger",REVENDEUR,True,207731dd-0852-5d7b-a189-fe311f1da192
+c046676a-bf2c-51c4-8c8f-22c1e3105aaa,SA Bouazza Épicerie Casablanca,"184 Boulevard Ibn Sina, quartier Racine, Casablanca",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+3df7ce19-c317-51ab-825a-9d4262eaf315,Zakaria Hassouni,"164 Avenue Anfa, quartier Tabriquet, Rabat",PARTICULIER,True,438846f4-c485-546c-814c-db170e897112
+6f805184-20be-5cbb-99b0-92dc6055bc33,SA Benjelloun Électricité Tanger,"455 Résidence Al Amal, quartier Aïn Sebaâ, Tanger",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+2756d087-12ff-5e45-98b4-457c7831941d,Asmae Sqalli,"218 Rue Oued Sebou, quartier Sidi Maârouf, Casablanca",PARTICULIER,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+fb39bbbb-f696-5b5f-8b8f-fef5c21d0dc4,Karim Benali,"164 Rue Mohammed V, quartier Narjiss, Casablanca",PARTICULIER,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+8d088447-428c-5c63-bd9c-401a31ead7ef,SARL Daoudi Supérette Salé,"458 Rue Al Qods, quartier Guéliz, Salé",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+643005b9-b72d-59b9-bd5a-211ee5eabb02,Wafaa Sbai,"274 Lot Des Palmiers, quartier Médina, Rabat",PARTICULIER,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+73009c47-1129-5ce6-81d2-14e13287479a,Auto-entrepreneur El Fassi Électricité Rabat,"173 Rue Oued Sebou, quartier Maârif, Rabat",PME,True,438846f4-c485-546c-814c-db170e897112
+7ad9ce40-d619-59b9-8f98-d0de150426e4,SA Lahlou Textile Casablanca,"377 Résidence Al Amal, quartier Oulfa, Casablanca",REVENDEUR,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+31548418-b39d-5dce-9c69-996ede8b7db2,SNC El Amrani Distribution Tanger,"43 Rue Oued Sebou, quartier Médina, Tanger",GRAND_COMPTE,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+3c645cd9-e7e1-5e27-8190-496e162419f2,SARL Bakkali Pâtisserie Rabat,"292 Lot Moulay Ismail, quartier Tabriquet, Rabat",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+ec127126-d98d-54d9-b4ab-41a7690f095d,SNC Benjelloun Négoce Tanger,"225 Rue Al Qods, quartier Bourgogne, Tanger",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+ef561aa6-05a3-50e0-a5ee-06a0a42f2af0,SA Bouhlal Café Marrakech,"466 Lot Oued Sebou, quartier Guéliz, Marrakech",GRAND_COMPTE,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+85af4064-cddd-5a83-89b0-ee7d00635f29,SARL AU Alaoui Grossiste Casablanca,"202 Allée Des Palmiers, quartier Maârif, Casablanca",GRAND_COMPTE,True,438846f4-c485-546c-814c-db170e897112
+3a67f547-8366-578f-aa93-0cc3f270f555,SARL AU El Khattabi Boulangerie Tétouan,"100 Lot Des Orangers, quartier Sidi Ghanem, Tétouan",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+d501dfe4-f94c-530b-bdd2-8948cdd3ab33,SARL El Idrissi Pharmacie Casablanca,"82 Rue Zerktouni, quartier Oulfa, Casablanca",REVENDEUR,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+945fcd06-5198-5f45-a43f-9a67e97904b6,SA Cherkaoui Boutique Tanger,"81 Résidence Ibn Battouta, quartier Bettana, Tanger",PME,False,b20773cd-3a3b-549c-b54c-8f6163a24407
+e1dadc83-4bfa-58a7-813f-99e322028de8,SA Sbai Textile Casablanca,"228 Rue Des Écoles, quartier Racine, Casablanca",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+171b069b-7c56-5b19-add0-c5942b232353,Nabil El Fassi,"226 Boulevard Zerktouni, quartier Bettana, Tanger",PARTICULIER,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+3a7dd7fb-f06f-5f91-8893-7feb5df178d3,Bilal El Amrani,"255 Résidence Des Orangers, quartier Sidi Maârouf, Casablanca",PARTICULIER,True,438846f4-c485-546c-814c-db170e897112
+d9b731f9-9225-5da2-a871-58cbb17bef33,SA Moutawakil Boulangerie Oujda,"292 Boulevard Al Qods, quartier Beausejour, Oujda",GRAND_COMPTE,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+56aac5cc-6a9b-5145-82ff-f7c7947d9c10,SA Benslimane Négoce Rabat,"130 Avenue Al Amal, quartier Narjiss, Rabat",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+e16585d6-5e7e-5141-aa07-b4e8b23d1739,SARL Bouhlal Informatique Fès,"249 Résidence Al Qods, quartier Narjiss, Fès",REVENDEUR,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+9e4d85e2-6277-5f5d-85c2-e11809522389,Auto-entrepreneur Benali Restauration Casablanca,"270 Boulevard Anfa, quartier Guéliz, Casablanca",REVENDEUR,True,207731dd-0852-5d7b-a189-fe311f1da192
+d28dd9a5-a59d-5b95-92f5-8e145cc9e647,Auto-entrepreneur Fadili Café Casablanca,,PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+10a7c723-b508-5916-89e8-ac0c71722e1d,SARL Berrada Pâtisserie Rabat,"357 Boulevard Al Qods, quartier Tabriquet, Rabat",REVENDEUR,True,438846f4-c485-546c-814c-db170e897112
+5313ef8b-70ea-5d8e-8b91-7ccac7611281,SA Sqalli Quincaillerie Tanger,"195 Boulevard Al Massira, quartier Maârif, Tanger",GRAND_COMPTE,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+ac5760b2-51ff-5cf3-9000-1d07677f17ca,Auto-entrepreneur Fadili Informatique Tanger,"245 Boulevard Des Palmiers, quartier Hay Hassani, Tanger",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+0e709388-be3e-5087-9c98-fb49a1bf7e7e,SARL Kettani Épicerie Béni Mellal,"144 Allée Ibn Sina, quartier Aïn Sebaâ, Béni Mellal",REVENDEUR,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+e58b2b91-36f6-56e1-8be5-5875cb1b79c8,SNC Benjelloun Pâtisserie Salé,"102 Rue Des Orangers, quartier Oulfa, Salé",REVENDEUR,True,207731dd-0852-5d7b-a189-fe311f1da192
+2625c3b1-c021-5f1d-a80b-e03f87d358a8,Soukaina Hajji,"21 Allée Des Palmiers, quartier Oulfa, Nador",PARTICULIER,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+f63cb491-1022-5ac8-b2c5-c39eb3cd1951,SNC Naciri Pharmacie Casablanca,"16 Boulevard Moulay Ismail, quartier Beausejour, Casablanca",GRAND_COMPTE,True,438846f4-c485-546c-814c-db170e897112
+62e71bee-8494-5360-964a-75be587c3dbf,SA Mekouar Garage Agadir,"318 Boulevard Al Amal, quartier Bourgogne, Agadir",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+7cbd6937-e053-56e2-b6af-de47b94e9078,Auto-entrepreneur Sbai Menuiserie Marrakech,"4 Boulevard Al Qods, quartier Sidi Ghanem, Marrakech",GRAND_COMPTE,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+3aa9ec95-fae8-581a-b4f1-1e2687bcb88c,Auto-entrepreneur Sekkat Pharmacie Marrakech,"126 Avenue Des Orangers, quartier Aïn Sebaâ, Marrakech",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+ab1752a4-68e6-5fcd-aecf-88415f305ce6,SARL Moutawakil Négoce Nador,,GRAND_COMPTE,True,207731dd-0852-5d7b-a189-fe311f1da192
+0a950089-bce9-5b4c-a680-484d9397a486,SNC Bennis Électricité Fès,"108 Lot Moulay Ismail, quartier Sidi Ghanem, Fès",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+a1242009-12fa-5a75-9176-db59c957aed0,SA Belkadi Quincaillerie Kénitra,"204 Avenue Al Amal, quartier Guéliz, Kénitra",PME,True,438846f4-c485-546c-814c-db170e897112
+f88e3ddd-2fe3-5daa-85ab-573d455adbc9,SARL AU Kettani Hôtellerie Salé,"271 Boulevard Moulay Ismail, quartier Guéliz, Salé",REVENDEUR,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+fbabfec4-1d70-5d0d-b5c4-e75e342b0aec,SARL AU Tazi Textile Casablanca,"432 Rue Al Qods, quartier Hay Hassani, Casablanca",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+76ce9266-7599-5839-84ef-b787f43b2faf,SNC Tazi Menuiserie Salé,"176 Rue Moulay Ismail, quartier Bettana, Salé",GRAND_COMPTE,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+f2ef2be8-bb6e-5bb2-a820-e7c8541887a0,SARL AU Zniber Restauration Tanger,"72 Boulevard Des Écoles, quartier Hay Hassani, Tanger",REVENDEUR,True,207731dd-0852-5d7b-a189-fe311f1da192
+4f6b12c7-706c-5ae1-9afa-7dc3ac4a2c1f,SNC El Amrani Boulangerie Tétouan,"255 Boulevard Al Amal, quartier Sidi Ghanem, Tétouan",GRAND_COMPTE,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+0b299598-d72d-52d2-88a4-ff600dc03039,Khaoula Daoudi,"122 Rue Al Massira, quartier Racine, Meknès",PARTICULIER,True,438846f4-c485-546c-814c-db170e897112
+1856ad30-db48-535b-8a56-2d48888a8e22,SARL Chraibi Électricité Casablanca,"376 Boulevard Al Amal, quartier Guéliz, Casablanca",GRAND_COMPTE,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+b139075e-b98f-57cc-9bc1-3ddcbb0572ec,Auto-entrepreneur Ziani Distribution Casablanca,"107 Lot Oued Sebou, quartier Oulfa, Casablanca",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+24d6dcac-1c7f-572e-8012-9ce83b8dc927,Younes Bouhlal,"412 Allée Al Massira, quartier Aïn Sebaâ, Casablanca",PARTICULIER,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+3b0a11de-0eff-5cdd-bc68-9ab633ddcd13,SNC Benali Boutique Tanger,"214 Résidence Moulay Ismail, quartier Aïn Sebaâ, Tanger",REVENDEUR,True,207731dd-0852-5d7b-a189-fe311f1da192
+4accbcc6-af2f-5fc8-afb8-bb9d3218ee18,SARL AU Chraibi Hôtellerie Casablanca,"283 Résidence Ibn Battouta, quartier Racine, Casablanca",REVENDEUR,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+79e56181-82aa-52be-a61c-09329d99ba4e,SA Ziani Plomberie Salé,"280 Rue Anfa, quartier Maârif, Salé",REVENDEUR,True,438846f4-c485-546c-814c-db170e897112
+fb9c5593-c01e-5cac-a631-45d298113d99,SARL Chafik Négoce Marrakech,"218 Allée Al Boustane, quartier Bourgogne, Marrakech",GRAND_COMPTE,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+5406c246-247d-5e55-a883-5a2f46503d8e,SA Chraibi Épicerie Meknès,"359 Avenue Oued Sebou, quartier Aïn Sebaâ, Meknès",REVENDEUR,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+36cca7fc-f5b0-5e64-9a6d-4de1ffb20efd,Oumaima Bouazza,"141 Rue Al Boustane, quartier Tabriquet, Casablanca",PARTICULIER,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+ae7621f9-de4a-5a1b-bc3d-b056ca78d195,Imane Moutawakil,"126 Résidence Des Palmiers, quartier Tabriquet, Tanger",PARTICULIER,True,207731dd-0852-5d7b-a189-fe311f1da192
+33a3eee7-0b61-5ef8-aa31-876f6f4a41ba,SNC El Amrani Restauration Casablanca,"119 Rue Moulay Ismail, quartier Gauthier, Casablanca",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+b36a4aef-4346-5dd1-b455-a2d8b3b1eaf8,SA Ouali Négoce Kénitra,"148 Lot Ibn Battouta, quartier Racine, Kénitra",PME,True,438846f4-c485-546c-814c-db170e897112
+4d13f090-3e72-5f10-a422-022c1782091d,SARL Chafik Grossiste Casablanca,"205 Résidence Des Écoles, quartier Hay Hassani, Casablanca",REVENDEUR,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+238d3188-9a35-593d-b027-f74761d64a0f,SNC Ouazzani Garage Casablanca,"38 Lot Des Orangers, quartier Aïn Sebaâ, Casablanca",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+25966387-da79-5343-9e86-7ff1ae337780,SARL Sefrioui Hôtellerie Casablanca,"439 Avenue Des Orangers, quartier Bourgogne, Casablanca",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+f5138bb1-7c85-5823-901b-4343d8690342,SARL Bouazza Distribution Meknès,"218 Lot Ibn Battouta, quartier Guéliz, Meknès",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+5af3d098-9f32-5fc9-8be3-50fcde4f8684,SARL Sefrioui Pâtisserie Casablanca,"472 Avenue Al Qods, quartier Tabriquet, Casablanca",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+e852660b-91f6-5438-8ced-534175d4ef59,Auto-entrepreneur Bouazza Plomberie Marrakech,"410 Avenue Al Boustane, quartier Racine, Marrakech",PME,True,438846f4-c485-546c-814c-db170e897112
+ebe904ea-3e4a-526a-a165-543372dde21b,SNC Mekouar Supérette Salé,"76 Lot Al Massira, quartier Hay Hassani, Salé",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+24d289c5-1e22-53af-bb17-dac58b4440ae,SNC Hassouni Plomberie Agadir,"23 Boulevard Hassan II, quartier Aïn Sebaâ, Agadir",GRAND_COMPTE,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+632361a5-77a1-5680-9b87-dc3c7cfe662e,SA Belghiti Supérette Casablanca,"308 Lot Ibn Battouta, quartier Bourgogne, Casablanca",GRAND_COMPTE,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+d2bf0fe2-c0f7-5b6a-9c10-f6a00f5cc3a9,Nabil Lamrani,"52 Avenue Moulay Ismail, quartier Tabriquet, Casablanca",PARTICULIER,True,207731dd-0852-5d7b-a189-fe311f1da192
+dc1b0c7d-cb58-5fe8-bfaa-0d036dfb7010,SARL Chraibi Distribution Rabat,"332 Boulevard Ibn Sina, quartier Narjiss, Rabat",GRAND_COMPTE,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+860cf27c-5c90-59c7-9253-cb4e2fc5d1af,SARL Moutawakil Restauration Casablanca,,GRAND_COMPTE,True,438846f4-c485-546c-814c-db170e897112
+6370a4f4-1ddf-503c-a98d-9a413b6396eb,SA Benali Boutique Salé,"413 Allée Oued Sebou, quartier Tabriquet, Salé",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+19bde59d-b76c-5f8b-9969-8594324c63aa,SA El Idrissi Plomberie Rabat,"387 Allée Al Amal, quartier Aïn Sebaâ, Rabat",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+fd68a169-a686-53ce-a4c9-d0dcc518f211,Khalid Fadili,"166 Allée Al Qods, quartier Narjiss, Rabat",PARTICULIER,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+1d5cc757-8ca9-502b-bd5c-acb5163378e7,Mourad Benjelloun,"340 Allée Des Écoles, quartier Oulfa, Casablanca",PARTICULIER,True,207731dd-0852-5d7b-a189-fe311f1da192
+c43cd0fb-76a3-5530-8dd8-14580437a908,SARL AU Lamrani Supérette Marrakech,"208 Avenue Al Amal, quartier Narjiss, Marrakech",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+51834e5b-db3f-57b1-bbf4-bb6385e7c570,SARL Zniber Hôtellerie Casablanca,"442 Lot Zerktouni, quartier Sidi Maârouf, Casablanca",PME,True,438846f4-c485-546c-814c-db170e897112
+cbc3612a-2d18-5d8e-9571-fb56b490e1cc,SARL AU Belghiti Pâtisserie Fès,"277 Avenue Mohammed V, quartier Narjiss, Fès",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+cf817feb-5391-5533-bb3e-22611e84ea85,Auto-entrepreneur Rami Boulangerie Casablanca,"173 Rue Zerktouni, quartier Tabriquet, Casablanca",GRAND_COMPTE,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+d97f1596-47a2-5c6c-9c97-3b7de2a856ac,SARL Kettani Épicerie Béni Mellal #2,"210 Boulevard Des Orangers, quartier Hay Hassani, Béni Mellal",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+9467ada4-2fa7-5953-9877-d748d15447e1,SNC El Idrissi Épicerie Fès,"162 Lot Ibn Sina, quartier Aïn Sebaâ, Fès",GRAND_COMPTE,True,207731dd-0852-5d7b-a189-fe311f1da192
+be17b9f9-d721-5299-b729-e2cad0668aba,SARL AU Chafik Boutique Casablanca,"192 Avenue Oued Sebou, quartier Gauthier, Casablanca",GRAND_COMPTE,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+8cbd6019-a453-5109-bdfc-df466e40d810,Auto-entrepreneur Alaoui Supérette Casablanca,"324 Rue Al Massira, quartier Aïn Sebaâ, Casablanca",REVENDEUR,True,438846f4-c485-546c-814c-db170e897112
+b41add45-64ff-51e7-ab03-8b1cce358e97,SARL AU Guerraoui Négoce Casablanca,"441 Avenue Zerktouni, quartier Hay Hassani, Casablanca",GRAND_COMPTE,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+cadae0ea-de92-5e12-8e81-9882db84327c,SNC Zeroual Négoce Casablanca,"123 Allée Oued Sebou, quartier Guéliz, Casablanca",GRAND_COMPTE,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+19521ca4-65a7-5ac0-b70a-86956204cf2f,SNC Tazi Informatique Casablanca,"437 Boulevard Al Massira, quartier Hay Hassani, Casablanca",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+cfc65e56-cc30-5516-b4e3-9d72d8513cbe,SNC Benali Café Kénitra,"151 Avenue Ibn Sina, quartier Hay Hassani, Kénitra",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+433fb2f0-33cc-55e0-970d-98df61707e3f,SARL AU Bakkali Électricité Marrakech,"23 Lot Moulay Ismail, quartier Bettana, Marrakech",GRAND_COMPTE,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+5d5c979b-313e-580d-a611-0bed4ea3ed70,SARL Rami Distribution Casablanca,,GRAND_COMPTE,True,438846f4-c485-546c-814c-db170e897112
+7ab10f2b-6bd3-5a75-92f7-22725cded856,Auto-entrepreneur Kettani Pâtisserie Marrakech,"430 Boulevard Hassan II, quartier Sidi Ghanem, Marrakech",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+f14213fd-22a7-550e-a77b-e175dd82de99,SA Daoudi Boutique Casablanca,"149 Rue Ibn Battouta, quartier Sidi Maârouf, Casablanca",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+ea003b00-f6fa-502a-9999-573d009301f8,Driss Chafik,"329 Lot Al Boustane, quartier Maârif, Béni Mellal",PARTICULIER,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+5239b4be-2c09-5bbe-b952-33eda11079cf,Ismail Tazi,,PARTICULIER,True,207731dd-0852-5d7b-a189-fe311f1da192
+b939e7e0-d13d-5e19-bfff-6cf2fa80bcbc,Auto-entrepreneur Tazi Distribution Salé,"406 Rue Zerktouni, quartier Oulfa, Salé",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+e250ed6a-f672-5ccb-b6ee-c4f202d2e60e,SARL Kettani Supérette Agadir,"18 Allée Al Massira, quartier Sidi Ghanem, Agadir",PME,True,438846f4-c485-546c-814c-db170e897112
+d886f1aa-7d54-594c-b308-07975ced031a,SARL AU Bouhlal Pâtisserie Casablanca,"256 Résidence Hassan II, quartier Aïn Sebaâ, Casablanca",REVENDEUR,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+0fe0f267-9917-5076-8700-c1634ada0182,SARL Naciri Épicerie Casablanca,,REVENDEUR,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+a0e9bd0b-5ef0-5820-91c1-534688e35ddf,SARL AU Hajji Boutique Rabat,"354 Lot Hassan II, quartier Maârif, Rabat",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+525cbb86-4ef8-5298-aaf4-61d4f580f3de,SA Sekkat Plomberie Oujda,"380 Avenue Al Qods, quartier Hay Hassani, Oujda",GRAND_COMPTE,True,207731dd-0852-5d7b-a189-fe311f1da192
+75623979-eb9f-5b04-ac1a-811867fa4466,SNC Kettani Café Tanger,"226 Allée Hassan II, quartier Oulfa, Tanger",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+e600d114-bb48-5479-b84d-fc00b5511e4c,Auto-entrepreneur Bouhaddou Pharmacie Fès,"203 Rue Oued Sebou, quartier Sidi Maârouf, Fès",REVENDEUR,True,438846f4-c485-546c-814c-db170e897112
+0bc653c8-6e65-5b83-ba72-45e540bac7f4,SARL AU El Khattabi Grossiste Agadir,"376 Allée Zerktouni, quartier Oulfa, Agadir",GRAND_COMPTE,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+c30bfa8d-1157-584c-bf7d-1909b02d1c73,SARL AU El Fassi Grossiste Meknès,"368 Résidence Al Boustane, quartier Aïn Sebaâ, Meknès",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+b3c0a577-27d0-57fe-b8a6-15759ded4e56,SNC El Fassi Restauration Tanger,"337 Allée Moulay Ismail, quartier Narjiss, Tanger",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+6d4b28e2-4d7b-5fa6-a8a9-b337f5f7966c,SA Alaoui Supérette Tanger,"240 Résidence Al Qods, quartier Sidi Maârouf, Tanger",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+96d7e6f6-818b-5e5e-a4c1-6fb17b807253,Auto-entrepreneur Ziani Électricité Salé,"457 Lot Al Massira, quartier Beausejour, Salé",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+de90a771-ae61-5e66-8a5a-0f1e93a69958,SARL AU Ait Taleb Boutique Casablanca,"453 Résidence Mohammed V, quartier Sidi Maârouf, Casablanca",REVENDEUR,True,438846f4-c485-546c-814c-db170e897112
+10b8f04c-e8e5-5eb2-af98-260db418ff19,SA Sefrioui Informatique Oujda,"208 Résidence Ibn Battouta, quartier Médina, Oujda",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+e542fac0-dcfb-52fd-b69f-9a4e134baa2c,SNC Lahlou Quincaillerie Casablanca,"345 Résidence Al Amal, quartier Maârif, Casablanca",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+7434cbc2-e24f-54b5-8bdc-50252638dc92,SARL Sbai Café Casablanca,"150 Boulevard Al Amal, quartier Bettana, Casablanca",GRAND_COMPTE,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+5fe75829-f22d-55a7-b036-9c86779fbec8,Fatima Fadili,"410 Lot Des Palmiers, quartier Oulfa, Meknès",PARTICULIER,True,207731dd-0852-5d7b-a189-fe311f1da192
+cec15cad-d9d9-5e14-a226-e8fe2c3e00da,SARL AU Mansouri Hôtellerie Casablanca,"39 Avenue Ibn Sina, quartier Sidi Maârouf, Casablanca",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+c99bf5e6-8365-5807-b4da-90475eb4e22d,SARL Zniber Quincaillerie Casablanca,"106 Rue Des Orangers, quartier Tabriquet, Casablanca",GRAND_COMPTE,True,438846f4-c485-546c-814c-db170e897112
+690eb290-3c51-5c27-9648-2470f171ed3c,SARL Kabbaj Hôtellerie Casablanca,"36 Allée Moulay Ismail, quartier Gauthier, Casablanca",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+56c6d6c0-cbd8-5999-b50b-780019706a16,Ismail Ouali,"124 Allée Al Massira, quartier Aïn Sebaâ, Tanger",PARTICULIER,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+ad42812c-1a3e-566c-b813-dd8d4473559b,SARL AU Lazrak Distribution Oujda,"371 Avenue Al Massira, quartier Hay Hassani, Oujda",REVENDEUR,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+ef2ebc2a-2edc-5fbc-ac91-0465a1c4771a,Naima Mekouar,"466 Avenue Oued Sebou, quartier Bourgogne, Casablanca",PARTICULIER,True,207731dd-0852-5d7b-a189-fe311f1da192
+441f8616-8a55-5701-a82e-e33690f53a37,SA Hassouni Café Casablanca,"101 Allée Anfa, quartier Oulfa, Casablanca",REVENDEUR,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+691e9be7-ce87-5ee6-bd59-57bb6c34fd5f,SA Ouazzani Garage Tanger,"354 Résidence Al Massira, quartier Racine, Tanger",PME,True,438846f4-c485-546c-814c-db170e897112
+a741a514-e104-593a-a96c-4cd7109a3ebc,Auto-entrepreneur Belkadi Supérette El Jadida,"215 Résidence Des Palmiers, quartier Bettana, El Jadida",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+ca931a95-661c-5488-821f-65a418587058,SARL AU Lahlou Garage Casablanca,"136 Résidence Al Massira, quartier Maârif, Casablanca",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+51019ecb-586b-5ab3-b2c4-15ec18b2bf74,SA Lamrani Textile El Jadida,"391 Lot Al Qods, quartier Bourgogne, El Jadida",REVENDEUR,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+6390e2d3-2591-560d-9942-485745eb4ac4,SA Moutawakil Café Kénitra,"201 Rue Ibn Sina, quartier Narjiss, Kénitra",REVENDEUR,True,207731dd-0852-5d7b-a189-fe311f1da192
+152e5b60-d08e-585f-ac3f-ef51c693ab62,SA Lamrani Commerce Casablanca,"138 Avenue Ibn Sina, quartier Tabriquet, Casablanca",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+d73f276a-8d49-5d67-a16f-c058b618ef66,Marouane Chraibi,"234 Rue Mohammed V, quartier Guéliz, Meknès",PARTICULIER,True,438846f4-c485-546c-814c-db170e897112
+8999077d-6a96-5962-add7-5bddf27e46ca,SARL Sekkat Plomberie Fès,"277 Résidence Al Boustane, quartier Gauthier, Fès",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+8ea2e65a-a8a4-58de-bb7c-5e026e7917ff,SARL El Fassi Distribution Tanger,,GRAND_COMPTE,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+49db0399-7095-58d0-9a74-769863b86d8e,SARL Chraibi Restauration Rabat,"100 Rue Anfa, quartier Beausejour, Rabat",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+555188d3-b564-5a92-abde-5c7577373695,Douaa Chafik,,PARTICULIER,True,207731dd-0852-5d7b-a189-fe311f1da192
+c7537eab-fd12-50bd-ba42-6b79a70328db,Said Belkadi,"327 Résidence Al Boustane, quartier Guéliz, Agadir",PARTICULIER,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+a08b2d7b-5e03-50f3-a66e-4d44e070d3a7,SARL AU Belghiti Distribution Agadir,"200 Résidence Al Qods, quartier Racine, Agadir",PME,False,438846f4-c485-546c-814c-db170e897112
+070ace7f-fc4d-5a20-acf3-7bc3cd650ad3,Ismail Moutawakil,"71 Résidence Zerktouni, quartier Médina, Nador",PARTICULIER,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+f60dea88-7e84-5bb3-acb3-36be9754d09e,Yassine El Fassi,"289 Lot Moulay Ismail, quartier Hay Hassani, Tanger",PARTICULIER,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+a13707fe-f7e3-5719-989e-11167a6fede4,Marouane Bakkali,"317 Résidence Al Boustane, quartier Bettana, Meknès",PARTICULIER,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+3848afd6-34c7-5801-ae7c-1b0466f83328,Simo Zniber,"89 Allée Al Boustane, quartier Narjiss, Oujda",PARTICULIER,False,207731dd-0852-5d7b-a189-fe311f1da192
+c9d56a66-15ac-50be-b662-52b59672c915,SA Benali Supérette Casablanca,"160 Résidence Anfa, quartier Maârif, Casablanca",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+5f64661c-87e6-5c81-8c8b-84c60e614d69,SNC Benslimane Café Casablanca,"165 Rue Anfa, quartier Beausejour, Casablanca",REVENDEUR,True,438846f4-c485-546c-814c-db170e897112
+e29d852d-ca2e-5562-912d-32dcc1200752,SARL AU Guerraoui Garage Rabat,"319 Résidence Des Palmiers, quartier Oulfa, Rabat",REVENDEUR,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+86239b9a-5fc3-5031-b10a-5e3af7aefda0,SARL AU Sekkat Hôtellerie Oujda,"456 Avenue Zerktouni, quartier Maârif, Oujda",REVENDEUR,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+ce967c55-5748-5d73-bc7c-8e1d95555ec1,SARL Belghiti Épicerie Casablanca,"10 Lot Zerktouni, quartier Oulfa, Casablanca",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+d6886142-84ff-5e66-be93-581a84964688,SARL AU Lahlou Restauration Salé,"194 Résidence Mohammed V, quartier Oulfa, Salé",REVENDEUR,True,207731dd-0852-5d7b-a189-fe311f1da192
+7c064317-133f-55bb-9c6b-7dbb5def20d6,Reda Lahlou,"267 Lot Hassan II, quartier Tabriquet, Casablanca",PARTICULIER,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+3425e62d-6060-571e-a085-2a9b6201746a,Auto-entrepreneur Kabbaj Boulangerie Rabat,"107 Rue Al Amal, quartier Hay Hassani, Rabat",PME,True,438846f4-c485-546c-814c-db170e897112
+14f4078a-d173-5f81-a2fe-1916a5ce16d4,Imane Ait Taleb,"86 Lot Ibn Sina, quartier Aïn Sebaâ, Marrakech",PARTICULIER,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+f066ff43-997f-5e16-85d4-c49f61e28ae1,SNC Errahmani Menuiserie Casablanca,"314 Avenue Al Amal, quartier Hay Hassani, Casablanca",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+6f6141ea-f21f-5aea-8572-bf7243872579,SARL Naciri Grossiste Kénitra,"49 Boulevard Zerktouni, quartier Hay Hassani, Kénitra",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+007208e4-eff7-5982-b717-2ba644c390df,SNC Zeroual Hôtellerie Casablanca,"345 Boulevard Ibn Battouta, quartier Tabriquet, Casablanca",GRAND_COMPTE,True,207731dd-0852-5d7b-a189-fe311f1da192
+4a69de6f-a3b0-5603-9607-e784d1702cf0,SNC Benjelloun Textile Tétouan,"415 Allée Al Massira, quartier Oulfa, Tétouan",REVENDEUR,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+ef969870-26cf-508c-b402-8933c1e66470,SARL Rami Pharmacie Casablanca,"69 Allée Al Boustane, quartier Aïn Sebaâ, Casablanca",REVENDEUR,True,438846f4-c485-546c-814c-db170e897112
+050c1143-72fd-5455-8530-b05a07ead25c,SNC El Khattabi Boutique Nador,,PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+ba61f914-08b9-5230-8a3d-6033ec326bd8,SA Boukhris Boutique Marrakech,"372 Boulevard Al Massira, quartier Beausejour, Marrakech",REVENDEUR,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+0ee556d4-1e55-5c9e-945a-1ad679026daf,SARL Belkadi Informatique Casablanca,"103 Résidence Al Amal, quartier Sidi Maârouf, Casablanca",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+2c703f18-71b6-5836-a4ac-d0776cb63caf,SARL Daoudi Informatique Casablanca,"285 Résidence Ibn Battouta, quartier Racine, Casablanca",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+7c4590ed-4b23-5550-87e1-19d859d321fa,Ismail Naciri,"373 Avenue Oued Sebou, quartier Tabriquet, Casablanca",PARTICULIER,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+f994798f-5f70-5033-bdcd-9649f20734ab,SA Bennani Garage Marrakech,"143 Allée Anfa, quartier Tabriquet, Marrakech",REVENDEUR,True,438846f4-c485-546c-814c-db170e897112
+cf4056d0-f940-5b7b-af0d-3bcfa8638dfb,SNC Moutawakil Quincaillerie Meknès,"185 Lot Des Palmiers, quartier Médina, Meknès",REVENDEUR,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+9d56ee93-81bd-556d-b956-8303483bebfc,Auto-entrepreneur El Khattabi Pharmacie Rabat,"369 Résidence Al Massira, quartier Oulfa, Rabat",REVENDEUR,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+a9d7b68d-a3ee-5904-99e4-21934b6f8eea,Reda Mansouri,"190 Avenue Ibn Battouta, quartier Tabriquet, Rabat",PARTICULIER,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+faa5ad3f-2b51-5c56-ae66-69afa141229e,SARL AU Errahmani Café Marrakech,"47 Allée Mohammed V, quartier Hay Hassani, Marrakech",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+8fbd32ec-63d2-5493-8eee-c4677b527aba,SNC Kettani Restauration Tanger,"302 Lot Zerktouni, quartier Narjiss, Tanger",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+2c6d67c0-1d46-5a26-b527-f687ab6ae1e8,SA Benjelloun Boutique Fès,"18 Rue Zerktouni, quartier Racine, Fès",GRAND_COMPTE,True,438846f4-c485-546c-814c-db170e897112
+3a50f028-0fdb-5846-948d-ef1c7127222d,SA Sbai Électricité Tanger,"126 Résidence Al Massira, quartier Racine, Tanger",REVENDEUR,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+17b7636f-f9c3-5552-9309-dc42d580b5cf,SARL Benjelloun Café Salé,"467 Avenue Al Qods, quartier Racine, Salé",REVENDEUR,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+1c931f63-b956-59c8-919a-a88f417df151,SNC Chraibi Supérette Nador,"47 Boulevard Moulay Ismail, quartier Maârif, Nador",REVENDEUR,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+8e2e4b3c-c9e1-5639-86dc-f179a3694379,SA Benslimane Café Rabat,"249 Résidence Des Écoles, quartier Narjiss, Rabat",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+4000bc66-9ebb-58cc-a721-577d21f6dd8e,SARL Bouhlal Électricité Casablanca,"332 Allée Ibn Sina, quartier Gauthier, Casablanca",GRAND_COMPTE,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+625f0c88-799b-5d13-873c-1b542214027c,SA Cherkaoui Boutique Casablanca,"371 Rue Al Amal, quartier Guéliz, Casablanca",REVENDEUR,True,438846f4-c485-546c-814c-db170e897112
+6f945487-92c2-5c47-a5f3-96d0a01de0b5,Sara Fadili,"102 Avenue Al Amal, quartier Racine, Marrakech",PARTICULIER,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+60043ae6-adea-5643-9a22-4186cfe2df87,SNC Moutawakil Pâtisserie Casablanca,"69 Boulevard Moulay Ismail, quartier Maârif, Casablanca",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+0733d30c-0097-5476-84a4-8df64b29ffe5,SARL Mansouri Distribution Safi,"419 Résidence Zerktouni, quartier Maârif, Safi",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+ebb6c95e-2f92-5754-b726-93eb0a211d93,Auto-entrepreneur Ziani Épicerie Fès,"214 Rue Al Boustane, quartier Beausejour, Fès",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+3fc50c25-4534-50d5-9f56-520b9612c7d2,Auto-entrepreneur El Amrani Hôtellerie Tanger,"108 Résidence Moulay Ismail, quartier Sidi Maârouf, Tanger",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+184fa635-e3df-5600-b7e7-d6615171d586,SARL Alaoui Épicerie Agadir,"218 Lot Al Massira, quartier Tabriquet, Agadir",PME,True,438846f4-c485-546c-814c-db170e897112
+7c3db570-b20a-529f-8f5d-514bde67074a,SARL AU Belghiti Café Casablanca,"240 Rue Moulay Ismail, quartier Hay Hassani, Casablanca",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+e1d9cbb6-2752-5dfc-a8d6-d4219e2e018f,SNC Hassouni Garage Meknès,"93 Allée Al Qods, quartier Bettana, Meknès",REVENDEUR,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+93c3bfaf-7d05-5555-8d85-e3907e92f7df,SARL AU Bouazza Textile Casablanca,"313 Avenue Ibn Battouta, quartier Narjiss, Casablanca",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+e979b916-6017-5bd0-856b-e6b4a3fb38f8,SA Chafik Négoce Marrakech,"446 Rue Moulay Ismail, quartier Narjiss, Marrakech",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+95503b9f-2df2-5d20-8007-6ca7b3948f8d,SA Benjelloun Restauration Safi,"383 Boulevard Des Orangers, quartier Bourgogne, Safi",GRAND_COMPTE,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+592b1e05-83da-530b-be84-4eb3d78ff111,Abdellah Guerraoui,"178 Boulevard Des Palmiers, quartier Oulfa, Agadir",PARTICULIER,True,438846f4-c485-546c-814c-db170e897112
+ed4ced54-20aa-59a4-ac05-f8a5351dae3a,SARL Benali Supérette Oujda,"425 Avenue Des Palmiers, quartier Narjiss, Oujda",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+9b9f1dc5-0a1f-5dd7-889a-1cd2585537ec,SA Kabbaj Distribution Rabat,"198 Boulevard Moulay Ismail, quartier Tabriquet, Rabat",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+71697328-5cfe-5ed6-a6d1-043ab59d90fd,SARL AU Tazi Menuiserie Meknès,"467 Boulevard Ibn Battouta, quartier Bettana, Meknès",GRAND_COMPTE,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+85491c43-e7f6-518f-8085-f9cf82cf3752,Auto-entrepreneur Bouhaddou Plomberie Marrakech,"8 Lot Mohammed V, quartier Guéliz, Marrakech",REVENDEUR,True,207731dd-0852-5d7b-a189-fe311f1da192
+679158a8-baf5-503c-ab8e-caf61e81b684,Bilal Zeroual,"32 Boulevard Ibn Sina, quartier Oulfa, Marrakech",PARTICULIER,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+d963fb30-3e8e-5924-b4b2-a4e367a1d884,SARL Benslimane Électricité Casablanca,,GRAND_COMPTE,True,438846f4-c485-546c-814c-db170e897112
+6e325021-d44c-5d98-9216-4ae1d317096d,Auto-entrepreneur Zeroual Garage Casablanca,"151 Avenue Mohammed V, quartier Aïn Sebaâ, Casablanca",GRAND_COMPTE,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+d37dedd6-d21d-5f96-9506-7cfd51185d2c,SA Chraibi Garage Marrakech,"165 Avenue Oued Sebou, quartier Bourgogne, Marrakech",GRAND_COMPTE,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+364b7b50-f5d2-5ef4-a9b2-98ec28d0e595,SNC Mekouar Garage Casablanca,"307 Allée Ibn Battouta, quartier Hay Hassani, Casablanca",REVENDEUR,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+2a58908d-51cb-5313-aa9b-71fcf41c7ff1,Amine Lahlou,"67 Lot Ibn Battouta, quartier Gauthier, Salé",PARTICULIER,True,207731dd-0852-5d7b-a189-fe311f1da192
+04ab0ec0-e438-5247-807b-e97e74416c86,SARL Chraibi Boulangerie Oujda,"106 Allée Oued Sebou, quartier Oulfa, Oujda",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+8edf32c0-f1fb-5fb7-adbb-fd02b7ac1cc5,SNC Benali Plomberie Safi,"109 Allée Ibn Sina, quartier Narjiss, Safi",PME,True,438846f4-c485-546c-814c-db170e897112
+99284809-86ab-5bc5-b038-7f6be30cd6f0,Auto-entrepreneur Chafik Textile Casablanca,"303 Avenue Moulay Ismail, quartier Hay Hassani, Casablanca",REVENDEUR,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+80444937-a90b-54a6-a40c-ba71785adb77,Auto-entrepreneur Berrada Menuiserie Safi,"327 Boulevard Al Amal, quartier Oulfa, Safi",REVENDEUR,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+2ff1f2a1-b28c-5d60-83de-f8612c1b8278,SA Boukhris Garage Casablanca,"147 Avenue Ibn Battouta, quartier Bourgogne, Casablanca",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+35f46afa-b245-5946-b39f-6a06b368df9e,SARL Sekkat Commerce Tanger,"378 Lot Al Amal, quartier Narjiss, Tanger",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+d2621014-f3d9-5575-bbe4-be2d5c030135,SARL AU Bennis Boutique Oujda,"77 Boulevard Al Boustane, quartier Narjiss, Oujda",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+f18054c6-8c25-5ce5-b148-9a847ddbbb68,SA Benjelloun Informatique Casablanca,"112 Allée Mohammed V, quartier Oulfa, Casablanca",REVENDEUR,True,438846f4-c485-546c-814c-db170e897112
+210ac080-5cc8-5a5b-abf6-ea39c677b21a,SNC Mansouri Pharmacie Casablanca,"464 Résidence Oued Sebou, quartier Bettana, Casablanca",REVENDEUR,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+d539db52-7382-5db1-b68d-9a62f1760572,SNC Hajji Boutique Casablanca,"359 Allée Ibn Sina, quartier Bourgogne, Casablanca",REVENDEUR,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+97c0a12d-121d-56ac-9acc-f5bbbd5a4320,Salma Berrada,"461 Lot Ibn Battouta, quartier Beausejour, Tanger",PARTICULIER,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+02316909-6f45-5009-8549-9775303c33c4,SARL Benjelloun Hôtellerie Meknès,,PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+ade25eda-b006-570e-a82b-dcba4f7ebe22,SARL AU Rami Menuiserie Casablanca,"55 Résidence Des Palmiers, quartier Bourgogne, Casablanca",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+b6b80474-5f15-5306-a902-047dc974686a,Auto-entrepreneur Belkadi Restauration Casablanca,"238 Allée Zerktouni, quartier Guéliz, Casablanca",GRAND_COMPTE,True,438846f4-c485-546c-814c-db170e897112
+0eabac76-81a9-5183-9499-329e83db8b6c,Kamal Bennis,"471 Résidence Al Massira, quartier Gauthier, Marrakech",PARTICULIER,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+4e42e555-be91-5c88-83c8-bf4a03ba6718,Auto-entrepreneur El Amrani Quincaillerie Casablanca,"405 Résidence Mohammed V, quartier Beausejour, Casablanca",REVENDEUR,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+c4ad76ec-7a8b-5bb6-ad43-1ffb22daa012,SNC Boukhris Grossiste Salé,"373 Avenue Zerktouni, quartier Racine, Salé",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+b7354ef0-c54b-500b-bb43-132edb89d9c2,SNC Lahlou Distribution El Jadida,"157 Rue Mohammed V, quartier Narjiss, El Jadida",GRAND_COMPTE,True,207731dd-0852-5d7b-a189-fe311f1da192
+ae93036a-2044-54a5-b657-64244b72dd37,SA Chafik Pharmacie Agadir,"337 Allée Ibn Battouta, quartier Aïn Sebaâ, Agadir",REVENDEUR,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+b3fdeefc-9d99-54a2-a155-35498043285e,Auto-entrepreneur Lamrani Pâtisserie Kénitra,"344 Boulevard Oued Sebou, quartier Bourgogne, Kénitra",REVENDEUR,True,438846f4-c485-546c-814c-db170e897112
+b1e1feff-d45a-577d-9960-96d32be8f76e,SA Naciri Commerce Tanger,"139 Résidence Oued Sebou, quartier Racine, Tanger",REVENDEUR,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+fe6b991a-64ac-577f-9424-294ba37a94c7,SNC Bouhlal Pâtisserie Meknès,"362 Lot Al Boustane, quartier Bettana, Meknès",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+8a5676e5-0847-5831-9865-9c4e71db6812,Naima Benali,"38 Rue Oued Sebou, quartier Guéliz, Casablanca",PARTICULIER,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+608fc1d7-7bd1-5b04-a9b6-76fb5ef24ace,SNC Rami Négoce Casablanca,"60 Boulevard Moulay Ismail, quartier Guéliz, Casablanca",REVENDEUR,True,207731dd-0852-5d7b-a189-fe311f1da192
+1bfefab2-f76e-54b0-ba06-8fa483553b42,Auto-entrepreneur Ziani Menuiserie Fès,"455 Lot Al Qods, quartier Aïn Sebaâ, Fès",REVENDEUR,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+00dbea81-d34d-58cf-aa38-13e2233c2244,SARL AU Zniber Restauration Casablanca,"98 Avenue Zerktouni, quartier Sidi Maârouf, Casablanca",REVENDEUR,True,438846f4-c485-546c-814c-db170e897112
+8d70d221-7421-54cc-983f-4e16921682a0,Zineb Rami,"76 Rue Al Massira, quartier Narjiss, Kénitra",PARTICULIER,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+6908a84b-af36-50fe-bc92-e4ab9d45c431,Rim Belkadi,"72 Avenue Al Amal, quartier Hay Hassani, Salé",PARTICULIER,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+ff6480a3-5d61-5cef-a9ca-02aa80b91755,SARL AU Kettani Épicerie El Jadida,"147 Allée Ibn Battouta, quartier Médina, El Jadida",REVENDEUR,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+8800a813-6896-51d9-8018-775c0540d731,Auto-entrepreneur Benslimane Textile Casablanca,"473 Résidence Ibn Sina, quartier Beausejour, Casablanca",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+66a07e44-7413-5c1a-8ea3-68fca9ee29e0,Auto-entrepreneur Chraibi Distribution Tanger,"360 Boulevard Ibn Battouta, quartier Maârif, Tanger",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+661b9986-71f7-5190-80f9-9d09bfe7db60,Zakaria Errahmani,"85 Résidence Ibn Sina, quartier Bourgogne, Salé",PARTICULIER,True,438846f4-c485-546c-814c-db170e897112
+0a7d9574-09ac-5672-87f0-782dd8dda7dd,SARL AU El Amrani Informatique Casablanca,"173 Avenue Anfa, quartier Sidi Maârouf, Casablanca",REVENDEUR,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+f7714b3c-ad2e-5068-a35b-b60948fd2925,SARL AU Lamrani Textile Marrakech,"240 Boulevard Al Massira, quartier Maârif, Marrakech",GRAND_COMPTE,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+33b7c379-a8a4-5452-b9fe-3ca5e0f3ce53,SA Sefrioui Négoce Fès,"63 Rue Al Boustane, quartier Tabriquet, Fès",GRAND_COMPTE,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+68cdbada-7bf7-5099-9552-c58a2604d60b,Wafaa Ait Taleb,"34 Lot Moulay Ismail, quartier Hay Hassani, Béni Mellal",PARTICULIER,True,207731dd-0852-5d7b-a189-fe311f1da192
+20e5bec9-db6c-5d4e-a489-65aaaa810610,Khaoula Bennis,"290 Avenue Des Écoles, quartier Sidi Ghanem, Salé",PARTICULIER,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+247e98b0-91ec-5c1f-93e5-8a26e9661a53,Sara Alaoui,"242 Boulevard Al Massira, quartier Gauthier, Casablanca",PARTICULIER,True,438846f4-c485-546c-814c-db170e897112
+d531bdb9-ec55-5017-944e-e07f82ab9f76,Auto-entrepreneur Ouazzani Hôtellerie Tanger,"201 Résidence Ibn Battouta, quartier Bettana, Tanger",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+6c3565c8-d9c9-51de-aff9-a7b07d41a588,SA Sefrioui Café Marrakech,"293 Résidence Des Palmiers, quartier Sidi Maârouf, Marrakech",REVENDEUR,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+977e9420-c83c-53b4-9264-83916471edf2,Ilham Bouhlal,"393 Boulevard Al Boustane, quartier Beausejour, Casablanca",PARTICULIER,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+1878468c-ff6f-54ef-be03-e851fa1fd3cd,SARL AU Lahlou Commerce Rabat,"154 Résidence Oued Sebou, quartier Tabriquet, Rabat",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+8f776992-620e-5072-894b-6fe7981257eb,SARL AU Errahmani Boutique Casablanca,"317 Boulevard Al Boustane, quartier Racine, Casablanca",GRAND_COMPTE,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+a669f59f-8e0b-536a-8a68-c891bf3eec14,Ismail Benslimane,"370 Résidence Moulay Ismail, quartier Aïn Sebaâ, Casablanca",PARTICULIER,True,438846f4-c485-546c-814c-db170e897112
+fbefac7c-8501-51d0-9f9c-b39b6f37be91,SA Zniber Textile Tanger,"31 Allée Zerktouni, quartier Bourgogne, Tanger",GRAND_COMPTE,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+025997e6-444d-5c74-a389-9d8f30db3955,SARL AU Kabbaj Menuiserie Casablanca,"278 Rue Des Écoles, quartier Sidi Maârouf, Casablanca",REVENDEUR,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+80d09b85-0fcb-5633-ac85-ca02c7c46193,Auto-entrepreneur Boukhris Plomberie Marrakech,"187 Résidence Hassan II, quartier Bourgogne, Marrakech",REVENDEUR,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+d6c20d6f-bf68-5273-9535-76843296cbc2,SNC El Fassi Négoce Casablanca,"471 Lot Des Palmiers, quartier Narjiss, Casablanca",REVENDEUR,True,207731dd-0852-5d7b-a189-fe311f1da192
+0e4aa735-f57e-5c17-a867-4e616e33553f,SA Sefrioui Plomberie Salé,"357 Rue Zerktouni, quartier Tabriquet, Salé",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+3a6cba8f-c0de-51d1-800a-f180784f95d0,SARL AU Hajji Café Casablanca,"414 Lot Al Massira, quartier Aïn Sebaâ, Casablanca",REVENDEUR,True,438846f4-c485-546c-814c-db170e897112
+e194f188-6c7d-5f46-8888-0ebd8c00a41e,SARL Daoudi Textile Kénitra,,PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+56a3dee6-6393-5425-8e7c-77443612d865,Fatima Sbai,"477 Lot Mohammed V, quartier Bourgogne, Casablanca",PARTICULIER,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+c6454f3c-323a-57c7-9851-c838402f5313,SA Sefrioui Pharmacie Tanger,"276 Boulevard Moulay Ismail, quartier Sidi Ghanem, Tanger",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+250d4417-3d63-52cf-a1ba-45c6a9ecf11c,SNC Kettani Boulangerie Casablanca,"218 Lot Zerktouni, quartier Tabriquet, Casablanca",REVENDEUR,True,207731dd-0852-5d7b-a189-fe311f1da192
+0a6ffdf1-516c-5a4d-9292-4c93918fb353,SA El Amrani Boutique Casablanca,"48 Résidence Al Boustane, quartier Médina, Casablanca",REVENDEUR,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+f6102d8d-e46f-5ab8-917d-9c08afaa582c,SNC Ait Taleb Pharmacie Tanger,"155 Rue Mohammed V, quartier Aïn Sebaâ, Tanger",PME,True,438846f4-c485-546c-814c-db170e897112
+c1283585-083f-5755-97c8-d438c6af2172,SARL AU Benali Distribution Oujda,"244 Allée Al Qods, quartier Médina, Oujda",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+a4bde16d-2bda-5ef2-a7bd-df66fa10a0cd,SA Mansouri Pâtisserie Tétouan,"357 Avenue Moulay Ismail, quartier Racine, Tétouan",REVENDEUR,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+743420d9-3cba-54b6-9b0e-cb53520322b6,SA Hassouni Grossiste Casablanca,,GRAND_COMPTE,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+0927be9b-4220-55c0-9947-9a7e108e2c34,Auto-entrepreneur Benali Grossiste Casablanca,"447 Rue Moulay Ismail, quartier Narjiss, Casablanca",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+1a8ce3e8-3ad1-5fc6-bbab-ca2c6decc2b4,Auto-entrepreneur Bouazza Distribution Salé,"363 Avenue Al Boustane, quartier Tabriquet, Salé",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+4643ed85-b8a7-5727-b715-6101f3738270,Chaimae Guerraoui,"314 Lot Moulay Ismail, quartier Beausejour, Marrakech",PARTICULIER,True,438846f4-c485-546c-814c-db170e897112
+13772c21-7f28-59da-a3d6-5c6ed0578452,Auto-entrepreneur Ziani Supérette Casablanca,"43 Allée Des Palmiers, quartier Gauthier, Casablanca",REVENDEUR,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+e5521f08-1935-5d63-befe-603697cb416f,SARL AU Fadili Menuiserie Agadir,"83 Avenue Ibn Sina, quartier Tabriquet, Agadir",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+938785d5-ed8e-5bc3-9144-448f5704aeeb,Bilal El Fassi,"178 Rue Hassan II, quartier Racine, Tanger",PARTICULIER,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+61afe4af-3dd1-5e77-a300-8a846da210cd,SARL AU Cherkaoui Pharmacie Fès,"230 Rue Des Orangers, quartier Oulfa, Fès",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+4427e1a5-e8cf-536d-9e54-addfe83efa4d,Auto-entrepreneur Kettani Menuiserie Rabat,"443 Boulevard Al Amal, quartier Guéliz, Rabat",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+78350c06-6fcc-501f-bd74-8237fb0a9194,Auto-entrepreneur Bouazza Électricité Rabat,"147 Allée Moulay Ismail, quartier Sidi Maârouf, Rabat",PME,True,438846f4-c485-546c-814c-db170e897112
+a41c61d5-befe-5f64-a7b0-1630a9e99b94,SA Ouazzani Informatique Casablanca,,PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+88784ea7-5379-5a97-bfb8-43a324bc20db,SNC El Khattabi Supérette Agadir,"339 Résidence Zerktouni, quartier Médina, Agadir",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+3f405d4f-42ba-5a20-8c5e-5e00efe98902,Auto-entrepreneur Bouhlal Café Casablanca,"355 Avenue Anfa, quartier Beausejour, Casablanca",REVENDEUR,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+a8a057b9-3133-523d-b4c0-6a52318194c9,SARL AU El Idrissi Épicerie Agadir,"54 Lot Al Boustane, quartier Gauthier, Agadir",GRAND_COMPTE,True,207731dd-0852-5d7b-a189-fe311f1da192
+4adbbbc2-04ec-52b6-9193-01224cb949dc,SNC Guerraoui Électricité Agadir,"12 Rue Al Boustane, quartier Sidi Maârouf, Agadir",REVENDEUR,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+d1de8437-6ca5-5805-ac9e-a98df02295e8,SA Bouhlal Grossiste Salé,"239 Boulevard Zerktouni, quartier Bourgogne, Salé",PME,True,438846f4-c485-546c-814c-db170e897112
+821b8a74-97b2-5b9a-90e7-a6440edf5d4b,SARL AU Sefrioui Distribution Casablanca,"429 Résidence Al Boustane, quartier Gauthier, Casablanca",PME,False,f93a593b-2145-525e-9cd9-6c8feadf1e22
+bb5176f7-4cac-5374-adfb-a16c2d69741d,Auto-entrepreneur Zniber Boutique Casablanca,"262 Boulevard Ibn Sina, quartier Gauthier, Casablanca",GRAND_COMPTE,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+d9341932-8c68-56d0-97bc-2aa8a170b15a,SNC Ait Taleb Boutique Tanger,"200 Allée Ibn Sina, quartier Hay Hassani, Tanger",REVENDEUR,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+4b18f66f-86d4-5678-bb34-6fc7cccedf72,SA Kabbaj Quincaillerie Marrakech,"123 Allée Al Amal, quartier Oulfa, Marrakech",REVENDEUR,True,207731dd-0852-5d7b-a189-fe311f1da192
+e32abf04-3a4d-5681-9277-c2eafa46b408,SA Benali Distribution Tétouan,"93 Résidence Zerktouni, quartier Racine, Tétouan",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+1bd0f4db-010a-5e4c-a224-da03b3224bd5,SARL AU El Amrani Hôtellerie Rabat,"319 Boulevard Hassan II, quartier Oulfa, Rabat",PME,True,438846f4-c485-546c-814c-db170e897112
+fce89c92-75f9-58d6-a696-be21bbe089fb,SNC Bennani Hôtellerie Kénitra,"403 Avenue Al Amal, quartier Sidi Maârouf, Kénitra",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+753e2926-69ab-56de-a3ca-1510e2932df9,Tarik Bouhlal,"65 Résidence Ibn Sina, quartier Oulfa, Casablanca",PARTICULIER,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+105c74fa-94e0-5f18-84e7-f18aa4ba8d2f,SARL AU Berrada Distribution Rabat,"281 Allée Hassan II, quartier Tabriquet, Rabat",PME,False,b20773cd-3a3b-549c-b54c-8f6163a24407
+fd2d72af-a624-51cb-b404-d71e55460090,SA Mansouri Textile Casablanca,"175 Boulevard Hassan II, quartier Tabriquet, Casablanca",REVENDEUR,True,207731dd-0852-5d7b-a189-fe311f1da192
+811c5747-179d-5f91-9509-2f941de491c6,SA Zniber Électricité Salé,"2 Allée Des Écoles, quartier Oulfa, Salé",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+165bf046-cb51-5e4a-bdf2-3ff360c3b07b,SARL El Idrissi Électricité Casablanca,"418 Résidence Ibn Battouta, quartier Sidi Ghanem, Casablanca",PME,True,438846f4-c485-546c-814c-db170e897112
+74797ce5-f2e1-5b5b-b6b7-f79986d2b02a,SARL AU Bouhaddou Restauration Casablanca,"296 Avenue Oued Sebou, quartier Oulfa, Casablanca",REVENDEUR,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+f57defad-9c82-5ec3-b61c-eead115cf5ee,Auto-entrepreneur Ouazzani Textile Agadir,"330 Résidence Des Palmiers, quartier Guéliz, Agadir",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+18da2d90-cf17-56b5-a67a-c8d86da30830,SNC Hassouni Grossiste Tanger,"144 Lot Al Boustane, quartier Médina, Tanger",GRAND_COMPTE,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+cedac206-8789-51e5-8e9f-7131dfe721ba,Salma Hassouni,"456 Lot Mohammed V, quartier Beausejour, Casablanca",PARTICULIER,True,207731dd-0852-5d7b-a189-fe311f1da192
+6059ebd2-3a03-5bdf-b2ab-2bbea3c3d3c3,SA Rami Café Casablanca,"305 Avenue Ibn Sina, quartier Gauthier, Casablanca",GRAND_COMPTE,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+a94d076d-10be-5f00-a867-bf61071316c1,SARL AU Chraibi Plomberie Tanger,"314 Résidence Ibn Battouta, quartier Guéliz, Tanger",PME,True,438846f4-c485-546c-814c-db170e897112
+7cb87f9e-881b-5a1d-ad8b-5e08f6acac00,Auto-entrepreneur Benali Électricité Casablanca,"28 Rue Des Orangers, quartier Aïn Sebaâ, Casablanca",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+24d44378-19ae-5135-9356-418b42f058ba,SARL Tazi Électricité Casablanca,"253 Allée Des Écoles, quartier Narjiss, Casablanca",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+0f22de56-849d-5bd0-a80f-c46431803344,SA El Fassi Électricité Marrakech,"148 Allée Anfa, quartier Sidi Ghanem, Marrakech",REVENDEUR,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+0254fd17-7c91-5d60-b6d4-fbf655704b85,Auto-entrepreneur Cherkaoui Supérette Casablanca,"271 Résidence Al Amal, quartier Oulfa, Casablanca",GRAND_COMPTE,True,207731dd-0852-5d7b-a189-fe311f1da192
+fd64c8e3-2b74-5571-b639-35cab772561a,Yassine Bakkali,,PARTICULIER,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+dd813b92-5f55-54c6-aaf5-f83cdefc8e06,SNC Kettani Grossiste Rabat,,REVENDEUR,False,438846f4-c485-546c-814c-db170e897112
+a9c06c5b-5351-59db-947c-c10bb6eb5f03,Nadia El Idrissi,"214 Allée Al Boustane, quartier Sidi Ghanem, Casablanca",PARTICULIER,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+3f46f9e0-9652-580a-b747-89fc0e59f9c2,Rachid Sefrioui,"135 Boulevard Al Qods, quartier Sidi Ghanem, Casablanca",PARTICULIER,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+58555c4d-1b1b-5215-bf00-1b0214ae7d07,Sara Bouhlal,"90 Avenue Oued Sebou, quartier Sidi Ghanem, Casablanca",PARTICULIER,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+22c0f8f2-6fb7-5ae9-80d8-0ca351d61aab,SARL Hajji Pâtisserie Casablanca,"5 Avenue Zerktouni, quartier Racine, Casablanca",REVENDEUR,True,207731dd-0852-5d7b-a189-fe311f1da192
+62d08ea6-f655-5191-b479-9cdfe91abd13,Auto-entrepreneur Benslimane Textile Casablanca #2,"372 Rue Hassan II, quartier Racine, Casablanca",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+f7b2de2d-ef16-537e-8811-d98d8ab2f826,SARL AU Naciri Supérette Tétouan,"142 Rue Ibn Sina, quartier Sidi Ghanem, Tétouan",PME,True,438846f4-c485-546c-814c-db170e897112
+97d4da6a-8484-57d3-94a4-b0bd7c2a85f7,SARL Zeroual Boutique Meknès,"285 Rue Des Palmiers, quartier Sidi Maârouf, Meknès",REVENDEUR,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+ac89d365-a6fd-5268-bc27-9207edf932ee,SNC Kettani Supérette Rabat,"242 Avenue Anfa, quartier Gauthier, Rabat",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+632604c7-010b-5f0d-b0f6-01580b6faffa,Auto-entrepreneur Rami Garage Marrakech,"144 Résidence Al Amal, quartier Bettana, Marrakech",REVENDEUR,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+c267300b-8133-55df-b5f7-afe7e2c86290,SARL Daoudi Grossiste Marrakech,"17 Résidence Anfa, quartier Bettana, Marrakech",GRAND_COMPTE,True,207731dd-0852-5d7b-a189-fe311f1da192
+2702fc53-3fcd-5041-b1bd-8028e48b8e7a,Sanaa Errahmani,"170 Résidence Des Orangers, quartier Bettana, Meknès",PARTICULIER,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+9586be55-e404-535d-abc7-07e4789d52db,SA Benjelloun Textile Casablanca,"11 Boulevard Al Massira, quartier Beausejour, Casablanca",PME,True,438846f4-c485-546c-814c-db170e897112
+f64bc971-faed-5799-abc3-b5f4ef465417,Fatima Sekkat,"363 Boulevard Ibn Sina, quartier Racine, Casablanca",PARTICULIER,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+435932e2-4568-56aa-aba9-d408eaf2b7bc,SARL AU Zeroual Distribution Casablanca #2,"388 Boulevard Moulay Ismail, quartier Maârif, Casablanca",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+565bcff3-8d57-5e77-9c6a-00f6a0269438,SARL Berrada Boutique Casablanca,"186 Avenue Anfa, quartier Sidi Ghanem, Casablanca",GRAND_COMPTE,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+4e0278c1-8378-53e8-9213-a16079261a95,Hicham Zeroual,"29 Avenue Al Boustane, quartier Guéliz, Casablanca",PARTICULIER,True,207731dd-0852-5d7b-a189-fe311f1da192
+edc54e7d-59f7-5489-987b-32d4a9509239,Omar Daoudi,,PARTICULIER,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+8a691146-e1c1-59c0-9829-8a304b2a5ee3,SA Cherkaoui Textile Tétouan,"276 Lot Moulay Ismail, quartier Oulfa, Tétouan",REVENDEUR,True,438846f4-c485-546c-814c-db170e897112
+c59373d9-a351-5fba-b352-cc729af14b29,Younes El Fassi,"333 Résidence Anfa, quartier Narjiss, Casablanca",PARTICULIER,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+20961523-44c0-57e2-a600-574460109a94,Auto-entrepreneur El Khattabi Quincaillerie Tanger,"141 Lot Hassan II, quartier Tabriquet, Tanger",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+74c3dbab-d76b-55b6-8ba7-5f161f1fb6b6,Hamza Hajji,"259 Résidence Ibn Battouta, quartier Racine, Rabat",PARTICULIER,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+f1b3eccc-8981-545b-95bc-dbc6fcf52a29,SARL AU Guerraoui Plomberie Tanger,"430 Allée Des Écoles, quartier Beausejour, Tanger",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+6eb3b782-377c-5c6c-a829-c6b76624f857,SARL Benjelloun Menuiserie Marrakech,"69 Résidence Al Massira, quartier Oulfa, Marrakech",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+d95b835a-d299-531f-b731-47a7cab09a1e,SARL AU Chraibi Supérette Casablanca,,PME,True,438846f4-c485-546c-814c-db170e897112
+7f2d49cd-5e52-5ab5-8d40-c3e4639fa6b3,SARL Belghiti Supérette Oujda,,GRAND_COMPTE,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+ef6f91c4-0177-5cae-a414-34042796637e,Auto-entrepreneur Sbai Pharmacie Béni Mellal,"381 Rue Ibn Battouta, quartier Oulfa, Béni Mellal",REVENDEUR,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+8246244b-3e91-5c56-8109-19271fa45bc5,Auto-entrepreneur Naciri Garage Fès,"164 Avenue Ibn Sina, quartier Oulfa, Fès",REVENDEUR,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+decb4508-63bd-5c51-80c6-8355244d22d1,SA Hajji Menuiserie Fès,"118 Résidence Anfa, quartier Guéliz, Fès",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+0c401915-eb8c-56e3-8063-fbce3f879699,Naima Daoudi,"136 Allée Moulay Ismail, quartier Beausejour, Tanger",PARTICULIER,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+bdd50f32-34ce-5bfa-8493-c3bed7ad640b,SA Mekouar Supérette Casablanca,"275 Boulevard Al Massira, quartier Oulfa, Casablanca",PME,True,438846f4-c485-546c-814c-db170e897112
+e9d17f74-9aa4-5bed-8b7b-8099aee18b40,SA Benjelloun Pâtisserie Casablanca,"111 Rue Des Palmiers, quartier Oulfa, Casablanca",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+5e53458f-50ce-5f09-81d7-b62aacd5b3b2,SNC Daoudi Pâtisserie Marrakech,"228 Allée Des Orangers, quartier Bourgogne, Marrakech",REVENDEUR,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+d60ddf36-6d1b-5f4d-9811-189bca4d522f,SARL Bouazza Plomberie Casablanca,"236 Boulevard Al Qods, quartier Sidi Maârouf, Casablanca",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+0cbf77b3-2838-5c7b-be0a-d3a2047b4d3f,SARL Sekkat Boutique Meknès,"18 Lot Des Orangers, quartier Tabriquet, Meknès",GRAND_COMPTE,True,207731dd-0852-5d7b-a189-fe311f1da192
+903e4bba-928a-50a1-8863-bb9aa4b95f27,Auto-entrepreneur Bakkali Pâtisserie Rabat,"350 Avenue Al Amal, quartier Bettana, Rabat",REVENDEUR,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+2f8e71c5-9a8c-5863-a2bd-21561e8df922,SA Kabbaj Restauration Rabat,,GRAND_COMPTE,True,438846f4-c485-546c-814c-db170e897112
+eb0dd7ef-a3ca-5c22-8e0e-01fcb6605be6,SARL Chraibi Pharmacie Casablanca,"467 Résidence Al Massira, quartier Sidi Ghanem, Casablanca",GRAND_COMPTE,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+3e8ec053-9e2a-51af-95df-7586dd3057c3,SNC El Fassi Menuiserie Béni Mellal,"390 Rue Des Orangers, quartier Narjiss, Béni Mellal",REVENDEUR,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+dc64e7ae-e88a-5212-9809-c4abdffa382a,SARL Boukhris Menuiserie Casablanca,"70 Avenue Hassan II, quartier Sidi Maârouf, Casablanca",GRAND_COMPTE,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+d8908c71-1ac0-5907-91f8-3edb9aecdd1e,Bilal Boukhris,,PARTICULIER,True,207731dd-0852-5d7b-a189-fe311f1da192
+23ddf01c-bc54-5b89-9260-5bffd68b7ab7,SA Lamrani Distribution Casablanca,"466 Résidence Al Boustane, quartier Bourgogne, Casablanca",REVENDEUR,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+089d8ace-e7af-5ee4-a0e4-0db6dfc53128,SARL Guerraoui Restauration Fès,"413 Lot Ibn Battouta, quartier Oulfa, Fès",GRAND_COMPTE,True,438846f4-c485-546c-814c-db170e897112
+128cae9a-1343-5ccc-9c74-92fce0c38acc,SNC Belkadi Pâtisserie Nador,"354 Allée Al Qods, quartier Bettana, Nador",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+799240d8-f7ac-5d68-8a45-69ab1533f7c4,SARL AU Guerraoui Distribution Casablanca,"123 Lot Al Amal, quartier Tabriquet, Casablanca",GRAND_COMPTE,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+e1667b2f-2cea-5b57-b570-34f48edeb998,SA Ouali Épicerie Tétouan,"385 Rue Al Qods, quartier Tabriquet, Tétouan",REVENDEUR,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+89f066b2-c2d9-5003-ab5b-f751e42f355a,SARL AU Naciri Distribution Casablanca,"226 Avenue Ibn Battouta, quartier Médina, Casablanca",GRAND_COMPTE,True,207731dd-0852-5d7b-a189-fe311f1da192
+da710f3e-94c9-55ad-9923-9aed06b0fd1a,Mehdi Bouazza,"210 Avenue Des Palmiers, quartier Médina, Fès",PARTICULIER,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+f84b11a9-ef97-55c8-ae0a-a1b24260beee,Auto-entrepreneur Sekkat Plomberie Casablanca,"265 Boulevard Zerktouni, quartier Bourgogne, Casablanca",PME,True,438846f4-c485-546c-814c-db170e897112
+18a4a8f6-11a5-59a3-b1c2-dbefbcf7f44b,SA Kabbaj Quincaillerie Tanger,"440 Boulevard Al Boustane, quartier Tabriquet, Tanger",REVENDEUR,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+d10f5beb-1dcb-5a8d-b212-f552c5eae21e,Auto-entrepreneur Moutawakil Boutique Fès,"168 Allée Oued Sebou, quartier Narjiss, Fès",GRAND_COMPTE,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+fbd5de6a-7343-5357-baaa-6d0e8dfdccf1,Auto-entrepreneur Chraibi Électricité Tanger,"243 Boulevard Zerktouni, quartier Narjiss, Tanger",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+05a0e44e-75d0-51ec-b5be-d44e3b2e2ba3,SARL Mansouri Boulangerie Casablanca,"326 Rue Des Écoles, quartier Hay Hassani, Casablanca",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+76113fe5-7419-562a-bded-ed82b75050f5,Auto-entrepreneur Zeroual Boutique Meknès,"5 Rue Zerktouni, quartier Oulfa, Meknès",REVENDEUR,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+90889c57-d89b-5929-a883-24383c3cee98,Hamza Boukhris,"148 Allée Ibn Sina, quartier Maârif, Béni Mellal",PARTICULIER,True,438846f4-c485-546c-814c-db170e897112
+13a433bf-a925-5022-a1ed-1716ac5b3393,SNC Bouhaddou Épicerie Tanger,"281 Boulevard Anfa, quartier Sidi Maârouf, Tanger",GRAND_COMPTE,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+d5cb6ef5-6961-5f1a-a553-29e06742c48b,Auto-entrepreneur Lahlou Grossiste Fès,"284 Boulevard Des Palmiers, quartier Bettana, Fès",GRAND_COMPTE,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+9dca579d-ca72-57f8-9e84-74677d5997b5,Auto-entrepreneur Tazi Commerce Agadir,"280 Rue Al Qods, quartier Médina, Agadir",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+794a4180-d55a-5718-838b-2ee0a273177f,SA Bouhaddou Négoce Casablanca,"106 Rue Ibn Sina, quartier Sidi Ghanem, Casablanca",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+bd045cac-5954-5801-99e6-7e00494b0bcc,Reda Sekkat,"398 Allée Des Écoles, quartier Racine, Oujda",PARTICULIER,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+49c15444-dac9-5569-9500-cd9400b10165,Zakaria Zniber,"415 Allée Moulay Ismail, quartier Maârif, Casablanca",PARTICULIER,True,438846f4-c485-546c-814c-db170e897112
+67922368-51b1-540d-bd89-bb29ec5da14f,Kamal Naciri,"173 Résidence Zerktouni, quartier Bettana, Agadir",PARTICULIER,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+5d58ec10-bb77-5b45-a95c-5a9ec98ff78f,Auto-entrepreneur El Amrani Boutique Casablanca,"463 Avenue Al Massira, quartier Sidi Ghanem, Casablanca",GRAND_COMPTE,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+c9c42a21-4885-5294-83d7-a19b25ac2166,Auto-entrepreneur Mansouri Électricité Casablanca,"416 Rue Des Orangers, quartier Sidi Maârouf, Casablanca",PME,False,b20773cd-3a3b-549c-b54c-8f6163a24407
+b258ca18-60f3-59d7-9459-a7f81d49444b,SA Bouhaddou Textile Tanger,"337 Allée Al Boustane, quartier Gauthier, Tanger",REVENDEUR,True,207731dd-0852-5d7b-a189-fe311f1da192
+c9dc7f2c-728f-5bb2-afe8-d85b9fedf55e,SA Chafik Informatique Tanger,"458 Allée Moulay Ismail, quartier Oulfa, Tanger",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+ae783ecd-f437-5d49-8b6b-5786c410b08f,SA Zniber Électricité Oujda,"401 Avenue Ibn Battouta, quartier Tabriquet, Oujda",REVENDEUR,True,438846f4-c485-546c-814c-db170e897112
+4a0c6bca-b5e5-5c8d-9350-8cdc66ca497d,SNC Kettani Plomberie Nador,"87 Allée Hassan II, quartier Sidi Maârouf, Nador",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+6b88d62a-3d3b-5ce5-8ea1-1f530d06ecd7,SARL Sbai Café Casablanca #2,"330 Boulevard Al Boustane, quartier Maârif, Casablanca",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+2083ef86-5c4d-5a95-9c27-5f8b939b1ec3,Douaa Lamrani,"298 Résidence Des Orangers, quartier Racine, Casablanca",PARTICULIER,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+e6284811-e657-5d2f-a013-55da50bb6b15,SNC Berrada Informatique Rabat,"113 Allée Ibn Sina, quartier Beausejour, Rabat",PME,False,207731dd-0852-5d7b-a189-fe311f1da192
+675dd8dc-b1a7-50e0-a7f5-4ac0f7b5db25,Loubna Bouhlal,,PARTICULIER,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+81b8f193-f4f0-5ae5-99a4-f94ecd87719d,Auto-entrepreneur Kettani Menuiserie Tanger,"222 Rue Hassan II, quartier Beausejour, Tanger",PME,True,438846f4-c485-546c-814c-db170e897112
+497a98ee-d7d4-567b-a34a-ce0ac4ece554,SARL Ziani Pâtisserie Oujda,"357 Boulevard Al Massira, quartier Oulfa, Oujda",GRAND_COMPTE,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+ca7232ef-efbe-5af3-83c0-5f9488488d50,SARL Benjelloun Informatique Agadir,,PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+61aeeaa4-616e-5f1c-9fc4-834146bcefe2,SARL Fadili Supérette Casablanca,"247 Résidence Des Orangers, quartier Maârif, Casablanca",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+7185e232-3d70-52a2-abd7-3491d38c37cf,SA Benali Quincaillerie Tanger,"99 Avenue Des Palmiers, quartier Bourgogne, Tanger",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+7f275b46-2a4d-5ac1-b3df-0bfdb7fc6f9d,SNC Sefrioui Garage Marrakech,"63 Avenue Zerktouni, quartier Racine, Marrakech",GRAND_COMPTE,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+b9332b84-8a5e-5917-bd8b-6aa9ccfdc2b6,Auto-entrepreneur Fadili Boutique Tanger,"145 Avenue Des Écoles, quartier Narjiss, Tanger",REVENDEUR,True,438846f4-c485-546c-814c-db170e897112
+1ee74679-b369-57af-a49e-c56ac0b707f1,Kenza Boukhris,"199 Rue Des Orangers, quartier Bourgogne, Casablanca",PARTICULIER,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+a030cb5b-aab7-5671-8e51-069c94b4ade5,SA Ziani Grossiste Rabat,"73 Avenue Des Écoles, quartier Beausejour, Rabat",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+fa262677-5a76-5540-b03a-89857bd73b13,SARL AU Benali Restauration Rabat,"404 Boulevard Ibn Sina, quartier Aïn Sebaâ, Rabat",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+a1f8b893-6a03-54dd-89ad-becc7bf8ec0c,SA Lazrak Quincaillerie Casablanca,"443 Résidence Al Qods, quartier Médina, Casablanca",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+86a7e2ba-0f8a-52ff-8208-dd7c2790c5be,SARL AU El Amrani Épicerie Agadir,"236 Allée Zerktouni, quartier Racine, Agadir",REVENDEUR,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+569e087e-f1a3-54e9-9957-88302cad01d0,SA Belghiti Quincaillerie Casablanca,"141 Allée Des Orangers, quartier Médina, Casablanca",REVENDEUR,True,438846f4-c485-546c-814c-db170e897112
+09808239-6a94-5d4b-8fca-a2da4b1cd14f,SA Sekkat Supérette Marrakech,"19 Boulevard Des Écoles, quartier Narjiss, Marrakech",GRAND_COMPTE,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+0225b63d-9b1d-5a94-b66a-3324c834929f,SA El Fassi Menuiserie Tanger,"177 Rue Anfa, quartier Tabriquet, Tanger",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+f4b3bcee-f007-512a-ae8a-b100ce65b547,SARL AU Ouali Pharmacie Kénitra,"110 Lot Al Boustane, quartier Sidi Ghanem, Kénitra",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+4f37166a-6dea-55a6-9ca5-2fd36ff02d02,Auto-entrepreneur Sefrioui Commerce Casablanca,"90 Rue Al Qods, quartier Bettana, Casablanca",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+062c8e08-3634-55ee-b9f7-92822802a1e2,SNC Belghiti Restauration Casablanca,"148 Résidence Zerktouni, quartier Hay Hassani, Casablanca",GRAND_COMPTE,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+7c71f668-ad3a-53d2-a479-925190b06bf5,Amina Naciri,"195 Lot Moulay Ismail, quartier Hay Hassani, Casablanca",PARTICULIER,True,438846f4-c485-546c-814c-db170e897112
+661a0431-3a55-51b4-bf4d-81c79e7131d3,SNC El Fassi Quincaillerie Rabat,,PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+1db2f31f-1f29-5696-8935-12e8c0bf6acb,SNC Errahmani Informatique Casablanca,"376 Allée Al Amal, quartier Aïn Sebaâ, Casablanca",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+c97cb940-2913-5806-a059-91e4723f7bbc,SARL AU Bouhlal Pâtisserie Agadir,,GRAND_COMPTE,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+8e24cf5a-ef04-59d2-8b59-612be0dfc48c,SARL AU Sqalli Menuiserie Casablanca,,REVENDEUR,True,207731dd-0852-5d7b-a189-fe311f1da192
+6b51fe56-54ff-5151-b55c-474a279cb8bd,SA Rami Café Casablanca #2,"280 Boulevard Des Orangers, quartier Sidi Maârouf, Casablanca",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+6c08b276-2d23-54c1-9036-e648ce8176d1,SARL Tazi Grossiste Rabat,"256 Rue Des Orangers, quartier Gauthier, Rabat",PME,True,438846f4-c485-546c-814c-db170e897112
+623278be-6216-5dc4-8a40-6e8fe9d78c10,SNC Bennis Boutique Agadir,"108 Allée Anfa, quartier Hay Hassani, Agadir",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+717e8329-58bd-5c7f-891c-2b5696281793,SARL Benjelloun Boutique Oujda,"164 Boulevard Mohammed V, quartier Racine, Oujda",REVENDEUR,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+c60a9b55-da07-55e2-ad06-6ca2ed1d4f80,Auto-entrepreneur Rami Distribution Salé,"271 Rue Des Écoles, quartier Maârif, Salé",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+426883b1-6361-5363-bdb5-c14599720aa8,Zineb El Khattabi,"295 Lot Anfa, quartier Gauthier, Marrakech",PARTICULIER,True,207731dd-0852-5d7b-a189-fe311f1da192
+5829a803-8f59-57c2-9c18-3a3f4604070b,Auto-entrepreneur Lahlou Garage Salé,"44 Lot Al Qods, quartier Maârif, Salé",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+a19e0317-8679-56e4-af34-1e106672a7ae,SARL Mansouri Négoce Fès,,PME,False,438846f4-c485-546c-814c-db170e897112
+2e1a33fb-687a-5bca-8923-ec0c5f209c34,Zineb Lamrani,"280 Rue Hassan II, quartier Beausejour, Casablanca",PARTICULIER,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+21b9f6e7-d56f-5082-a2e7-4cdc014c4b18,Soukaina Mansouri,,PARTICULIER,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+f184d1bf-a9d7-5e13-a738-b31b46a528e0,SA Benjelloun Restauration Agadir,"140 Boulevard Al Boustane, quartier Tabriquet, Agadir",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+70f89252-d8b7-58a0-ae46-ba3a43cf8a56,Hajar Lazrak,"324 Allée Zerktouni, quartier Médina, Casablanca",PARTICULIER,True,207731dd-0852-5d7b-a189-fe311f1da192
+0f765fdd-d3bc-5c2d-ab9b-3baca0f93e02,SA Lazrak Café Fès,"324 Boulevard Hassan II, quartier Gauthier, Fès",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+572db2fd-cdc4-58ce-905d-39231dfe8936,Auto-entrepreneur Sqalli Électricité Tanger,"53 Avenue Al Massira, quartier Beausejour, Tanger",PME,True,438846f4-c485-546c-814c-db170e897112
+4491951d-475e-563f-b22e-4b925ab9339b,Sanaa Benslimane,"357 Boulevard Des Palmiers, quartier Sidi Ghanem, Tanger",PARTICULIER,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+bd268189-e39e-5e8a-a2ac-440000191d10,SARL AU Lazrak Électricité Casablanca,"362 Allée Moulay Ismail, quartier Bourgogne, Casablanca",REVENDEUR,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+58ab66a5-0240-5a6c-b35c-f74eec8d7037,Auto-entrepreneur Sefrioui Restauration Fès,"377 Allée Zerktouni, quartier Maârif, Fès",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+454cd50d-6955-5138-ab26-b3f81edfc428,SARL AU Belkadi Plomberie Oujda,"320 Avenue Oued Sebou, quartier Tabriquet, Oujda",REVENDEUR,True,207731dd-0852-5d7b-a189-fe311f1da192
+8ada0268-3571-5843-aceb-82c7673b9b34,Auto-entrepreneur Bouhaddou Hôtellerie Casablanca,"351 Boulevard Oued Sebou, quartier Tabriquet, Casablanca",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+8c4e62b7-7b8d-5b42-8bcb-a5f514d1f0d4,SARL Cherkaoui Plomberie Rabat,"2 Lot Moulay Ismail, quartier Oulfa, Rabat",GRAND_COMPTE,True,438846f4-c485-546c-814c-db170e897112
+2826d456-8eb9-5c85-92c6-aaf1459156ac,Sara Cherkaoui,"219 Boulevard Al Boustane, quartier Sidi Ghanem, Casablanca",PARTICULIER,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+5b6037b8-af66-5ea2-abb7-a04fe3910372,SNC Lamrani Commerce Casablanca,"157 Rue Ibn Battouta, quartier Hay Hassani, Casablanca",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+5b098ddd-ed59-5350-875b-85d9a0f215f1,SA Naciri Négoce Nador,"236 Rue Mohammed V, quartier Bourgogne, Nador",REVENDEUR,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+ef5140d0-8443-5e69-a029-b047ffc7437a,SNC Bakkali Café Tanger,"437 Allée Al Massira, quartier Gauthier, Tanger",REVENDEUR,True,207731dd-0852-5d7b-a189-fe311f1da192
+2abf7b61-254e-5597-b42b-6958f3604e50,SARL Ait Taleb Négoce Rabat,"73 Allée Al Boustane, quartier Bourgogne, Rabat",REVENDEUR,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+93f15bd0-afea-58c7-a2c0-058afb9efb28,SNC Bouhlal Pâtisserie Casablanca,"53 Lot Ibn Battouta, quartier Narjiss, Casablanca",PME,True,438846f4-c485-546c-814c-db170e897112
+06d3eaf5-b43c-5b78-9022-9b9ae197567e,Khalid El Fassi,"299 Rue Des Palmiers, quartier Gauthier, Nador",PARTICULIER,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+9d37f3f5-72b7-5182-9d19-0bef03b801d1,SARL AU Benjelloun Plomberie Casablanca,"267 Lot Anfa, quartier Sidi Ghanem, Casablanca",REVENDEUR,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+5b08a85e-a96a-5aae-8e97-f3e57249889c,SARL El Amrani Garage Salé,"32 Avenue Anfa, quartier Racine, Salé",REVENDEUR,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+5b836c92-b762-5582-9d9d-9f636793ab26,SA Belkadi Boutique Casablanca,"145 Résidence Al Massira, quartier Hay Hassani, Casablanca",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+b8bc6fc5-4d87-5e8e-bfd6-db17563adcc7,SA Bouhaddou Menuiserie Casablanca,"193 Rue Al Amal, quartier Narjiss, Casablanca",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+873645a0-74c2-51c2-839c-bd8467dfbb7e,SA Benjelloun Grossiste Fès,"230 Lot Mohammed V, quartier Hay Hassani, Fès",GRAND_COMPTE,True,438846f4-c485-546c-814c-db170e897112
+00047d76-29fd-5fcb-af06-e4f08161821c,Auto-entrepreneur Ouali Pâtisserie Casablanca,"40 Allée Zerktouni, quartier Aïn Sebaâ, Casablanca",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+83fc53a4-721c-5098-8a00-b13f4f0b8edf,SA Mansouri Supérette Fès,"385 Résidence Des Orangers, quartier Guéliz, Fès",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+ae69d890-7974-592c-92db-b1b20c96adcd,SARL El Idrissi Menuiserie Casablanca,"267 Lot Al Amal, quartier Oulfa, Casablanca",REVENDEUR,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+9d05183f-26d3-5d36-b926-4fb113d7b3c7,Wafaa Rami,"228 Boulevard Al Amal, quartier Bettana, Salé",PARTICULIER,True,207731dd-0852-5d7b-a189-fe311f1da192
+d1274f57-4cf0-54d0-b6e4-2b271e62e292,SARL Hajji Menuiserie Agadir,"144 Boulevard Mohammed V, quartier Sidi Maârouf, Agadir",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+74ca3b8d-e1e3-5aa2-8b79-fcee44b08387,SNC El Amrani Négoce Salé,"354 Rue Des Palmiers, quartier Hay Hassani, Salé",PME,True,438846f4-c485-546c-814c-db170e897112
+a4bc8c89-1f25-52fa-8249-cb45e99e6e8a,SARL AU Chafik Négoce Casablanca,"97 Allée Moulay Ismail, quartier Maârif, Casablanca",REVENDEUR,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+fcdce3d6-5150-5a1c-8c17-49cacd45ec30,SARL Chraibi Pharmacie Salé,"126 Résidence Ibn Battouta, quartier Médina, Salé",GRAND_COMPTE,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+2f0854db-9fc1-5042-aa7d-4f6b400b2acf,Badr Bennani,"184 Résidence Al Qods, quartier Oulfa, Nador",PARTICULIER,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+42374ffa-f6c0-5b8c-b898-d3532bd5cfb0,Auto-entrepreneur Zniber Pâtisserie Casablanca,"284 Résidence Al Qods, quartier Aïn Sebaâ, Casablanca",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+1a7b10da-355e-58bd-9d81-6cbd79a841bf,Auto-entrepreneur Mekouar Informatique Casablanca,"263 Lot Des Orangers, quartier Sidi Ghanem, Casablanca",GRAND_COMPTE,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+32bf12d8-04dd-5a1c-926e-07cde5bf1df7,SARL Belghiti Distribution Meknès,"28 Boulevard Hassan II, quartier Racine, Meknès",PME,True,438846f4-c485-546c-814c-db170e897112
+a96623b9-b1bf-56eb-86d5-1758e3efcfea,Abdellah Sbai,"361 Lot Des Palmiers, quartier Médina, Casablanca",PARTICULIER,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+247e2a10-5f5e-5c4f-a473-4257942b6907,SNC Tazi Café Fès,"23 Lot Anfa, quartier Narjiss, Fès",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+0d3f1fc2-581a-5f76-91cc-ba0292aec98c,SA Hajji Garage Agadir,"347 Résidence Al Massira, quartier Maârif, Agadir",REVENDEUR,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+6fd1e45d-329b-5b17-96a5-da1d88fb3534,SARL Rami Plomberie Casablanca,"263 Rue Al Amal, quartier Oulfa, Casablanca",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+f02f7399-a720-5beb-bbc9-ab864ba99414,Auto-entrepreneur Belkadi Hôtellerie Marrakech,"167 Rue Al Amal, quartier Bettana, Marrakech",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+88504ef8-ed5b-5199-856f-731956e2032a,Meryem Naciri,"450 Avenue Al Amal, quartier Tabriquet, Marrakech",PARTICULIER,True,438846f4-c485-546c-814c-db170e897112
+4e11f8ae-b2fd-53de-9308-2d08224dedfc,SA Bakkali Boulangerie Casablanca,"190 Rue Al Qods, quartier Sidi Maârouf, Casablanca",GRAND_COMPTE,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+c79f46c0-f4cc-5f07-9217-8cbb681c14fd,Auto-entrepreneur Daoudi Négoce Kénitra,"158 Lot Al Massira, quartier Oulfa, Kénitra",GRAND_COMPTE,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+01d682b4-abb2-5ef0-90bc-4e0da4344097,SNC Mekouar Boulangerie Casablanca,"107 Allée Moulay Ismail, quartier Sidi Ghanem, Casablanca",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+77442e1d-a7a6-5ea1-8412-e337ec0a3328,Douaa Sqalli,"132 Boulevard Mohammed V, quartier Sidi Maârouf, Rabat",PARTICULIER,True,207731dd-0852-5d7b-a189-fe311f1da192
+b44a45b8-81bb-5d2f-805d-76b3cb10e2d7,Auto-entrepreneur Bouhlal Garage Oujda,"351 Allée Al Qods, quartier Oulfa, Oujda",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+b2f154ff-0eb0-5131-8f67-a68027571f2a,SARL Hajji Supérette Casablanca,"143 Résidence Al Massira, quartier Narjiss, Casablanca",GRAND_COMPTE,True,438846f4-c485-546c-814c-db170e897112
+c750da43-113e-5753-881a-8edd1b76f5a9,Ismail Bouhlal,"154 Avenue Al Amal, quartier Hay Hassani, Meknès",PARTICULIER,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+f76d46b7-06e6-5181-bb4f-270f3952a13b,Auto-entrepreneur Hajji Commerce Casablanca,"464 Résidence Zerktouni, quartier Oulfa, Casablanca",REVENDEUR,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+96a0ccec-ee1d-59a1-8db9-2e1b9b2740b2,Ghizlane Sbai,"243 Boulevard Al Qods, quartier Gauthier, Tanger",PARTICULIER,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+3481975d-4bd0-5b94-b1b1-61377738896c,Auto-entrepreneur Bouhlal Pâtisserie Casablanca,"226 Boulevard Anfa, quartier Bettana, Casablanca",REVENDEUR,True,207731dd-0852-5d7b-a189-fe311f1da192
+e35bb59c-ed08-5f58-b57e-12112bf5abc5,SARL AU Berrada Négoce Fès,"80 Résidence Ibn Sina, quartier Maârif, Fès",REVENDEUR,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+0b86e1f6-6e36-52f6-bb3d-2778b5c18f5a,SARL AU Kettani Pharmacie Agadir,"186 Rue Al Boustane, quartier Aïn Sebaâ, Agadir",PME,True,438846f4-c485-546c-814c-db170e897112
+2cc27fb3-ae4f-56c8-92c0-f0dda9a4e426,Auto-entrepreneur Benjelloun Garage Oujda,"24 Lot Des Écoles, quartier Sidi Maârouf, Oujda",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+2f43a9a6-4b9c-56e1-b90f-839bc674c592,SARL Ait Taleb Menuiserie Nador,"70 Lot Ibn Sina, quartier Narjiss, Nador",REVENDEUR,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+f9a5ec1a-bcc4-5d61-a77b-c1623bd24407,SA Naciri Garage Fès,"58 Rue Mohammed V, quartier Beausejour, Fès",REVENDEUR,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+a5dbee68-f031-5e2d-bb5a-af0d320c3add,Ismail Belghiti,"339 Rue Des Orangers, quartier Oulfa, Agadir",PARTICULIER,True,207731dd-0852-5d7b-a189-fe311f1da192
+eaafba41-2068-5d3e-aa01-42771b264b63,SA Benjelloun Textile Tanger,"256 Rue Ibn Sina, quartier Sidi Ghanem, Tanger",REVENDEUR,False,d867bf8b-98ae-5502-9aae-c20426be21d8
+e03427c6-543d-567a-99d5-b9d8e36cf810,SARL AU Benali Menuiserie Tétouan,"338 Lot Des Orangers, quartier Hay Hassani, Tétouan",PME,True,438846f4-c485-546c-814c-db170e897112
+7729bae2-0786-5b94-886a-c8ec2ec98665,SARL Boukhris Électricité Fès,"251 Rue Al Amal, quartier Hay Hassani, Fès",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+9f7a9fbf-dd4d-5374-8680-53b15dd906fa,SARL AU Sekkat Textile Kénitra,"458 Avenue Ibn Battouta, quartier Sidi Maârouf, Kénitra",REVENDEUR,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+5fb96365-7c92-58d7-bfbf-94b34dbba91d,Auto-entrepreneur Alaoui Menuiserie Casablanca,"201 Résidence Mohammed V, quartier Sidi Ghanem, Casablanca",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+8a168171-bb37-5440-92e6-09387947e7be,SARL Rami Garage Tanger,"162 Résidence Oued Sebou, quartier Hay Hassani, Tanger",REVENDEUR,True,207731dd-0852-5d7b-a189-fe311f1da192
+affab2c5-e181-5e52-9a3c-51d7e3cda7ea,SARL AU Hajji Pâtisserie Salé,"39 Lot Ibn Battouta, quartier Racine, Salé",REVENDEUR,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+e3edeccc-dc58-5359-89b5-c46e64425262,SA Guerraoui Grossiste Casablanca,"408 Boulevard Ibn Sina, quartier Beausejour, Casablanca",GRAND_COMPTE,True,438846f4-c485-546c-814c-db170e897112
+caf02d8e-5929-579d-8e9b-bbec8bc7a954,SNC Sekkat Négoce Casablanca,"359 Boulevard Moulay Ismail, quartier Racine, Casablanca",REVENDEUR,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+08e81346-6ce1-50b9-8b46-86c94bf0f227,SA Rami Grossiste Béni Mellal,"338 Allée Des Palmiers, quartier Hay Hassani, Béni Mellal",REVENDEUR,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+97efc70b-e4b0-58e4-b6cf-d4e61fb06ffb,Naima Ouali,"432 Lot Anfa, quartier Racine, Rabat",PARTICULIER,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+54b3ffe5-046f-58a8-be56-4bef8ee2b355,SA Belghiti Commerce Casablanca,"133 Rue Hassan II, quartier Bourgogne, Casablanca",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+ae8a92b5-9b37-54fd-9a0a-c40deb8ce1ef,SARL El Idrissi Boutique Casablanca,"297 Boulevard Des Orangers, quartier Sidi Ghanem, Casablanca",REVENDEUR,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+8cb7692c-8ced-5f9f-a504-0f957e369613,Auto-entrepreneur Bennis Restauration Rabat,"396 Boulevard Oued Sebou, quartier Bourgogne, Rabat",PME,True,438846f4-c485-546c-814c-db170e897112
+5cc75fe6-3124-53be-9a32-51b7af8bf6b9,SARL AU Hassouni Épicerie Fès,"400 Avenue Al Massira, quartier Sidi Maârouf, Fès",PME,False,f93a593b-2145-525e-9cd9-6c8feadf1e22
+1960fa84-97df-55c6-a023-090f591073ca,SA Ait Taleb Restauration Safi,"301 Lot Anfa, quartier Narjiss, Safi",GRAND_COMPTE,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+29b4d48f-df1c-5879-9f2a-6158e31389bb,Mourad Lamrani,"413 Rue Al Amal, quartier Racine, Nador",PARTICULIER,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+ac1c6460-8765-58fb-a21c-18faadc2bfcd,Kenza Bouazza,"318 Rue Mohammed V, quartier Gauthier, Fès",PARTICULIER,True,207731dd-0852-5d7b-a189-fe311f1da192
+6fb0e82f-d92c-5a9d-94d6-d1c95ddf9650,Auto-entrepreneur Kettani Textile Salé,"127 Lot Ibn Battouta, quartier Sidi Ghanem, Salé",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+1a260846-9a91-5745-a348-b6bdaa9ca969,Auto-entrepreneur Hajji Café Casablanca,"453 Rue Ibn Battouta, quartier Tabriquet, Casablanca",REVENDEUR,True,438846f4-c485-546c-814c-db170e897112
+db0d1225-f387-5095-99c5-f33eea8ce749,SNC Hassouni Distribution Oujda,"211 Rue Des Orangers, quartier Aïn Sebaâ, Oujda",GRAND_COMPTE,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+81448fce-3849-599f-89c0-1ea6c52eee88,SARL Cherkaoui Négoce Casablanca,"229 Avenue Mohammed V, quartier Narjiss, Casablanca",REVENDEUR,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+a5f84a9f-5120-59d4-8d45-956938119821,Auto-entrepreneur Zniber Négoce Casablanca,"347 Boulevard Des Orangers, quartier Tabriquet, Casablanca",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+15d9c867-749f-5102-aa4d-65d1939e9c11,Auto-entrepreneur Ouazzani Supérette Béni Mellal,"272 Rue Des Écoles, quartier Bettana, Béni Mellal",REVENDEUR,False,207731dd-0852-5d7b-a189-fe311f1da192
+e7529aca-f4d2-5167-af0f-b8e042f92c95,Auto-entrepreneur Benslimane Textile Oujda,"469 Boulevard Ibn Sina, quartier Tabriquet, Oujda",GRAND_COMPTE,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+d46575c8-b800-50e4-aba0-4e23eddc1ef8,Auto-entrepreneur El Fassi Commerce Casablanca,"311 Boulevard Mohammed V, quartier Sidi Maârouf, Casablanca",REVENDEUR,True,438846f4-c485-546c-814c-db170e897112
+0a41ad80-931a-54f7-a1af-31b4e9e5f8b5,SARL AU Errahmani Boutique Fès,"200 Avenue Oued Sebou, quartier Médina, Fès",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+b5f99e30-a928-510b-8272-136755de4060,SARL Lahlou Quincaillerie Tanger,"228 Résidence Al Boustane, quartier Bourgogne, Tanger",REVENDEUR,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+d6cfa519-483d-5157-8066-edc07cbc44ed,SARL AU Sqalli Boulangerie Casablanca,"406 Rue Hassan II, quartier Aïn Sebaâ, Casablanca",REVENDEUR,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+97d47134-ca7e-5431-9b80-c5440515588d,Auto-entrepreneur Alaoui Commerce Casablanca,"40 Rue Mohammed V, quartier Médina, Casablanca",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+97fc6cd7-6ef3-5587-b853-49cc0dacad94,Auto-entrepreneur Kettani Distribution Casablanca,"141 Allée Moulay Ismail, quartier Beausejour, Casablanca",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+76d5e7b0-4cfc-5baa-b366-67df298a88f0,Kenza Berrada,"156 Allée Des Palmiers, quartier Guéliz, Marrakech",PARTICULIER,True,438846f4-c485-546c-814c-db170e897112
+107529f2-b111-56e7-9173-7fe8bec01522,SARL Bakkali Garage Rabat,"468 Lot Anfa, quartier Aïn Sebaâ, Rabat",REVENDEUR,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+522b415d-3040-54bd-a4fd-eab62e352feb,SA Bouhaddou Négoce Tanger,"34 Rue Hassan II, quartier Bourgogne, Tanger",GRAND_COMPTE,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+4affea8a-70fb-5ca7-af59-82cd95b3e68b,SARL AU El Idrissi Pharmacie Casablanca,"438 Avenue Al Boustane, quartier Sidi Maârouf, Casablanca",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+b40caa46-6723-539b-9d38-cd7b1b5b1b94,SA Sekkat Menuiserie Safi,"20 Boulevard Al Boustane, quartier Narjiss, Safi",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+71d68d5d-51ec-59ef-ac75-fbe5ac5d0bbf,Auto-entrepreneur Mekouar Boulangerie Fès,"141 Boulevard Hassan II, quartier Narjiss, Fès",REVENDEUR,False,d867bf8b-98ae-5502-9aae-c20426be21d8
+c55498ff-ecba-5600-9562-437c7d34c140,SA Bouhaddou Plomberie Kénitra,"349 Résidence Mohammed V, quartier Hay Hassani, Kénitra",REVENDEUR,True,438846f4-c485-546c-814c-db170e897112
+e857b0ba-18a1-549b-88e8-f911858f15dc,SARL AU Bennani Plomberie Casablanca,"237 Rue Des Écoles, quartier Maârif, Casablanca",GRAND_COMPTE,False,f93a593b-2145-525e-9cd9-6c8feadf1e22
+2c1b4224-6a80-5730-968c-59270382cc43,SNC Bennis Menuiserie Fès,"391 Rue Ibn Battouta, quartier Oulfa, Fès",REVENDEUR,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+2b79e590-675a-56e4-b075-af455b844619,SARL Ziani Plomberie Oujda,"315 Rue Oued Sebou, quartier Racine, Oujda",REVENDEUR,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+b1a056e0-057b-556f-9db6-d133befb9067,SARL Belghiti Commerce Casablanca,"36 Résidence Al Massira, quartier Aïn Sebaâ, Casablanca",REVENDEUR,True,207731dd-0852-5d7b-a189-fe311f1da192
+4a707590-e83a-56b2-8641-4aefe1ff3b48,SARL AU Sefrioui Boulangerie Casablanca,"74 Résidence Des Orangers, quartier Bettana, Casablanca",GRAND_COMPTE,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+6120ca3f-ecd8-5e3a-85d6-94865ab1b698,Auto-entrepreneur Sqalli Informatique Casablanca,"299 Lot Ibn Battouta, quartier Guéliz, Casablanca",PME,True,438846f4-c485-546c-814c-db170e897112
+d831f58f-c195-5199-8f04-f01563abf767,SARL Zniber Grossiste Casablanca,"126 Résidence Des Écoles, quartier Médina, Casablanca",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+9c62b2b8-a0e5-5ccb-bfb8-b919ac3af5be,SA Chraibi Plomberie Rabat,"396 Lot Des Orangers, quartier Beausejour, Rabat",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+b3284c9e-9d84-5edc-80ca-0d747c3e6605,SARL AU Lahlou Menuiserie Casablanca,"15 Lot Ibn Battouta, quartier Maârif, Casablanca",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+2082bad7-95c2-52b2-9408-37c97c8bba73,SNC Sefrioui Quincaillerie Casablanca,"173 Boulevard Anfa, quartier Médina, Casablanca",GRAND_COMPTE,True,207731dd-0852-5d7b-a189-fe311f1da192
+41478640-e651-5b4d-9017-1c80b1839f6b,SA Zeroual Menuiserie Fès,"45 Résidence Ibn Sina, quartier Racine, Fès",GRAND_COMPTE,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+bcf1be58-600a-59b4-999b-0a9ff7779c61,Auto-entrepreneur Chraibi Négoce Casablanca,"266 Résidence Ibn Sina, quartier Oulfa, Casablanca",REVENDEUR,True,438846f4-c485-546c-814c-db170e897112
+58c7b0c4-ef69-5e42-b503-565e11c62db0,SNC Naciri Négoce Casablanca,"142 Rue Ibn Battouta, quartier Gauthier, Casablanca",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+a5f94f19-c390-56d1-a301-fa99e3c72f9c,SARL Sbai Grossiste Fès,"339 Boulevard Oued Sebou, quartier Bettana, Fès",REVENDEUR,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+a522e2ef-1f69-53f9-aeed-ec15e062f293,SNC Lamrani Quincaillerie Casablanca,"2 Rue Anfa, quartier Hay Hassani, Casablanca",GRAND_COMPTE,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+866ce71d-6594-5da0-a467-434267c0a5f9,SARL Cherkaoui Textile Casablanca,"217 Résidence Des Écoles, quartier Bourgogne, Casablanca",REVENDEUR,True,207731dd-0852-5d7b-a189-fe311f1da192
+6c0526a3-c7ca-575b-b9ee-f811c86f815a,SARL AU Tazi Plomberie Casablanca,"186 Allée Al Massira, quartier Médina, Casablanca",PME,False,d867bf8b-98ae-5502-9aae-c20426be21d8
+b3fca195-703a-51f3-862c-e37c4426c833,Auto-entrepreneur Tazi Textile Casablanca,"133 Résidence Al Qods, quartier Médina, Casablanca",REVENDEUR,True,438846f4-c485-546c-814c-db170e897112
+6b3755e7-9098-5474-9591-02cb4c7492eb,SNC Bouazza Boutique Tanger,"98 Résidence Mohammed V, quartier Maârif, Tanger",REVENDEUR,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+2a260b48-3271-53f2-8220-75cf0c58ff95,SA Ziani Commerce Casablanca,"442 Résidence Al Amal, quartier Médina, Casablanca",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+cd497671-b0ef-5045-954d-52f7ffd4acc6,SARL AU Bouhlal Supérette Casablanca,"87 Lot Ibn Sina, quartier Sidi Maârouf, Casablanca",REVENDEUR,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+27194430-c6c3-5d61-846f-719cbd4057d4,SARL Sekkat Menuiserie Nador,"130 Boulevard Ibn Sina, quartier Oulfa, Nador",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+ca46c7d3-0305-5c40-ab74-eec227fa2bf4,Auto-entrepreneur Benjelloun Plomberie Tétouan,"68 Boulevard Des Écoles, quartier Hay Hassani, Tétouan",REVENDEUR,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+b1b037de-96b7-5e68-b649-0574b0536a6b,SARL AU Alaoui Boutique Casablanca,"326 Allée Hassan II, quartier Tabriquet, Casablanca",GRAND_COMPTE,False,438846f4-c485-546c-814c-db170e897112
+9ad25603-73e7-5c0c-b3f1-393bcc4c7ad9,SNC El Khattabi Hôtellerie Casablanca,"272 Rue Al Qods, quartier Guéliz, Casablanca",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+8ad49a8f-f2ff-5abc-a7aa-e470e4f388f2,SARL AU El Khattabi Épicerie Tanger,"359 Rue Ibn Battouta, quartier Bourgogne, Tanger",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+6b7dd136-5057-58fb-9fb7-ab551c5822c1,Naima El Fassi,"277 Boulevard Al Boustane, quartier Gauthier, Oujda",PARTICULIER,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+26eeac45-3ceb-5a69-820a-6c975a9b7440,SNC Kettani Plomberie Meknès,"424 Rue Al Massira, quartier Gauthier, Meknès",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+55b8bf16-d29e-5eff-b581-8870d2897ffb,SA Benali Épicerie Casablanca,"287 Lot Al Massira, quartier Beausejour, Casablanca",REVENDEUR,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+3397784e-261f-5966-bf05-37a2eab31552,SARL AU Kettani Menuiserie Casablanca,"444 Allée Al Massira, quartier Oulfa, Casablanca",PME,True,438846f4-c485-546c-814c-db170e897112
+27181330-8a16-5a51-bcfd-deb56125327b,SARL Benjelloun Supérette Rabat,"456 Avenue Hassan II, quartier Hay Hassani, Rabat",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+1274e44e-0c0b-5ba0-93ef-b38891fd0c25,SNC El Fassi Restauration Kénitra,"393 Boulevard Hassan II, quartier Bourgogne, Kénitra",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+3d2783f3-adb4-5217-a538-5ba612fdb183,Said Daoudi,"130 Résidence Al Qods, quartier Aïn Sebaâ, Kénitra",PARTICULIER,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+bf21e71f-08b7-5394-b8a9-30269f2bdb2b,SA Kabbaj Supérette Casablanca,"82 Boulevard Des Orangers, quartier Tabriquet, Casablanca",REVENDEUR,True,207731dd-0852-5d7b-a189-fe311f1da192
+185e8e32-5639-5346-bdbf-4c9fb8f8fa28,SARL AU Sbai Épicerie Marrakech,"451 Lot Al Qods, quartier Hay Hassani, Marrakech",GRAND_COMPTE,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+d4ea57ec-cf8f-5c42-acdc-efd931916b88,SA Errahmani Plomberie Casablanca,"150 Lot Ibn Battouta, quartier Bourgogne, Casablanca",REVENDEUR,True,438846f4-c485-546c-814c-db170e897112
+52bebd5b-4232-56b1-af24-cc8c1a68ac3e,SARL AU Sekkat Négoce Fès,"6 Boulevard Moulay Ismail, quartier Beausejour, Fès",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+d25f238b-7ff4-5be7-8864-ba481d674fe4,SARL Alaoui Épicerie Tétouan,"31 Boulevard Zerktouni, quartier Guéliz, Tétouan",GRAND_COMPTE,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+554f3004-f00d-544d-b583-7bf1f68de4b2,SNC Bouhlal Informatique Tanger,"68 Allée Des Palmiers, quartier Bettana, Tanger",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+3ead928d-d220-50ea-bf56-1286b1458311,SA El Khattabi Café Casablanca,"288 Allée Des Orangers, quartier Narjiss, Casablanca",GRAND_COMPTE,True,207731dd-0852-5d7b-a189-fe311f1da192
+782654e8-6e0c-5a06-a9f3-be8dc192f84e,SARL Ziani Supérette Marrakech,"472 Boulevard Mohammed V, quartier Guéliz, Marrakech",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+5d982f75-d9c9-5261-b7dd-e1b1a7de7494,SA Bouazza Menuiserie Rabat,"333 Avenue Al Qods, quartier Bettana, Rabat",REVENDEUR,True,438846f4-c485-546c-814c-db170e897112
+b8f47150-eedd-5860-80c2-b132edaeec1c,Auto-entrepreneur Kettani Garage Meknès,"101 Allée Al Massira, quartier Gauthier, Meknès",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+6b672480-ecdf-5545-b8b0-5c08114ccb35,Imane Kettani,"15 Boulevard Hassan II, quartier Oulfa, Casablanca",PARTICULIER,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+6af4be17-0ae4-5b06-b219-8c846af29e42,SNC Mansouri Grossiste Kénitra,,REVENDEUR,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+12ae12b1-1078-59da-89fb-05d6e5c05d39,Yassine Tazi,"53 Boulevard Al Boustane, quartier Bettana, Casablanca",PARTICULIER,True,207731dd-0852-5d7b-a189-fe311f1da192
+4868ac5c-5e21-57ad-8979-223cbc24338b,SNC Sqalli Commerce Casablanca,"452 Rue Des Écoles, quartier Racine, Casablanca",REVENDEUR,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+750cabb6-b011-5713-85af-1d95d93461ec,Anas Ouali,"337 Avenue Al Massira, quartier Tabriquet, Casablanca",PARTICULIER,True,438846f4-c485-546c-814c-db170e897112
+0382b077-ca50-54d1-8a8a-7a3819ad6df7,Auto-entrepreneur Kabbaj Plomberie Casablanca,,PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+7c7bea7a-2e8e-50cd-824d-99f1abe7329a,Auto-entrepreneur Moutawakil Café Casablanca,"222 Avenue Ibn Sina, quartier Racine, Casablanca",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+cba7d715-c8ff-56ce-a5e7-9fe86acd22c5,Auto-entrepreneur Kettani Distribution Fès,"105 Rue Hassan II, quartier Bourgogne, Fès",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+7a76e198-458f-5a8a-8d34-5d1ac97e5b4c,Rim Kabbaj,"331 Allée Mohammed V, quartier Narjiss, Casablanca",PARTICULIER,True,207731dd-0852-5d7b-a189-fe311f1da192
+52c7076b-0f31-5672-8dc6-a6f09e34e0a9,Auto-entrepreneur El Fassi Boulangerie Casablanca,"24 Résidence Moulay Ismail, quartier Racine, Casablanca",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+553f1349-b2f3-55cf-a2a8-2f8c77971f85,SNC Alaoui Plomberie Casablanca,"139 Avenue Des Orangers, quartier Racine, Casablanca",REVENDEUR,True,438846f4-c485-546c-814c-db170e897112
+9e479a83-9c66-54fb-bfa6-b53aa4606684,SARL AU Bennani Épicerie Casablanca,"418 Résidence Al Massira, quartier Tabriquet, Casablanca",REVENDEUR,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+c1203a35-825e-5f7d-b34f-45560af6224d,SNC Ouali Distribution Kénitra,"187 Boulevard Des Orangers, quartier Bourgogne, Kénitra",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+c0c8c232-4760-5f19-bc28-7cf779be171b,Hajar Lahlou,"207 Rue Ibn Battouta, quartier Sidi Maârouf, El Jadida",PARTICULIER,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+89d4e428-55e4-5669-81e3-577550a5aae9,SNC Bouhlal Informatique Casablanca,"134 Avenue Al Qods, quartier Tabriquet, Casablanca",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+5189b145-fa26-52ed-a60e-b741963c7812,SARL AU Rami Quincaillerie Agadir,,PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+7047d050-d257-5757-ab1e-e73bc4117cd6,SNC El Khattabi Négoce Salé,"193 Résidence Des Palmiers, quartier Narjiss, Salé",REVENDEUR,True,438846f4-c485-546c-814c-db170e897112
+899e6ff5-0853-53ae-995e-bddeb409ae6c,Auto-entrepreneur Bennis Textile Nador,"22 Boulevard Al Amal, quartier Sidi Ghanem, Nador",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+f38c479a-1e5e-5b81-8ce0-0cae1d7d2aea,SARL Benslimane Quincaillerie Casablanca,,GRAND_COMPTE,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+ab736c45-a5de-5ae4-8011-bcdae20be07c,SNC Bakkali Boulangerie Casablanca,"299 Rue Des Écoles, quartier Racine, Casablanca",GRAND_COMPTE,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+d7c47899-3875-5422-9f37-c397fa050ca4,SA Boukhris Épicerie Tanger,"110 Lot Hassan II, quartier Narjiss, Tanger",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+9753f9c3-133a-592f-be32-6d90175776e0,SARL AU Cherkaoui Plomberie Oujda,"373 Allée Al Qods, quartier Sidi Ghanem, Oujda",REVENDEUR,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+a4134d70-2021-5f34-b478-e97a2402e499,Kamal Lamrani,"294 Boulevard Hassan II, quartier Aïn Sebaâ, Salé",PARTICULIER,True,438846f4-c485-546c-814c-db170e897112
+66c004d2-0fff-5ac2-bfdb-5dabfffba586,SARL Bouhlal Supérette Tanger,"305 Avenue Oued Sebou, quartier Beausejour, Tanger",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+b9f95eee-552b-50c2-9906-7d7177e0a2dc,Auto-entrepreneur Zeroual Pharmacie Casablanca,"190 Allée Ibn Sina, quartier Hay Hassani, Casablanca",GRAND_COMPTE,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+15c40d69-9436-5ef4-b398-d6c97930dba1,SNC Bakkali Garage Salé,"354 Boulevard Anfa, quartier Sidi Maârouf, Salé",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+581fd18b-7a12-528a-9444-87736a49923e,Ilham Mekouar,"358 Boulevard Ibn Sina, quartier Bourgogne, Oujda",PARTICULIER,True,207731dd-0852-5d7b-a189-fe311f1da192
+31fde114-5ca4-54b9-b91c-15d4eec73e20,Auto-entrepreneur Mekouar Textile Rabat,,REVENDEUR,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+f78ee8f4-94a6-52fb-b393-10c20b54f865,Auto-entrepreneur Tazi Informatique Fès,"464 Allée Ibn Battouta, quartier Racine, Fès",PME,True,438846f4-c485-546c-814c-db170e897112
+55e92fa9-05ba-5d19-a836-af1ed19825a9,Auto-entrepreneur Chraibi Menuiserie Rabat,"114 Lot Al Massira, quartier Narjiss, Rabat",GRAND_COMPTE,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+9216bd02-30f9-5987-9e05-a13e6bc0bb09,Douaa Bouhlal,"337 Rue Zerktouni, quartier Gauthier, Tanger",PARTICULIER,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+0c998164-d002-5d22-a94d-78bc62373167,Younes Bennis,,PARTICULIER,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+47d6fa38-0d94-55c4-97ef-793b3138f044,SARL Kettani Hôtellerie Agadir,"428 Résidence Des Palmiers, quartier Narjiss, Agadir",GRAND_COMPTE,True,207731dd-0852-5d7b-a189-fe311f1da192
+eb86e974-18e8-577a-a9da-d6734ebbbff8,Ismail Mekouar,"347 Rue Mohammed V, quartier Narjiss, Béni Mellal",PARTICULIER,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+ebf1ecbf-1c40-5f68-b068-ba346af3a73d,SARL Belghiti Restauration Rabat,"36 Boulevard Al Massira, quartier Tabriquet, Rabat",GRAND_COMPTE,True,438846f4-c485-546c-814c-db170e897112
+c67d6406-b96d-5fce-97fe-9b36ebfa418a,SARL AU Bouhlal Pharmacie Casablanca,,GRAND_COMPTE,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+c0b9373c-68c2-5f12-83da-e9bea8a7bac2,SNC Zniber Boulangerie Rabat,"434 Résidence Al Massira, quartier Sidi Ghanem, Rabat",REVENDEUR,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+a92d21c4-48d7-552a-b41b-9bba23f81777,SA Lamrani Textile Casablanca,"127 Boulevard Ibn Battouta, quartier Maârif, Casablanca",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+c9f12404-bd97-5f3c-8043-2f83990b227f,SARL AU Benali Supérette Casablanca,"383 Allée Moulay Ismail, quartier Médina, Casablanca",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+f9c68120-cf34-5a03-b5a8-dfa3c69dca14,Asmae El Fassi,"118 Avenue Al Qods, quartier Bourgogne, Casablanca",PARTICULIER,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+617d62cd-a468-5604-8a7b-266226953d7b,Meryem Mekouar,"53 Lot Des Écoles, quartier Narjiss, Rabat",PARTICULIER,True,438846f4-c485-546c-814c-db170e897112
+27cb68c6-5a87-5789-974e-3eeca0907243,SNC Lamrani Plomberie Casablanca,"431 Boulevard Al Amal, quartier Maârif, Casablanca",GRAND_COMPTE,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+9ed93d6d-e17c-57d0-88a6-551dce2501af,SARL Hajji Café Casablanca,"462 Boulevard Mohammed V, quartier Oulfa, Casablanca",REVENDEUR,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+06705063-a471-52be-9391-7dab851fc324,SARL AU Benali Commerce Agadir,"455 Boulevard Al Qods, quartier Bettana, Agadir",REVENDEUR,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+9318f1d7-f88b-5259-b462-4959cb857d81,Auto-entrepreneur Bouhlal Menuiserie Casablanca,"111 Avenue Al Massira, quartier Bourgogne, Casablanca",REVENDEUR,True,207731dd-0852-5d7b-a189-fe311f1da192
+68ac055b-93dd-5986-92b8-94766410b540,Douaa Zeroual,"431 Lot Ibn Sina, quartier Guéliz, Marrakech",PARTICULIER,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+55a53098-1768-58ee-a3cb-4416ce5bcb6e,SARL AU Berrada Textile Tétouan,"172 Allée Des Orangers, quartier Médina, Tétouan",REVENDEUR,True,438846f4-c485-546c-814c-db170e897112
+94c0adeb-f0c9-5391-b6ce-13f238d7f31d,SARL Mekouar Pharmacie Marrakech,"290 Boulevard Zerktouni, quartier Narjiss, Marrakech",GRAND_COMPTE,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+6c9c4da6-8964-5d5b-9d55-63a859f1ca53,Auto-entrepreneur Boukhris Restauration Casablanca,"350 Lot Des Orangers, quartier Guéliz, Casablanca",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+57942f6e-cee7-5794-889d-55dcf3a5f37c,Rim El Khattabi,"83 Lot Des Orangers, quartier Beausejour, Casablanca",PARTICULIER,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+6baf2a54-2782-5596-a7c6-04f561877c7e,Naima Zeroual,"235 Résidence Ibn Sina, quartier Médina, Marrakech",PARTICULIER,True,207731dd-0852-5d7b-a189-fe311f1da192
+033683c1-601b-5e92-a54c-183eaa16e73b,SARL AU Boukhris Électricité Tanger,"348 Lot Ibn Battouta, quartier Médina, Tanger",GRAND_COMPTE,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+ed14fd18-8942-54f5-9ca0-e67044661944,Auto-entrepreneur Lamrani Supérette Casablanca,"338 Allée Al Massira, quartier Maârif, Casablanca",GRAND_COMPTE,True,438846f4-c485-546c-814c-db170e897112
+e9035368-9132-5114-a0de-c46784ab6ca9,SA Naciri Pharmacie Rabat,"86 Rue Zerktouni, quartier Aïn Sebaâ, Rabat",REVENDEUR,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+70fcb84c-c715-5df8-b04c-c1824f5b677e,SARL AU Bennani Boulangerie Marrakech,"268 Résidence Des Orangers, quartier Narjiss, Marrakech",GRAND_COMPTE,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+564f90bc-3dea-585a-9666-bbd69f8a1a97,Auto-entrepreneur Sqalli Électricité Casablanca,"25 Avenue Mohammed V, quartier Beausejour, Casablanca",GRAND_COMPTE,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+267ca357-cf3c-5c7a-a8da-ca421b107e65,Asmae Hajji,"290 Résidence Hassan II, quartier Oulfa, Marrakech",PARTICULIER,True,207731dd-0852-5d7b-a189-fe311f1da192
+c3807212-e41b-5e74-8000-24b6e4c1ec83,Zineb El Amrani,"88 Rue Des Palmiers, quartier Racine, Casablanca",PARTICULIER,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+dc532a80-5b2a-5871-8ea7-a58f30d19b74,Khaoula Ouali,"385 Lot Hassan II, quartier Gauthier, Casablanca",PARTICULIER,True,438846f4-c485-546c-814c-db170e897112
+787943e5-e102-52b5-9086-526f38aa61b2,Auto-entrepreneur Bennis Textile Meknès,"255 Boulevard Moulay Ismail, quartier Gauthier, Meknès",REVENDEUR,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+3d5e341c-2cb8-5759-85e9-c4398cbbeece,SNC Errahmani Grossiste Casablanca,"63 Allée Anfa, quartier Gauthier, Casablanca",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+a0868e59-ccf3-5562-8bb9-653b181ba1fe,Ghizlane Moutawakil,"417 Boulevard Hassan II, quartier Hay Hassani, Marrakech",PARTICULIER,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+e7aa961b-c996-5a27-b081-2b197f4c4bfe,Auto-entrepreneur El Idrissi Épicerie Rabat,"207 Rue Moulay Ismail, quartier Racine, Rabat",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+aed0bcb5-d6bc-51ab-b1a8-8a7a94ddbb09,Auto-entrepreneur Lahlou Textile Casablanca,"270 Résidence Al Amal, quartier Bourgogne, Casablanca",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+588e167e-a044-54ed-b80f-fc835f7fc191,Nadia Rami,"365 Avenue Oued Sebou, quartier Oulfa, Tétouan",PARTICULIER,True,438846f4-c485-546c-814c-db170e897112
+e0f07519-1e3b-5efa-b8bf-e3d78d09cb4e,SNC Guerraoui Hôtellerie Casablanca,"437 Allée Moulay Ismail, quartier Sidi Maârouf, Casablanca",REVENDEUR,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+98a75e64-c1b1-5bcc-b511-fda13dec03dd,Wafaa El Fassi,"202 Résidence Al Boustane, quartier Bourgogne, Casablanca",PARTICULIER,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+ae7315f7-12e5-5df0-aecc-334cbf16c600,SA Hajji Garage Tétouan,"62 Rue Hassan II, quartier Sidi Ghanem, Tétouan",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+18eb00be-3267-58ec-93c6-c923af75c860,Hamza Lazrak,"209 Rue Ibn Sina, quartier Tabriquet, Salé",PARTICULIER,True,207731dd-0852-5d7b-a189-fe311f1da192
+952aca67-e6ea-5685-b06c-68251c895db0,SNC Bakkali Pâtisserie Fès,"358 Allée Zerktouni, quartier Beausejour, Fès",REVENDEUR,False,d867bf8b-98ae-5502-9aae-c20426be21d8
+2add447f-d681-5a4f-8ecd-d8f31baab17b,SARL Errahmani Pharmacie Casablanca,"246 Rue Ibn Battouta, quartier Bettana, Casablanca",REVENDEUR,True,438846f4-c485-546c-814c-db170e897112
+9d1f4f62-5bbf-5e3d-b852-3ccb9f88e86a,Souad Bouhlal,"209 Rue Des Palmiers, quartier Bourgogne, Casablanca",PARTICULIER,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+c953eccb-88f7-51b9-94c2-83e56d3a8306,Auto-entrepreneur Belkadi Pâtisserie Fès,"180 Allée Mohammed V, quartier Guéliz, Fès",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+76a10e90-c9b7-5136-84e6-d0f1b7bbccca,SA Lamrani Pâtisserie Casablanca,"385 Allée Al Massira, quartier Oulfa, Casablanca",REVENDEUR,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+2da874d8-b44b-5b38-a202-99f7a998375b,SARL AU Sefrioui Restauration Casablanca,"87 Rue Al Boustane, quartier Maârif, Casablanca",REVENDEUR,True,207731dd-0852-5d7b-a189-fe311f1da192
+72bf3c7f-0fd6-5e19-98fc-99aa59219efa,Auto-entrepreneur Sekkat Pâtisserie Agadir,"169 Avenue Oued Sebou, quartier Bettana, Agadir",REVENDEUR,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+dd255cfb-60ef-5b23-8eed-ced95bfbcb24,Rim Benali,"1 Boulevard Ibn Sina, quartier Guéliz, Casablanca",PARTICULIER,False,438846f4-c485-546c-814c-db170e897112
+915309ea-a021-5281-b7a9-fe8b7807cfd3,SA Cherkaoui Quincaillerie Casablanca,"352 Rue Al Massira, quartier Sidi Ghanem, Casablanca",REVENDEUR,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+c3d8d0c2-9970-5eb0-9470-55ff5effb49a,Auto-entrepreneur Ouazzani Quincaillerie Casablanca,"332 Boulevard Oued Sebou, quartier Tabriquet, Casablanca",GRAND_COMPTE,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+bd076275-5356-5b55-ae17-6bc6a40b9a3e,SARL Belghiti Commerce Rabat,"82 Avenue Moulay Ismail, quartier Narjiss, Rabat",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+144c0203-dc7f-5983-a193-3ac8774acedb,Reda Belghiti,"273 Allée Moulay Ismail, quartier Gauthier, Marrakech",PARTICULIER,True,207731dd-0852-5d7b-a189-fe311f1da192
+71f415b5-a14b-5e83-bf7f-41599f8fa5cb,Souad Sekkat,"74 Boulevard Al Massira, quartier Bettana, Oujda",PARTICULIER,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+5b99bb90-3e20-5426-9e90-f421feca2183,Ilham Tazi,"15 Lot Al Massira, quartier Hay Hassani, Casablanca",PARTICULIER,True,438846f4-c485-546c-814c-db170e897112
+cae54d35-23b3-5c13-befe-a6cd4b21398d,SA Belkadi Quincaillerie Casablanca,"196 Lot Des Palmiers, quartier Sidi Ghanem, Casablanca",GRAND_COMPTE,False,f93a593b-2145-525e-9cd9-6c8feadf1e22
+172c619a-1e53-5f5c-bf46-0414956429ce,SARL AU Bakkali Café Tanger,"99 Résidence Des Palmiers, quartier Gauthier, Tanger",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+7b65ba71-cd70-5d1c-aa53-731886e1955f,SA Lamrani Boutique Rabat,"69 Résidence Al Amal, quartier Oulfa, Rabat",REVENDEUR,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+398e3277-642a-59ae-93b4-69ed5c6a1316,SNC Bouhaddou Garage Tanger,"267 Résidence Al Massira, quartier Sidi Maârouf, Tanger",REVENDEUR,True,207731dd-0852-5d7b-a189-fe311f1da192
+82b4e8df-0330-58b6-84f3-da1a0d284072,SA Zniber Pâtisserie Safi,"63 Avenue Al Boustane, quartier Racine, Safi",GRAND_COMPTE,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+c93191cc-3b00-54d9-a754-c3610a645485,Auto-entrepreneur Bennani Supérette Marrakech,"465 Boulevard Anfa, quartier Médina, Marrakech",REVENDEUR,True,438846f4-c485-546c-814c-db170e897112
+b87d496b-40b1-5353-bd60-d4a30eba237f,SA El Idrissi Commerce Rabat,"359 Allée Ibn Battouta, quartier Médina, Rabat",GRAND_COMPTE,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+056fc49f-420d-50c8-9fbf-edabc4f9ced9,SNC El Amrani Hôtellerie Nador,"117 Avenue Des Palmiers, quartier Maârif, Nador",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+100e1651-01c7-5952-ac19-55220278a7e2,SARL Benali Grossiste Casablanca,"199 Résidence Des Orangers, quartier Oulfa, Casablanca",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+7d81811f-5e69-5cb7-a05a-37b7331cd51f,Auto-entrepreneur Chafik Négoce Safi,"84 Lot Des Orangers, quartier Tabriquet, Safi",GRAND_COMPTE,True,207731dd-0852-5d7b-a189-fe311f1da192
+b7e9d84a-d0e3-5282-9bd0-2a22ec50c988,SNC Fadili Épicerie Tanger,"419 Résidence Al Massira, quartier Sidi Ghanem, Tanger",GRAND_COMPTE,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+f56146d1-9ebb-5021-a52d-a16fbee73185,Simo Guerraoui,"90 Allée Des Écoles, quartier Bettana, Tanger",PARTICULIER,True,438846f4-c485-546c-814c-db170e897112
+6f43b45e-c2e6-5727-a757-dfbdd8f98454,SNC El Idrissi Commerce Safi,"313 Boulevard Moulay Ismail, quartier Tabriquet, Safi",REVENDEUR,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+2cc73df6-5755-5887-91c3-831ac06df378,Naima Guerraoui,"363 Boulevard Oued Sebou, quartier Gauthier, Tanger",PARTICULIER,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+4cc39e85-ff83-5aa8-8c59-8f1797276e25,SA Mekouar Boutique Rabat,"429 Allée Des Écoles, quartier Bourgogne, Rabat",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+a65e4ae1-3c8f-5070-bd42-b091b786741f,SARL AU Bennani Café Casablanca,"25 Avenue Des Écoles, quartier Narjiss, Casablanca",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+8c21b08f-8347-5667-a1df-4407efe89fea,SNC Chafik Garage Fès,"373 Allée Al Boustane, quartier Racine, Fès",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+dbe12cf4-bb50-5a8b-b50b-63388082f00c,Auto-entrepreneur Kabbaj Électricité Marrakech,"307 Allée Zerktouni, quartier Narjiss, Marrakech",REVENDEUR,True,438846f4-c485-546c-814c-db170e897112
+d9a36217-81c2-5bf8-9453-d37b7b7f9104,SNC Ouazzani Plomberie Casablanca,"230 Rue Al Qods, quartier Oulfa, Casablanca",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+5a1b460d-3ec7-5842-b8d3-2931f5f070c4,Auto-entrepreneur Kettani Garage Salé,"137 Allée Des Palmiers, quartier Sidi Ghanem, Salé",REVENDEUR,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+05741a3d-765c-5558-9238-13b0aede31eb,Kamal Hajji,"117 Boulevard Des Orangers, quartier Tabriquet, Fès",PARTICULIER,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+b0f76dc3-3bde-5615-839b-3dd439635e0e,Simo Bakkali,"129 Boulevard Oued Sebou, quartier Hay Hassani, Rabat",PARTICULIER,True,207731dd-0852-5d7b-a189-fe311f1da192
+7b04ada6-fce7-53b3-bb76-8f096b937b34,SARL AU El Fassi Supérette Casablanca,"311 Boulevard Des Palmiers, quartier Sidi Ghanem, Casablanca",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+bf55fdb3-d850-5c7a-a60a-89518c6693f4,SNC Chafik Pâtisserie Rabat,"433 Avenue Al Amal, quartier Sidi Ghanem, Rabat",PME,True,438846f4-c485-546c-814c-db170e897112
+982fc793-feaf-504b-8c9c-58f1ac0497d0,SA Zeroual Électricité Casablanca,"265 Avenue Mohammed V, quartier Oulfa, Casablanca",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+2704e95f-d195-5541-95ad-268eed9956cf,Auto-entrepreneur Guerraoui Boutique Casablanca,"251 Lot Al Qods, quartier Aïn Sebaâ, Casablanca",GRAND_COMPTE,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+a532eb20-97d7-51d8-accf-6c1a7a60beb8,SA Kettani Électricité Rabat,"191 Avenue Mohammed V, quartier Oulfa, Rabat",REVENDEUR,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+11cf54d1-a6b6-53af-9469-63b887326b0b,SNC Benslimane Négoce Casablanca,"123 Avenue Al Qods, quartier Bourgogne, Casablanca",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+db95b037-376f-551d-9f4b-82133227adb5,Auto-entrepreneur Lazrak Boulangerie Casablanca,"158 Avenue Des Écoles, quartier Guéliz, Casablanca",REVENDEUR,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+2cfcf53c-fee9-533f-813a-b006a3f41c90,SA Tazi Textile Fès,"46 Allée Al Massira, quartier Sidi Maârouf, Fès",GRAND_COMPTE,True,438846f4-c485-546c-814c-db170e897112
+4654c8c2-e86d-538f-bddf-4278654b4888,Sara Daoudi,"18 Avenue Moulay Ismail, quartier Oulfa, Casablanca",PARTICULIER,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+ef196e13-a7ce-5d93-9868-584f416fd8cb,Naima Bouazza,"185 Résidence Al Qods, quartier Maârif, Nador",PARTICULIER,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+6c113c02-68a4-5b8d-b318-ad64c832a862,SNC Belkadi Café Tétouan,"90 Rue Al Qods, quartier Narjiss, Tétouan",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+b8b67c3f-ca0e-5738-a2ff-5d615f86fc06,Rim El Fassi,"477 Avenue Al Boustane, quartier Bettana, Marrakech",PARTICULIER,True,207731dd-0852-5d7b-a189-fe311f1da192
+a0c5be3c-fce6-5c0d-9408-2ea1cef270d8,Auto-entrepreneur Bouazza Textile Béni Mellal,"285 Avenue Al Amal, quartier Tabriquet, Béni Mellal",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+846a4009-c3db-5a53-9c5a-2c9f7220adb7,SARL AU Hajji Pâtisserie Oujda,"76 Rue Moulay Ismail, quartier Gauthier, Oujda",REVENDEUR,True,438846f4-c485-546c-814c-db170e897112
+6e40c08c-b3e4-5ec2-ba99-6f5e9c4f0175,Hajar Berrada,"139 Résidence Oued Sebou, quartier Oulfa, Casablanca",PARTICULIER,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+7a006e3d-a7a6-53bc-8a00-1c0d1b726a43,Sanaa Bakkali,"306 Avenue Des Palmiers, quartier Tabriquet, Salé",PARTICULIER,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+7a58c36c-6776-51e8-aeb6-4b786592c4d1,Ismail Naciri,"264 Boulevard Des Palmiers, quartier Narjiss, Casablanca",PARTICULIER,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+15904991-528b-50ef-a061-743310edc4e0,Auto-entrepreneur Rami Quincaillerie Fès,"289 Lot Des Palmiers, quartier Hay Hassani, Fès",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+02ce64ea-53dd-5a93-84d7-0ee09987f10c,Karim Hassouni,"40 Allée Mohammed V, quartier Narjiss, Tanger",PARTICULIER,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+bae1b995-463b-5dca-8660-af6aeb8e5712,SARL Ouazzani Textile Casablanca,"289 Boulevard Zerktouni, quartier Narjiss, Casablanca",REVENDEUR,True,438846f4-c485-546c-814c-db170e897112
+b1d6777a-6e1a-5199-b6e8-f7ae9af7760b,SNC Errahmani Supérette Casablanca,"203 Allée Oued Sebou, quartier Gauthier, Casablanca",GRAND_COMPTE,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+dfafe6a5-dc7d-5b7b-9ad6-49a0a2f49786,SNC Fadili Électricité El Jadida,"373 Rue Des Écoles, quartier Gauthier, El Jadida",GRAND_COMPTE,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+311f5add-e220-58e4-8bb8-4c09c30bd89a,SA El Fassi Boulangerie Casablanca,"199 Avenue Zerktouni, quartier Tabriquet, Casablanca",REVENDEUR,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+369b4395-c68f-5f43-b447-33cdd6113d5c,SNC Bouazza Électricité Casablanca,"279 Allée Des Orangers, quartier Hay Hassani, Casablanca",REVENDEUR,True,207731dd-0852-5d7b-a189-fe311f1da192
+fc6b6972-dea7-5f11-949e-724db67b0871,SARL Alaoui Boulangerie Casablanca,"413 Allée Zerktouni, quartier Oulfa, Casablanca",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+a830ff54-96d9-5231-a123-163880da28b5,Sara Ouali,"222 Lot Hassan II, quartier Gauthier, Tanger",PARTICULIER,True,438846f4-c485-546c-814c-db170e897112
+9bd8446e-0c77-5650-8774-4e763a536232,SARL AU Chraibi Pâtisserie Oujda,"115 Boulevard Mohammed V, quartier Hay Hassani, Oujda",REVENDEUR,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+607d9d6e-0781-5673-b1d6-f69c58bc287b,SARL AU Zeroual Plomberie Agadir,"224 Avenue Anfa, quartier Médina, Agadir",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+6fd4bba9-1ffc-5eef-9799-00df8ba99908,SARL Sekkat Distribution Rabat,"195 Boulevard Ibn Sina, quartier Aïn Sebaâ, Rabat",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+d6740ff0-5c3e-58d6-bb7e-75b0fcecb455,SARL AU Mekouar Textile Casablanca,"408 Résidence Al Boustane, quartier Bettana, Casablanca",REVENDEUR,True,207731dd-0852-5d7b-a189-fe311f1da192
+8a9f71f1-9250-5ade-93b8-1be06575e488,SA Cherkaoui Négoce Casablanca,,REVENDEUR,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+71cd1b6b-686e-5433-b28d-1252573b2f2d,SA Bouazza Garage Tanger,"460 Rue Ibn Battouta, quartier Oulfa, Tanger",REVENDEUR,True,438846f4-c485-546c-814c-db170e897112
+d750de0c-095a-56fb-8d30-09925ed120c5,SARL Kettani Garage Meknès,"18 Rue Anfa, quartier Guéliz, Meknès",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+0d5d8ce8-fbba-5512-a28d-68de977c61c9,SARL AU Moutawakil Épicerie Salé,"188 Allée Al Massira, quartier Bettana, Salé",REVENDEUR,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+b05b7573-4304-5ff7-9d37-0d4e5dfc5a16,SARL El Idrissi Quincaillerie Rabat,"145 Boulevard Hassan II, quartier Médina, Rabat",REVENDEUR,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+f3cd7160-cb0c-5d7a-a904-dadafa2c250c,Souad Fadili,"221 Résidence Ibn Sina, quartier Hay Hassani, Marrakech",PARTICULIER,True,207731dd-0852-5d7b-a189-fe311f1da192
+c90a5775-be26-5bee-b862-75f297b80095,SA Ouazzani Pâtisserie Rabat,"102 Rue Mohammed V, quartier Narjiss, Rabat",GRAND_COMPTE,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+9741825e-54f2-562e-a570-2533ea8b728c,SNC Daoudi Boutique Marrakech,"133 Boulevard Anfa, quartier Beausejour, Marrakech",REVENDEUR,True,438846f4-c485-546c-814c-db170e897112
+411c6ea1-487e-5ea4-ae92-dbc18a92f4e2,Auto-entrepreneur Bakkali Commerce Tanger,"19 Avenue Ibn Sina, quartier Tabriquet, Tanger",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+2ab2b156-4916-582a-a20f-dade4eae4cb1,SARL Ouali Pâtisserie Fès,"209 Allée Anfa, quartier Sidi Maârouf, Fès",GRAND_COMPTE,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+79b5e15c-6d69-5388-9f83-b9b738158552,SARL AU Lamrani Informatique Tanger,"115 Rue Mohammed V, quartier Bettana, Tanger",REVENDEUR,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+7248770b-23f5-5ff8-9a71-dc2ff9b9e3b8,SA Sbai Café El Jadida,"311 Rue Hassan II, quartier Maârif, El Jadida",REVENDEUR,True,207731dd-0852-5d7b-a189-fe311f1da192
+019da004-b6d6-5db1-b8de-2cdf82822b8a,SARL Ait Taleb Hôtellerie Rabat,"137 Allée Mohammed V, quartier Beausejour, Rabat",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+4740b9a9-b5b7-5052-aee0-f699c928d7e8,SARL Sekkat Électricité Casablanca,"299 Lot Des Orangers, quartier Sidi Maârouf, Casablanca",REVENDEUR,True,438846f4-c485-546c-814c-db170e897112
+b4aec973-6657-5f5a-9cb4-fa9a9afcd60c,SNC Lahlou Électricité Casablanca,"218 Allée Al Boustane, quartier Bettana, Casablanca",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+ad319165-5ef5-5147-8d13-3c4e3cebe96d,Auto-entrepreneur Benjelloun Plomberie Tanger,"214 Avenue Oued Sebou, quartier Guéliz, Tanger",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+39beecbc-2fb0-5aba-b718-593682f406ad,SARL Ziani Plomberie Marrakech,"6 Allée Des Écoles, quartier Gauthier, Marrakech",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+d1290a4c-1f44-5769-8ceb-c22d50d66905,SARL Rami Café Marrakech,"191 Boulevard Des Orangers, quartier Tabriquet, Marrakech",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+a1620150-e27a-5b00-b107-80ab3ff4f0d6,Auto-entrepreneur Zniber Plomberie Salé,"43 Allée Des Écoles, quartier Sidi Maârouf, Salé",REVENDEUR,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+16ad83da-3c29-5b5d-82f4-22ff37516eb6,Marouane Bouhaddou,"218 Rue Des Écoles, quartier Gauthier, Casablanca",PARTICULIER,True,438846f4-c485-546c-814c-db170e897112
+57575a59-7774-58d4-8c19-b35d62b32bf2,SA Ouali Pâtisserie Fès,"107 Rue Des Palmiers, quartier Hay Hassani, Fès",REVENDEUR,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+ece999df-21e4-574c-a728-e7fd6542d27e,SA Benjelloun Garage Salé,"475 Lot Al Qods, quartier Guéliz, Salé",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+9a4dbc1b-2505-52e0-b5a1-f8b2912f1210,Auto-entrepreneur Kettani Textile Rabat,"96 Allée Ibn Battouta, quartier Sidi Ghanem, Rabat",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+bfa9142d-83dc-5543-bd91-33e7f678922e,SNC Boukhris Boulangerie Rabat,"361 Lot Zerktouni, quartier Gauthier, Rabat",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+316ae989-044d-5f41-bc16-7cbc8da64e9c,SA Alaoui Textile Casablanca,"142 Allée Des Palmiers, quartier Beausejour, Casablanca",REVENDEUR,False,d867bf8b-98ae-5502-9aae-c20426be21d8
+7fe77261-c1ba-5a3a-8a0d-a94edc0c5859,Auto-entrepreneur Rami Distribution Rabat,"110 Avenue Al Boustane, quartier Bourgogne, Rabat",PME,True,438846f4-c485-546c-814c-db170e897112
+75187082-63bc-5ae4-be5e-b0e731cc421c,SNC Benjelloun Hôtellerie Agadir,"264 Allée Mohammed V, quartier Beausejour, Agadir",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+e2162cd0-866b-51b7-b711-b29bf5caa00f,SARL Zeroual Pâtisserie Tétouan,"112 Lot Des Palmiers, quartier Bourgogne, Tétouan",REVENDEUR,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+fd7cd6e9-4c8f-5ba6-ba2d-09a0f17fd392,SNC Ouali Hôtellerie Marrakech,"273 Résidence Zerktouni, quartier Beausejour, Marrakech",REVENDEUR,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+ce28fdf5-986e-5521-9a4b-aaaa27d24cf2,SARL Fadili Électricité Casablanca,"281 Résidence Des Orangers, quartier Bourgogne, Casablanca",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+608f9419-e201-5d93-8cec-4998c0b993a8,Auto-entrepreneur Lamrani Textile Fès,"114 Lot Ibn Battouta, quartier Bettana, Fès",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+36585d5e-4dc3-511e-af08-103d67582828,Auto-entrepreneur Sekkat Grossiste Salé,"138 Rue Mohammed V, quartier Racine, Salé",REVENDEUR,True,438846f4-c485-546c-814c-db170e897112
+74d85158-f9ce-50d5-a956-7239248a65fb,SARL Guerraoui Épicerie Casablanca,,PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+6da94d02-fd6b-51f8-805d-f18c1cbb08fd,SA Bouhlal Pâtisserie Meknès,"68 Allée Ibn Battouta, quartier Tabriquet, Meknès",GRAND_COMPTE,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+6c20bc69-ea43-58eb-b365-a3f151dca120,Imane Moutawakil,"355 Lot Al Qods, quartier Narjiss, Casablanca",PARTICULIER,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+0b421030-a48c-519d-8d6f-5cfa624c24c9,SARL Daoudi Plomberie Casablanca,"359 Lot Mohammed V, quartier Tabriquet, Casablanca",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+6e969d18-2de2-5b27-9c7c-bc76d4de7bed,SA Benjelloun Commerce Casablanca,"8 Boulevard Ibn Sina, quartier Narjiss, Casablanca",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+e443c510-7fb4-5d5a-8653-100a05bcbd58,SNC Chraibi Pharmacie Casablanca,"471 Lot Moulay Ismail, quartier Narjiss, Casablanca",PME,True,438846f4-c485-546c-814c-db170e897112
+b58233f1-a1eb-5a58-94a5-909d9c615846,SNC El Fassi Restauration Kénitra #2,"349 Avenue Ibn Sina, quartier Bettana, Kénitra",PME,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+7ae60e2a-7bbf-5fec-b61c-98b3d5a91613,SA Berrada Informatique Rabat,,PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+4a5c31a9-16fb-5a01-96db-4a0c8a7bbb29,SARL AU Bennani Pâtisserie Casablanca,"321 Lot Des Écoles, quartier Bettana, Casablanca",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+7fa0abe9-c410-5074-b9df-178b9503ba70,Auto-entrepreneur Benjelloun Menuiserie Rabat,"397 Lot Mohammed V, quartier Sidi Maârouf, Rabat",REVENDEUR,True,207731dd-0852-5d7b-a189-fe311f1da192
+b14c5c77-249e-584f-8640-40db95063967,Auto-entrepreneur Bennis Garage Rabat,"476 Rue Ibn Battouta, quartier Guéliz, Rabat",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+8eb64011-2990-5c8b-9962-5c2b61408053,Ilham Benjelloun,"244 Boulevard Al Massira, quartier Beausejour, Casablanca",PARTICULIER,True,438846f4-c485-546c-814c-db170e897112
+c7fa7ebd-9f99-54d8-ab1e-c78e2f662f02,Ghita Cherkaoui,"27 Boulevard Al Massira, quartier Guéliz, Casablanca",PARTICULIER,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+fd82c6fd-5254-5d27-80be-9c58410e3775,SARL Sqalli Restauration Fès,"145 Rue Anfa, quartier Tabriquet, Fès",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+585611d9-f018-5ad8-b9b4-614d238a193c,SARL AU Berrada Boulangerie Casablanca,"211 Lot Hassan II, quartier Racine, Casablanca",GRAND_COMPTE,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+3926e1d6-bf51-53f2-a46d-2756d177e29f,SARL Sekkat Grossiste Agadir,,REVENDEUR,True,207731dd-0852-5d7b-a189-fe311f1da192
+47d04c18-dd57-5bab-a0b0-18cc806622ac,Soukaina Boukhris,"259 Boulevard Des Écoles, quartier Bourgogne, Casablanca",PARTICULIER,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+8b251465-f292-5610-b9b8-d24c2de46ccc,Hafida Sqalli,"284 Avenue Zerktouni, quartier Guéliz, Salé",PARTICULIER,True,438846f4-c485-546c-814c-db170e897112
+4fc99de7-77df-5637-834f-2a437712d0be,SARL AU Ouazzani Pharmacie Meknès,"411 Lot Ibn Sina, quartier Narjiss, Meknès",GRAND_COMPTE,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+abd94abc-c90b-5291-93fb-a96070fc5693,SA Zniber Épicerie Casablanca,"181 Résidence Al Boustane, quartier Médina, Casablanca",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+b10afd22-dda6-5dab-9189-1e93a9ebb174,Auto-entrepreneur El Idrissi Boutique Casablanca,"109 Résidence Anfa, quartier Médina, Casablanca",GRAND_COMPTE,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+3aea50e3-a72b-5776-839b-e7c87a6a9a7a,Sara Zeroual,"36 Boulevard Al Amal, quartier Gauthier, El Jadida",PARTICULIER,True,207731dd-0852-5d7b-a189-fe311f1da192
+5da00356-9e42-59e0-a82a-bb0719c10b2f,SNC Ouali Hôtellerie Tanger,"119 Lot Zerktouni, quartier Racine, Tanger",REVENDEUR,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+9963ecad-2d33-5aaa-9e6f-8582918e65a7,Auto-entrepreneur Moutawakil Restauration Fès,"260 Allée Ibn Sina, quartier Maârif, Fès",PME,True,438846f4-c485-546c-814c-db170e897112
+751bdeab-e3f6-5cc0-8619-c26b17f5a55f,SARL Zniber Boutique Casablanca,"434 Avenue Des Écoles, quartier Sidi Maârouf, Casablanca",REVENDEUR,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+17f2851f-dcba-5d3e-9c76-89597366ea5e,SARL AU Bennis Pharmacie Casablanca,,PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+cae6ceb3-e88c-5a5b-a69c-be36b0e35b81,SARL AU Belghiti Distribution Tanger,"348 Résidence Anfa, quartier Gauthier, Tanger",REVENDEUR,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+4ba9f014-743e-50eb-a130-1f0b550e55ea,SARL Belghiti Commerce Kénitra,"28 Boulevard Al Massira, quartier Sidi Maârouf, Kénitra",GRAND_COMPTE,True,207731dd-0852-5d7b-a189-fe311f1da192
+18fe4e84-afeb-5725-9c86-ae3dbdcbae13,SA Benjelloun Hôtellerie Casablanca,"323 Rue Ibn Battouta, quartier Oulfa, Casablanca",REVENDEUR,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+f9d6d81d-b118-5f0f-b6ed-5715a13d9824,SARL Belghiti Négoce Agadir,"407 Boulevard Des Orangers, quartier Racine, Agadir",REVENDEUR,True,438846f4-c485-546c-814c-db170e897112
+6389b696-eca3-59d3-8dfb-780c07d41e16,SARL AU Tazi Hôtellerie Fès,"151 Avenue Al Qods, quartier Maârif, Fès",REVENDEUR,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+cec460d6-ed6e-5c01-8264-2faecabb7d4f,SNC Mekouar Commerce Casablanca,"104 Résidence Al Massira, quartier Aïn Sebaâ, Casablanca",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+7d4c44a3-8e93-5bbd-8f2b-7233f5cde84a,Yassine Berrada,"154 Rue Zerktouni, quartier Sidi Ghanem, Casablanca",PARTICULIER,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+af97d6a0-97c9-579f-bb5b-00f6cc54719e,SARL AU Kettani Plomberie Casablanca,"336 Lot Zerktouni, quartier Bettana, Casablanca",REVENDEUR,True,207731dd-0852-5d7b-a189-fe311f1da192
+486948a2-bc9a-52f4-8283-a4b08cd88541,SNC Lazrak Épicerie Rabat,"241 Boulevard Hassan II, quartier Guéliz, Rabat",GRAND_COMPTE,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+4fc697fe-8d4d-5d47-858d-6253104bfaed,SARL Bennani Supérette Fès,"325 Rue Des Écoles, quartier Beausejour, Fès",PME,True,438846f4-c485-546c-814c-db170e897112
+a9212c6e-82ed-58f2-a664-6bdb06b603f6,Auto-entrepreneur Sekkat Café Rabat,"306 Rue Des Écoles, quartier Guéliz, Rabat",REVENDEUR,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+8d33d0cd-b8e6-5b8a-b279-cd2730856613,SA Zniber Quincaillerie Casablanca,,PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+a9fcbae0-b884-5883-93cd-2627552aba4f,SARL AU Kabbaj Grossiste Salé,"407 Résidence Al Massira, quartier Beausejour, Salé",GRAND_COMPTE,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+3f370774-c3e1-5707-a535-cd36f5f6c097,SARL Belghiti Quincaillerie Marrakech,"148 Allée Ibn Battouta, quartier Guéliz, Marrakech",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+7ddb2674-dbff-592b-875f-9e56f90bc1d6,SARL AU Guerraoui Textile Tanger,"132 Avenue Al Qods, quartier Bettana, Tanger",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+dbba4780-bdaf-5aba-b857-b2ae40aa8648,SA Lazrak Supérette Marrakech,"337 Avenue Mohammed V, quartier Bourgogne, Marrakech",PME,True,438846f4-c485-546c-814c-db170e897112
+c51d07fc-a06e-5e3d-ba5b-e9a7b55191b9,SA Lazrak Négoce Casablanca,"188 Avenue Al Massira, quartier Gauthier, Casablanca",REVENDEUR,False,f93a593b-2145-525e-9cd9-6c8feadf1e22
+29d90cc0-881d-5f99-9516-75ab22c68b32,SARL Fadili Commerce Fès,"309 Rue Zerktouni, quartier Sidi Maârouf, Fès",PME,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+77b3ba67-8ee9-55b6-86ad-eee16cd953c7,SNC Chraibi Boutique Rabat,"133 Allée Ibn Sina, quartier Beausejour, Rabat",REVENDEUR,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+9dff394f-f99a-589d-878d-f57360abaef4,SNC Cherkaoui Quincaillerie Rabat,"61 Allée Des Palmiers, quartier Bettana, Rabat",PME,True,207731dd-0852-5d7b-a189-fe311f1da192
+42ddceef-5be0-5170-9a45-d68db7e70f2c,SNC Zeroual Supérette Casablanca,"19 Lot Des Orangers, quartier Bettana, Casablanca",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+3510d9bd-d9d2-5786-961a-96eed7da5b4e,Auto-entrepreneur Sqalli Café Marrakech,"199 Résidence Des Écoles, quartier Gauthier, Marrakech",PME,True,438846f4-c485-546c-814c-db170e897112
+f0034ce7-494c-5fcc-af9e-1696c50a018b,SA El Idrissi Hôtellerie Marrakech,"439 Résidence Al Qods, quartier Aïn Sebaâ, Marrakech",REVENDEUR,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+53309d5f-3116-5f36-a743-38b88bed386c,Hafida Chraibi,,PARTICULIER,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+7307ca4a-d285-5ff2-a958-ef7020b4ec2b,Auto-entrepreneur Sefrioui Épicerie Oujda,"304 Boulevard Des Palmiers, quartier Sidi Ghanem, Oujda",PME,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+b271ccba-dc24-5403-a50a-e30dae3bb418,Auto-entrepreneur Ait Taleb Garage Oujda,"412 Rue Moulay Ismail, quartier Hay Hassani, Oujda",GRAND_COMPTE,True,207731dd-0852-5d7b-a189-fe311f1da192
+2d04de26-3782-5f39-9905-1c3010f7bcbb,SARL Sekkat Supérette Casablanca,"236 Rue Al Massira, quartier Sidi Ghanem, Casablanca",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+4f57d7cd-d4bd-57dc-a4f7-4e6ed181a251,SARL Mansouri Menuiserie Salé,"449 Boulevard Al Massira, quartier Beausejour, Salé",PME,True,438846f4-c485-546c-814c-db170e897112
+3d082065-7f7f-5811-bb19-e51d21d90e04,Sara Ouali,"461 Allée Al Qods, quartier Tabriquet, Rabat",PARTICULIER,True,f93a593b-2145-525e-9cd9-6c8feadf1e22
+db780479-b373-51e9-ae2b-123429abbcda,SA Cherkaoui Quincaillerie Nador,"418 Boulevard Al Amal, quartier Sidi Ghanem, Nador",GRAND_COMPTE,True,2fc6c56e-5bb9-5306-bdfb-561a03e5d129
+cef45af5-f552-56f1-b168-6c732da4baec,Chaimae Sekkat,"175 Allée Zerktouni, quartier Sidi Ghanem, Casablanca",PARTICULIER,True,b20773cd-3a3b-549c-b54c-8f6163a24407
+8f1b3f6e-d27e-58f9-a4fb-06d6fc3a4e0a,Auto-entrepreneur Moutawakil Hôtellerie Casablanca,"197 Rue Des Orangers, quartier Bettana, Casablanca",REVENDEUR,True,207731dd-0852-5d7b-a189-fe311f1da192
+720d4935-9ed8-5aba-8e4e-4262a061708a,SA Sekkat Garage Rabat,"153 Lot Zerktouni, quartier Sidi Maârouf, Rabat",PME,True,d867bf8b-98ae-5502-9aae-c20426be21d8
+289cde00-5a63-5b44-89a1-524dc4add86f,Asmae El Amrani,"178 Allée Oued Sebou, quartier Hay Hassani, Casablanca",PARTICULIER,True,438846f4-c485-546c-814c-db170e897112

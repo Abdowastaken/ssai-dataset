@@ -1,0 +1,51 @@
+idFournisseur,nom,adresse,delaiApprovisionnementJours,conditionsPaiement,fiabiliteSimulee,idResponsableAchats
+e0119e6d-c309-5466-812e-32b9287c1531,El Amrani Import,"57 Lot Des Écoles, quartier Aïn Sebaâ, Marrakech",5,30 jours net,0.63,dbcc63dd-5b6d-588b-aefc-719b872eb3e1
+77c0a8e6-e064-5886-8848-e9750f7c2e51,Bennani Industrie,"146 Allée Mohammed V, quartier Bettana, Marrakech",9,45 jours fin de mois,0.9,6b9945e8-25ea-5b15-8c73-b389d29c625c
+ebdffbf3-8f27-5c06-b5a2-4f7e1e36a98d,Alaoui Agro,"8 Avenue Mohammed V, quartier Beausejour, Casablanca",3,45 jours fin de mois,0.83,2b908887-4ca8-5d18-9454-a38bd03c4b5a
+641206ad-05f7-572b-aab3-1f0f459d48b5,Cherkaoui Technologies,"118 Rue Ibn Battouta, quartier Sidi Ghanem, Casablanca",3,30 jours net,0.91,03b2cdd3-953a-55b5-a437-8153ea379303
+233e26d6-8975-576c-ab5b-3713c19ebd03,Bennis Logistique,"58 Résidence Oued Sebou, quartier Médina, Rabat",6,30 jours net,0.63,dbcc63dd-5b6d-588b-aefc-719b872eb3e1
+3c881694-3692-535e-a87a-761e4cafeb25,Tazi Import,"172 Rue Zerktouni, quartier Sidi Maârouf, Rabat",16,45 jours fin de mois,0.74,6b9945e8-25ea-5b15-8c73-b389d29c625c
+7dc4425d-ef2e-525a-a466-177b79edf687,El Fassi Industrie,"244 Résidence Des Écoles, quartier Sidi Ghanem, Casablanca",18,30 jours net,0.61,2b908887-4ca8-5d18-9454-a38bd03c4b5a
+802312d4-25b3-5456-9fea-ece8d2f20192,Berrada Agro,"466 Rue Des Orangers, quartier Bettana, Fès",7,45 jours date de facture,0.97,03b2cdd3-953a-55b5-a437-8153ea379303
+3169c9a5-c0f8-529a-9e3b-abb63301bd2e,Zniber Technologies,"371 Lot Ibn Sina, quartier Bourgogne, Fès",15,60 jours fin de mois,0.58,dbcc63dd-5b6d-588b-aefc-719b872eb3e1
+7fd8642d-f210-583a-a5eb-eafc8e898271,Lahlou Logistique,"151 Rue Des Palmiers, quartier Gauthier, Casablanca",9,,0.58,6b9945e8-25ea-5b15-8c73-b389d29c625c
+65dacf48-abf7-5e19-b5e5-35ca93d29e42,Sekkat Import,"425 Résidence Al Qods, quartier Racine, Tanger",11,45 jours fin de mois,0.95,2b908887-4ca8-5d18-9454-a38bd03c4b5a
+e7f240ce-250b-5e58-b923-7485d5d754e5,Kettani Industrie,"394 Lot Anfa, quartier Bourgogne, Marrakech",9,45 jours date de facture,0.68,03b2cdd3-953a-55b5-a437-8153ea379303
+490118f8-6223-5187-b4a2-d0fe8208c923,Bouazza Agro,"311 Résidence Hassan II, quartier Sidi Ghanem, Tanger",19,45 jours fin de mois,0.81,dbcc63dd-5b6d-588b-aefc-719b872eb3e1
+230deb7b-a33f-5355-a742-17abb2c44728,Ouazzani Technologies,"70 Rue Al Qods, quartier Hay Hassani, Tanger",12,45 jours fin de mois,0.68,6b9945e8-25ea-5b15-8c73-b389d29c625c
+929d9eff-e051-5252-9244-72ac44fe1590,Rami Logistique,"141 Résidence Oued Sebou, quartier Hay Hassani, Casablanca",12,,0.84,2b908887-4ca8-5d18-9454-a38bd03c4b5a
+76aad922-523e-50da-9258-4741da037ad4,Sbai Import,"217 Lot Des Orangers, quartier Maârif, Fès",19,,0.63,03b2cdd3-953a-55b5-a437-8153ea379303
+22077930-d151-50fe-b738-7bbd5a4fb9fe,El Idrissi Industrie,"477 Allée Al Massira, quartier Narjiss, Rabat",15,30 jours net,0.75,dbcc63dd-5b6d-588b-aefc-719b872eb3e1
+58b83a14-ae89-59a4-9a4e-c1ee97e32804,Moutawakil Agro,"261 Lot Mohammed V, quartier Oulfa, Fès",5,60 jours fin de mois,0.78,6b9945e8-25ea-5b15-8c73-b389d29c625c
+c1e85c7f-a340-5bdc-b3a7-7edee8d0d8e6,Daoudi Technologies,"211 Rue Moulay Ismail, quartier Tabriquet, Salé",6,45 jours fin de mois,0.7,2b908887-4ca8-5d18-9454-a38bd03c4b5a
+013441db-3b1a-5df6-9a4d-675219d5cd73,Bakkali Logistique,"311 Rue Hassan II, quartier Sidi Ghanem, Fès",9,45 jours fin de mois,0.66,03b2cdd3-953a-55b5-a437-8153ea379303
+31f254fe-8166-58a3-92aa-b2c7c20d6d8f,Chraibi Import,"38 Allée Anfa, quartier Bourgogne, Salé",4,,0.61,dbcc63dd-5b6d-588b-aefc-719b872eb3e1
+78f82b4a-2a41-59c1-ba07-551f9304e11c,El Khattabi Industrie,"438 Lot Mohammed V, quartier Racine, Marrakech",16,,0.86,6b9945e8-25ea-5b15-8c73-b389d29c625c
+3665f701-7ca7-50f0-8d65-4d4f467d3d3d,Naciri Agro,"114 Résidence Anfa, quartier Beausejour, Salé",12,60 jours fin de mois,0.62,2b908887-4ca8-5d18-9454-a38bd03c4b5a
+1d596394-e23b-597a-a07c-3ce447d65eb4,Mansouri Technologies,"441 Allée Al Amal, quartier Racine, Rabat",3,45 jours fin de mois,0.68,03b2cdd3-953a-55b5-a437-8153ea379303
+d89e8baa-f6ca-5488-8c4b-7f33cdc35c8d,Hajji Logistique,"374 Avenue Des Orangers, quartier Sidi Ghanem, Casablanca",10,,0.7,dbcc63dd-5b6d-588b-aefc-719b872eb3e1
+c6da114a-7730-5516-a264-0428c02e91af,Benslimane Import,"328 Boulevard Moulay Ismail, quartier Maârif, Rabat",18,45 jours fin de mois,0.75,6b9945e8-25ea-5b15-8c73-b389d29c625c
+28599bef-69c5-505e-8915-7b461c9a7452,Errahmani Industrie,"110 Résidence Al Qods, quartier Maârif, Fès",20,45 jours fin de mois,0.86,2b908887-4ca8-5d18-9454-a38bd03c4b5a
+17c0bf8b-5276-5c49-945b-1ddd16f37463,Chafik Agro,"27 Avenue Oued Sebou, quartier Oulfa, Tanger",21,,0.74,03b2cdd3-953a-55b5-a437-8153ea379303
+0e978ac6-1792-5723-9829-6d863a4e3f6c,Bouhaddou Technologies,"421 Boulevard Al Amal, quartier Maârif, Fès",20,45 jours date de facture,0.93,dbcc63dd-5b6d-588b-aefc-719b872eb3e1
+a1ab7966-c380-5a3d-bb63-ab1c176c1fd5,Lamrani Logistique,"347 Rue Al Qods, quartier Sidi Maârouf, Rabat",14,45 jours fin de mois,0.85,6b9945e8-25ea-5b15-8c73-b389d29c625c
+feecdf67-432c-550f-92e6-2dd8532e89e2,Ziani Import,"269 Allée Oued Sebou, quartier Hay Hassani, Salé",20,60 jours fin de mois,0.92,2b908887-4ca8-5d18-9454-a38bd03c4b5a
+79d14e9b-b42b-5dea-a887-e9fe2a639929,Mekouar Industrie,"191 Avenue Ibn Sina, quartier Aïn Sebaâ, Casablanca",21,,0.87,03b2cdd3-953a-55b5-a437-8153ea379303
+e41cbcef-ff9a-5a6d-aefa-d072c2102623,Benjelloun Agro,"154 Rue Des Palmiers, quartier Maârif, Fès",15,,0.62,dbcc63dd-5b6d-588b-aefc-719b872eb3e1
+2dfe8730-6642-5cf9-9194-51588913e238,Sefrioui Technologies,"167 Rue Ibn Battouta, quartier Bourgogne, Rabat",10,60 jours fin de mois,0.98,6b9945e8-25ea-5b15-8c73-b389d29c625c
+a29f291f-1489-5843-a56a-1b3e97643af6,Belghiti Logistique,"65 Allée Hassan II, quartier Hay Hassani, Fès",21,30 jours net,0.9,2b908887-4ca8-5d18-9454-a38bd03c4b5a
+532320dc-752d-5174-af28-6cad3ac2fef6,Hassouni Import,"414 Avenue Moulay Ismail, quartier Gauthier, Tanger",10,30 jours net,0.8,03b2cdd3-953a-55b5-a437-8153ea379303
+0845c3be-0c4c-5dd0-a039-290877c65321,Kabbaj Industrie,"290 Boulevard Anfa, quartier Tabriquet, Rabat",6,45 jours date de facture,0.62,dbcc63dd-5b6d-588b-aefc-719b872eb3e1
+e5c78dc7-7ca4-5faa-be9c-8b4cb4a863e2,Bouhlal Agro,"334 Résidence Moulay Ismail, quartier Aïn Sebaâ, Casablanca",5,45 jours fin de mois,0.63,6b9945e8-25ea-5b15-8c73-b389d29c625c
+ac031641-c063-5662-989f-1c6f0870769f,Guerraoui Technologies,"461 Lot Ibn Battouta, quartier Médina, Tanger",13,60 jours fin de mois,0.82,2b908887-4ca8-5d18-9454-a38bd03c4b5a
+a215f5f5-baf1-539c-adbc-4dbf1c38e3de,Lazrak Logistique,"62 Avenue Ibn Sina, quartier Guéliz, Tanger",3,60 jours fin de mois,0.73,03b2cdd3-953a-55b5-a437-8153ea379303
+aeedbcdf-288f-5127-91b8-e8ae8cc234bc,Ait Taleb Import,"174 Résidence Mohammed V, quartier Bettana, Rabat",5,60 jours fin de mois,0.85,dbcc63dd-5b6d-588b-aefc-719b872eb3e1
+83b4f2a5-5e2c-566f-9e6f-5ed5329edf7c,Ouali Industrie,"472 Boulevard Anfa, quartier Guéliz, Marrakech",7,,0.71,6b9945e8-25ea-5b15-8c73-b389d29c625c
+ecfe2b79-e142-5408-a8f6-5eb3078cf65a,Fadili Agro,"350 Lot Ibn Battouta, quartier Narjiss, Salé",13,45 jours date de facture,0.78,2b908887-4ca8-5d18-9454-a38bd03c4b5a
+8b14b455-2a7d-5bbb-a45e-187c45cce954,Benali Technologies,"141 Allée Des Orangers, quartier Beausejour, Fès",12,60 jours fin de mois,0.63,03b2cdd3-953a-55b5-a437-8153ea379303
+2bc2ae20-5042-50b9-bf86-d3021a37354d,Zeroual Logistique,"474 Allée Des Palmiers, quartier Guéliz, Tanger",12,45 jours fin de mois,0.62,dbcc63dd-5b6d-588b-aefc-719b872eb3e1
+97359cb7-2d66-5065-895e-d62af8e1592a,Sqalli Import,"82 Lot Des Orangers, quartier Oulfa, Salé",12,30 jours net,0.58,6b9945e8-25ea-5b15-8c73-b389d29c625c
+c1c8e069-c034-5916-879f-f5d2f0738fa9,Boukhris Industrie,"125 Résidence Ibn Battouta, quartier Oulfa, Tanger",21,,0.91,2b908887-4ca8-5d18-9454-a38bd03c4b5a
+b6f93f05-884f-5c7e-bcb8-0b926f631bc9,Belkadi Agro,"88 Avenue Des Palmiers, quartier Racine, Casablanca",7,45 jours date de facture,0.79,03b2cdd3-953a-55b5-a437-8153ea379303
+4c2c0946-a146-578f-a2ec-dbb1b9a4795d,El Amrani Technologies,"281 Résidence Al Amal, quartier Racine, Casablanca",12,45 jours date de facture,0.97,dbcc63dd-5b6d-588b-aefc-719b872eb3e1
+2c3afbde-d1f3-5933-9f81-01ca7c2b477a,Bennani Logistique,"421 Rue Des Palmiers, quartier Hay Hassani, Rabat",14,60 jours fin de mois,0.88,6b9945e8-25ea-5b15-8c73-b389d29c625c

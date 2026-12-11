@@ -1,0 +1,939 @@
+{
+  "projet": "SmartSupply AI — Synthetic Dataset",
+  "entreprise": "Atlas Distribution Logistics",
+  "seed": 42,
+  "dateReference": "2026-12-10",
+  "generePar": "src/generate_dataset.py",
+  "avertissement": "UUID déterministes — données 100 % fictives",
+  "scenario_1_rupture_stock": {
+    "description": "3 références à stock résiduel (3-12 unités) à Casablanca et afflux de 60 commandes clients sur les 7 derniers jours",
+    "entrepot": {
+      "id": "f7866a54-1735-5fcb-b34b-ae173141db66",
+      "ville": "Casablanca",
+      "nom": "Entrepôt Atlas Casablanca"
+    },
+    "produits": [
+      {
+        "idProduit": "bd00cc6f-bd82-57c0-8e38-5f6a34e720bf",
+        "reference": "ADL-PRD-0001",
+        "libelle": "Pack eau minérale 6 x 1,5 L",
+        "idStock": "9eff8ce2-9916-59d7-a129-5ce38a5f39b6",
+        "quantitePhysique": 8.0,
+        "seuilReapprovisionnement": 120.0,
+        "ventes7j": 936
+      },
+      {
+        "idProduit": "2b8e7cc6-530d-5229-9fae-ad1fcf29d0e4",
+        "reference": "ADL-PRD-0002",
+        "libelle": "Boisson énergisante 250 ml (pack 24)",
+        "idStock": "fcc4ef40-a2fc-50fa-8918-4c5d71ff0ad4",
+        "quantitePhysique": 10.0,
+        "seuilReapprovisionnement": 120.0,
+        "ventes7j": 892
+      },
+      {
+        "idProduit": "f3d7f67b-2d2e-58e5-9a1a-4398c86b74cc",
+        "reference": "ADL-PRD-0003",
+        "libelle": "Jus d'orange 1 L (pack 12)",
+        "idStock": "e539f88a-c4f5-562d-8329-15aee5f0a6e5",
+        "quantitePhysique": 6.0,
+        "seuilReapprovisionnement": 120.0,
+        "ventes7j": 821
+      }
+    ],
+    "afflux": {
+      "nbCommandes": 60,
+      "nbLignes": 180,
+      "quantiteTotale": 2649,
+      "commandeIds": [
+        "13a109a0-e9d5-5f4c-9d47-7b7bf4738c7e",
+        "f847055f-0fa3-52c1-838f-bdd5fd62ae56",
+        "270ee5b6-5145-52de-821f-c47da8033998",
+        "ecda5ea3-7359-5f8b-b176-63a0442033ed",
+        "2cd6f4ce-8544-54d5-8c1e-fe2e9ce8025d",
+        "4dd678fe-0ac4-5c90-b5bd-cd4aec2b7c30",
+        "914a7bfd-a4eb-5c5c-bd7d-fd48247d442d",
+        "c515cb41-3802-52de-9040-17d14bbabc85",
+        "28fc1ec2-c420-5156-b1b5-4d448109aae5",
+        "45e10168-b942-5730-818d-c0398cb812b5",
+        "752ae224-03fe-5e9c-aacd-2a27b0e2eea5",
+        "4ef377bf-d630-5cd5-a422-44ac778d448e",
+        "8fc08e2a-ad63-5f2e-88b1-20febf0a895f",
+        "36cbc5be-daf4-5736-893a-28193485e84c",
+        "e08d3112-46b7-57af-83ae-6f83c3b9ef76",
+        "5384e7f8-d6ce-51ee-9611-7c174df8bb57",
+        "04d1e441-8511-594f-add1-f133df06e666",
+        "808ab653-b374-5cf4-a59c-9291b0a108ae",
+        "f28252eb-b4f8-55fe-ba49-e75761f5110c",
+        "1dccd623-2efa-5bbd-801b-62ab83e3714c",
+        "1aa03a08-29f0-5187-9ea5-6d8e5c369fc3",
+        "121566ec-7d52-59bd-84a7-6e3936e8ec91",
+        "512d6012-00bb-5533-a0e6-816dd8433026",
+        "af1119b4-d70a-5202-818c-a7e939785b1b",
+        "7bb72cdf-b322-5b65-9fca-5d0ae9b58a05",
+        "4caa6670-1d9f-55a1-a23d-50c21e350ed6",
+        "c216cba1-d844-5044-bf6f-8b8d6d649a50",
+        "ad25a2c2-7c91-55c2-baae-0d6bcda8ae19",
+        "a198f9a1-6cb2-5350-bf64-1c3fd83f411d",
+        "bb7d8053-6222-5f2a-b50c-5cf06c2275ae",
+        "8309e15d-e6a5-5152-bc3a-e28e57e291bf",
+        "8f8af813-17b8-5cd7-b6f6-eb9d4f948e44",
+        "7946b9a2-a212-54bb-bf14-95bbfbea8d28",
+        "ab1f9d58-45f1-5f12-b452-17a9abb37187",
+        "9a128830-d167-5e72-8570-e1b9dbe87078",
+        "fee3ae9d-d8ce-57b0-877a-b073ea79aa27",
+        "babf235b-17d1-508a-96e1-4a24d5280d65",
+        "39416440-5fb9-510a-a61d-9e621f5b38dd",
+        "f031e73e-f5ae-5d3c-ac70-26bf88626e28",
+        "b0190af6-eddb-5627-88bd-87c37328f076",
+        "b66d087a-593b-5682-9e84-fc957770474a",
+        "2a459108-dd0a-5716-ab0a-467570d32629",
+        "675d6676-b750-5a1b-9917-edffad30837a",
+        "fc89330d-be03-535f-bbf2-5a09aa0b3c8b",
+        "735ed5a4-3898-5abe-9f7e-8a204f023794",
+        "3fffe9d0-ba3b-5866-a870-0f432b894b4c",
+        "e8d74356-fab0-50b9-a04b-14c1e353af11",
+        "cef376e6-adaf-5f0a-a08b-e037e2722199",
+        "c778d711-b8ab-55be-a016-3c10bf8c8fe1",
+        "6085856f-3ab3-509f-ab64-d8dd0e059935",
+        "65df461d-efc3-5807-a0ff-3de2f1ab746c",
+        "4e4ddc3e-a259-55f6-a0f0-1349a5f79480",
+        "bc292440-07d0-5ace-8980-c96ebb4ecd4f",
+        "6c2daad6-9ea0-5076-8a86-8c91ca6ba028",
+        "c5c6f1c3-c6d3-5631-a789-1643590f3d9b",
+        "992e735b-7a74-5e42-b86e-6183117ab558",
+        "47c90d99-c845-5f3f-9016-38663e5929ca",
+        "915c2779-261e-529c-afcf-498ef885f8f4",
+        "64d764ca-d1df-5ac4-820e-f28bf86980bd",
+        "b3344b7c-ad1c-59ba-ada7-ae4572aff539"
+      ]
+    }
+  },
+  "scenario_2_tournee_vrp": {
+    "description": "20 premières CommandeClient au statut VALIDEE, livrées sur Casablanca, compatibles avec la flotte mobilisée",
+    "commandes": [
+      {
+        "idCommande": "878e91ee-3a01-5791-82da-2e044a1356ed",
+        "client": "Yassine Tazi",
+        "adresseLivraison": "287 Rue Mohammed V, quartier Aïn Sebaâ, Casablanca",
+        "dateCommande": "2026-12-09 13:40:30",
+        "poidsKg": 500.895,
+        "volumeM3": 1.1527
+      },
+      {
+        "idCommande": "a75c48b6-6192-535d-8b6b-c19e432b747d",
+        "client": "Auto-entrepreneur Guerraoui Boutique Casablanca",
+        "adresseLivraison": "79 Lot Zerktouni, quartier Beausejour, Casablanca",
+        "dateCommande": "2026-12-09 18:29:19",
+        "poidsKg": 1003.607,
+        "volumeM3": 2.667
+      },
+      {
+        "idCommande": "b7068dd8-abc0-5d69-be5a-eec5eb4e8fa6",
+        "client": "Karim Benali",
+        "adresseLivraison": "321 Lot Ibn Battouta, quartier Sidi Ghanem, Casablanca",
+        "dateCommande": "2026-12-08 11:37:38",
+        "poidsKg": 465.016,
+        "volumeM3": 3.0577
+      },
+      {
+        "idCommande": "238c3ca6-027a-50bc-9cd9-cbc24b1e2c73",
+        "client": "SNC Tazi Informatique Casablanca",
+        "adresseLivraison": "378 Lot Al Amal, quartier Sidi Maârouf, Casablanca",
+        "dateCommande": "2026-12-07 18:24:36",
+        "poidsKg": 410.385,
+        "volumeM3": 4.7262
+      },
+      {
+        "idCommande": "aab649bc-94a1-5219-a20e-7a1e84131a8d",
+        "client": "Imane El Idrissi",
+        "adresseLivraison": "380 Avenue Des Écoles, quartier Sidi Ghanem, Casablanca",
+        "dateCommande": "2026-12-09 08:23:44",
+        "poidsKg": 337.322,
+        "volumeM3": 2.6104
+      },
+      {
+        "idCommande": "e4f205ca-e1cb-58dd-aa4a-a517cc93cce2",
+        "client": "SA Alaoui Textile Casablanca",
+        "adresseLivraison": "359 Allée Al Amal, quartier Sidi Ghanem, Casablanca",
+        "dateCommande": "2026-12-10 11:07:32",
+        "poidsKg": 540.34,
+        "volumeM3": 1.7512
+      },
+      {
+        "idCommande": "22641763-ddbd-52b7-91f2-67cb278e3ec5",
+        "client": "Auto-entrepreneur Ouali Pâtisserie Casablanca",
+        "adresseLivraison": "414 Lot Oued Sebou, quartier Maârif, Casablanca",
+        "dateCommande": "2026-12-08 18:11:58",
+        "poidsKg": 529.286,
+        "volumeM3": 4.2536
+      },
+      {
+        "idCommande": "e102ad25-e91c-5f89-a126-a5c7c717e8b4",
+        "client": "SARL Benslimane Distribution Casablanca",
+        "adresseLivraison": "156 Avenue Des Orangers, quartier Médina, Casablanca",
+        "dateCommande": "2026-12-10 09:26:43",
+        "poidsKg": 547.987,
+        "volumeM3": 2.7409
+      },
+      {
+        "idCommande": "2daffffe-ec0c-51be-bbc2-3cf6e5bb5190",
+        "client": "SNC Daoudi Plomberie Casablanca",
+        "adresseLivraison": "97 Résidence Des Orangers, quartier Bettana, Casablanca",
+        "dateCommande": "2026-12-06 10:28:56",
+        "poidsKg": 584.556,
+        "volumeM3": 3.8073
+      },
+      {
+        "idCommande": "5795cbcf-78c8-5fa8-b9a4-e20648b90638",
+        "client": "SARL AU Rami Menuiserie Casablanca",
+        "adresseLivraison": "410 Boulevard Zerktouni, quartier Oulfa, Casablanca",
+        "dateCommande": "2026-12-08 17:26:41",
+        "poidsKg": 497.39,
+        "volumeM3": 1.6865
+      },
+      {
+        "idCommande": "c32c1f02-d997-5420-93b1-aa1365799c1a",
+        "client": "SARL Chafik Grossiste Casablanca",
+        "adresseLivraison": "59 Lot Ibn Sina, quartier Hay Hassani, Casablanca",
+        "dateCommande": "2026-12-10 14:43:58",
+        "poidsKg": 481.286,
+        "volumeM3": 1.196
+      },
+      {
+        "idCommande": "49a7feb5-b35d-5d46-beb2-92a789bf0324",
+        "client": "SNC Lamrani Commerce Casablanca",
+        "adresseLivraison": "108 Résidence Al Amal, quartier Gauthier, Casablanca",
+        "dateCommande": "2026-12-10 18:28:09",
+        "poidsKg": 723.943,
+        "volumeM3": 2.1008
+      },
+      {
+        "idCommande": "d65ec82f-28a9-530e-91b9-f0c4d7f05e8c",
+        "client": "Sara Cherkaoui",
+        "adresseLivraison": "389 Résidence Al Boustane, quartier Oulfa, Casablanca",
+        "dateCommande": "2026-12-10 10:15:27",
+        "poidsKg": 769.807,
+        "volumeM3": 1.4525
+      },
+      {
+        "idCommande": "9b94daee-2314-5102-b245-bbeeda61cc2c",
+        "client": "Douaa Lazrak",
+        "adresseLivraison": "368 Avenue Des Orangers, quartier Maârif, Casablanca",
+        "dateCommande": "2026-12-07 14:03:47",
+        "poidsKg": 428.054,
+        "volumeM3": 3.575
+      },
+      {
+        "idCommande": "b2985178-34a5-5806-9c48-b8526854afe1",
+        "client": "SNC Benslimane Quincaillerie Casablanca",
+        "adresseLivraison": "479 Allée Des Écoles, quartier Narjiss, Casablanca",
+        "dateCommande": "2026-12-07 08:17:08",
+        "poidsKg": 339.768,
+        "volumeM3": 3.6826
+      },
+      {
+        "idCommande": "9682007e-cb59-5ddf-a4fa-9ea600f40958",
+        "client": "Ilham Tazi",
+        "adresseLivraison": "129 Lot Al Amal, quartier Hay Hassani, Casablanca",
+        "dateCommande": "2026-12-08 13:05:59",
+        "poidsKg": 357.376,
+        "volumeM3": 2.7979
+      },
+      {
+        "idCommande": "675e0bfd-8068-57b0-8c02-bc155e84da31",
+        "client": "Soukaina Boukhris",
+        "adresseLivraison": "322 Lot Hassan II, quartier Tabriquet, Casablanca",
+        "dateCommande": "2026-12-07 17:20:41",
+        "poidsKg": 408.999,
+        "volumeM3": 1.7479
+      },
+      {
+        "idCommande": "090c4530-3ccb-5924-8f6d-51843ddb5f8d",
+        "client": "SA Daoudi Boulangerie Casablanca",
+        "adresseLivraison": "404 Rue Al Boustane, quartier Sidi Maârouf, Casablanca",
+        "dateCommande": "2026-12-08 08:51:49",
+        "poidsKg": 224.782,
+        "volumeM3": 1.7218
+      },
+      {
+        "idCommande": "0c330817-58ca-5eab-ab52-eed01ebe1004",
+        "client": "SARL Fadili Supérette Casablanca",
+        "adresseLivraison": "14 Lot Des Palmiers, quartier Médina, Casablanca",
+        "dateCommande": "2026-12-09 10:45:45",
+        "poidsKg": 553.252,
+        "volumeM3": 3.0299
+      },
+      {
+        "idCommande": "1a10961d-393c-571a-aa67-afcd786b28ca",
+        "client": "SARL El Idrissi Électricité Casablanca",
+        "adresseLivraison": "291 Boulevard Des Écoles, quartier Sidi Ghanem, Casablanca",
+        "dateCommande": "2026-12-10 14:46:45",
+        "poidsKg": 576.516,
+        "volumeM3": 3.6654
+      }
+    ],
+    "flotte": [
+      {
+        "idVehicule": "95a1f5b0-79b8-5783-ad1f-2a1e26938955",
+        "immatriculation": "10022-C-2",
+        "capacitePoids": 19000.0,
+        "capaciteVolume": 60.0,
+        "poidsCharge": 4188.15,
+        "volumeCharge": 21.4665,
+        "commandeIds": [
+          "a75c48b6-6192-535d-8b6b-c19e432b747d",
+          "2daffffe-ec0c-51be-bbc2-3cf6e5bb5190",
+          "e102ad25-e91c-5f89-a126-a5c7c717e8b4",
+          "878e91ee-3a01-5791-82da-2e044a1356ed",
+          "b7068dd8-abc0-5d69-be5a-eec5eb4e8fa6",
+          "675e0bfd-8068-57b0-8c02-bc155e84da31",
+          "b2985178-34a5-5806-9c48-b8526854afe1",
+          "aab649bc-94a1-5219-a20e-7a1e84131a8d"
+        ]
+      },
+      {
+        "idVehicule": "fbce8cb5-9562-5062-974d-ddce4f717881",
+        "immatriculation": "10010-B-0",
+        "capacitePoids": 7500.0,
+        "capaciteVolume": 45.0,
+        "poidsCharge": 3394.265,
+        "volumeCharge": 16.6503,
+        "commandeIds": [
+          "d65ec82f-28a9-530e-91b9-f0c4d7f05e8c",
+          "1a10961d-393c-571a-aa67-afcd786b28ca",
+          "e4f205ca-e1cb-58dd-aa4a-a517cc93cce2",
+          "5795cbcf-78c8-5fa8-b9a4-e20648b90638",
+          "9b94daee-2314-5102-b245-bbeeda61cc2c",
+          "9682007e-cb59-5ddf-a4fa-9ea600f40958",
+          "090c4530-3ccb-5924-8f6d-51843ddb5f8d"
+        ]
+      },
+      {
+        "idVehicule": "56e874e1-058d-591b-bc0b-48503d10c4dd",
+        "immatriculation": "10000-A-0",
+        "capacitePoids": 3500.0,
+        "capaciteVolume": 18.0,
+        "poidsCharge": 2698.152,
+        "volumeCharge": 15.3065,
+        "commandeIds": [
+          "49a7feb5-b35d-5d46-beb2-92a789bf0324",
+          "0c330817-58ca-5eab-ab52-eed01ebe1004",
+          "22641763-ddbd-52b7-91f2-67cb278e3ec5",
+          "c32c1f02-d997-5420-93b1-aa1365799c1a",
+          "238c3ca6-027a-50bc-9cd9-cbc24b1e2c73"
+        ]
+      }
+    ],
+    "totaux": {
+      "poidsKg": 10280.567,
+      "volumeM3": 53.4233,
+      "capacitePoidsKg": 30000.0,
+      "capaciteVolumeM3": 123.0
+    }
+  },
+  "scenario_3_tension_tresorerie": {
+    "description": "10 factures fournisseurs exigibles à J+3 face à 15 grosses factures clients encaissables à J+40",
+    "facturesFournisseur": [
+      {
+        "idFacture": "23481aee-ec20-532b-ad93-f872864f740b",
+        "categorie": "fournisseur",
+        "montant": 206926.2,
+        "dateFacture": "2026-11-13",
+        "delaiPaiementJours": 30,
+        "dateEcheance": "2026-12-13",
+        "joursRestants": 3
+      },
+      {
+        "idFacture": "3efdadcf-3972-54d4-b780-658de8defda7",
+        "categorie": "fournisseur",
+        "montant": 206528.64,
+        "dateFacture": "2026-11-13",
+        "delaiPaiementJours": 30,
+        "dateEcheance": "2026-12-13",
+        "joursRestants": 3
+      },
+      {
+        "idFacture": "14c76cef-4464-502a-b33e-2ab77028ee6d",
+        "categorie": "fournisseur",
+        "montant": 213490.52,
+        "dateFacture": "2026-11-13",
+        "delaiPaiementJours": 30,
+        "dateEcheance": "2026-12-13",
+        "joursRestants": 3
+      },
+      {
+        "idFacture": "4789b266-3926-5d8c-b220-50e3c1ec7e0f",
+        "categorie": "fournisseur",
+        "montant": 253198.25,
+        "dateFacture": "2026-11-13",
+        "delaiPaiementJours": 30,
+        "dateEcheance": "2026-12-13",
+        "joursRestants": 3
+      },
+      {
+        "idFacture": "2a4bde3c-83b3-5d9e-a923-09a253b12c58",
+        "categorie": "fournisseur",
+        "montant": 183048.84,
+        "dateFacture": "2026-11-13",
+        "delaiPaiementJours": 30,
+        "dateEcheance": "2026-12-13",
+        "joursRestants": 3
+      },
+      {
+        "idFacture": "2043cdc0-ac25-5dee-9fe3-42ef7ebc2678",
+        "categorie": "fournisseur",
+        "montant": 202074.56,
+        "dateFacture": "2026-11-13",
+        "delaiPaiementJours": 30,
+        "dateEcheance": "2026-12-13",
+        "joursRestants": 3
+      },
+      {
+        "idFacture": "6e66763b-9964-5290-85ff-2008a83a6947",
+        "categorie": "fournisseur",
+        "montant": 196188.98,
+        "dateFacture": "2026-11-13",
+        "delaiPaiementJours": 30,
+        "dateEcheance": "2026-12-13",
+        "joursRestants": 3
+      },
+      {
+        "idFacture": "139a5986-2ec6-521d-bf5c-4f79a206f1d7",
+        "categorie": "fournisseur",
+        "montant": 203100.84,
+        "dateFacture": "2026-11-13",
+        "delaiPaiementJours": 30,
+        "dateEcheance": "2026-12-13",
+        "joursRestants": 3
+      },
+      {
+        "idFacture": "b99b21d2-a707-5aae-b7a7-a9bbd431fbcf",
+        "categorie": "fournisseur",
+        "montant": 231828.9,
+        "dateFacture": "2026-11-13",
+        "delaiPaiementJours": 30,
+        "dateEcheance": "2026-12-13",
+        "joursRestants": 3
+      },
+      {
+        "idFacture": "973fbee7-7ea6-5275-bade-c95185d9c4e4",
+        "categorie": "fournisseur",
+        "montant": 208156.32,
+        "dateFacture": "2026-11-13",
+        "delaiPaiementJours": 30,
+        "dateEcheance": "2026-12-13",
+        "joursRestants": 3
+      }
+    ],
+    "facturesClient": [
+      {
+        "idFacture": "2d1b2f46-95f3-5d34-ac08-afed57296166",
+        "categorie": "client",
+        "montant": 466288.26,
+        "dateFacture": "2026-11-20",
+        "delaiPaiementJours": 60,
+        "dateEcheance": "2027-01-19",
+        "joursRestants": 40
+      },
+      {
+        "idFacture": "d1598b82-76c5-58ad-8a4d-4bac1d6131c1",
+        "categorie": "client",
+        "montant": 448623.9,
+        "dateFacture": "2026-11-20",
+        "delaiPaiementJours": 60,
+        "dateEcheance": "2027-01-19",
+        "joursRestants": 40
+      },
+      {
+        "idFacture": "55b269f5-b1cd-532c-806c-4e9f1a3acb10",
+        "categorie": "client",
+        "montant": 419257.2,
+        "dateFacture": "2026-11-20",
+        "delaiPaiementJours": 60,
+        "dateEcheance": "2027-01-19",
+        "joursRestants": 40
+      },
+      {
+        "idFacture": "114c0e20-e386-5be2-9646-89b4e4a3e349",
+        "categorie": "client",
+        "montant": 418684.86,
+        "dateFacture": "2026-11-20",
+        "delaiPaiementJours": 60,
+        "dateEcheance": "2027-01-19",
+        "joursRestants": 40
+      },
+      {
+        "idFacture": "72308bd2-0c10-50e5-a5fa-e0a491b0bb59",
+        "categorie": "client",
+        "montant": 413448.54,
+        "dateFacture": "2026-11-20",
+        "delaiPaiementJours": 60,
+        "dateEcheance": "2027-01-19",
+        "joursRestants": 40
+      },
+      {
+        "idFacture": "7d6e0903-7a40-5e58-bb22-ff03aba6c6da",
+        "categorie": "client",
+        "montant": 412997.63,
+        "dateFacture": "2026-11-20",
+        "delaiPaiementJours": 60,
+        "dateEcheance": "2027-01-19",
+        "joursRestants": 40
+      },
+      {
+        "idFacture": "a4d6e09d-e23f-572c-81e1-3c1171185e62",
+        "categorie": "client",
+        "montant": 404518.91,
+        "dateFacture": "2026-11-20",
+        "delaiPaiementJours": 60,
+        "dateEcheance": "2027-01-19",
+        "joursRestants": 40
+      },
+      {
+        "idFacture": "81b82737-d6e2-5320-9673-efecb000c0d9",
+        "categorie": "client",
+        "montant": 403613.14,
+        "dateFacture": "2026-11-20",
+        "delaiPaiementJours": 60,
+        "dateEcheance": "2027-01-19",
+        "joursRestants": 40
+      },
+      {
+        "idFacture": "2d451130-da63-51d9-a866-c7f3b60b2507",
+        "categorie": "client",
+        "montant": 397540.2,
+        "dateFacture": "2026-11-20",
+        "delaiPaiementJours": 60,
+        "dateEcheance": "2027-01-19",
+        "joursRestants": 40
+      },
+      {
+        "idFacture": "0586f787-37cc-5009-9fa2-3ef44696cedf",
+        "categorie": "client",
+        "montant": 396572.72,
+        "dateFacture": "2026-11-20",
+        "delaiPaiementJours": 60,
+        "dateEcheance": "2027-01-19",
+        "joursRestants": 40
+      },
+      {
+        "idFacture": "aa8c8c3d-c172-5ee3-ae3e-7354645e33b0",
+        "categorie": "client",
+        "montant": 391911.14,
+        "dateFacture": "2026-11-20",
+        "delaiPaiementJours": 60,
+        "dateEcheance": "2027-01-19",
+        "joursRestants": 40
+      },
+      {
+        "idFacture": "5d5d9bea-5ffd-5b16-95db-a7943d8c896c",
+        "categorie": "client",
+        "montant": 390449.68,
+        "dateFacture": "2026-11-20",
+        "delaiPaiementJours": 60,
+        "dateEcheance": "2027-01-19",
+        "joursRestants": 40
+      },
+      {
+        "idFacture": "4df26664-27e2-5a0b-b59a-07c30ec0978f",
+        "categorie": "client",
+        "montant": 387972.34,
+        "dateFacture": "2026-11-20",
+        "delaiPaiementJours": 60,
+        "dateEcheance": "2027-01-19",
+        "joursRestants": 40
+      },
+      {
+        "idFacture": "e8d76c49-97d7-5ec0-94a5-47649a06704b",
+        "categorie": "client",
+        "montant": 380673.03,
+        "dateFacture": "2026-11-20",
+        "delaiPaiementJours": 60,
+        "dateEcheance": "2027-01-19",
+        "joursRestants": 40
+      },
+      {
+        "idFacture": "a6432244-11ee-5423-85de-166284a39611",
+        "categorie": "client",
+        "montant": 378546.16,
+        "dateFacture": "2026-11-20",
+        "delaiPaiementJours": 60,
+        "dateEcheance": "2027-01-19",
+        "joursRestants": 40
+      }
+    ],
+    "synthese": {
+      "sortiesJ3": 2104542.05,
+      "encaissementsJ40": 6111097.71,
+      "ecartTresorerie": -4006555.66
+    }
+  },
+  "scenario_4_corpus_rag": {
+    "description": "40 PDF multi-sections (contrats, procédures, bons de livraison, affacturage)",
+    "penaliteRetard": "1.5 % après 48 h",
+    "statutIndexation": "EN_ATTENTE",
+    "documents": [
+      {
+        "type": "contrat_fournisseur",
+        "titre": "Contrat cadre d'approvisionnement — Bennani Industrie",
+        "fichier": "SC4_contrat_fournisseur_01.pdf",
+        "emplacement": "output/pdfs/SC4_contrat_fournisseur_01.pdf",
+        "pages": 2,
+        "octets": 5792,
+        "id": "69c225f8-abc4-5272-bce4-5b5d38f5f31e"
+      },
+      {
+        "type": "contrat_fournisseur",
+        "titre": "Contrat cadre d'approvisionnement — Alaoui Agro",
+        "fichier": "SC4_contrat_fournisseur_02.pdf",
+        "emplacement": "output/pdfs/SC4_contrat_fournisseur_02.pdf",
+        "pages": 2,
+        "octets": 5768,
+        "id": "9cde6256-a1f1-5538-978f-d426a9cf7cdd"
+      },
+      {
+        "type": "contrat_fournisseur",
+        "titre": "Contrat cadre d'approvisionnement — Cherkaoui Technologies",
+        "fichier": "SC4_contrat_fournisseur_03.pdf",
+        "emplacement": "output/pdfs/SC4_contrat_fournisseur_03.pdf",
+        "pages": 2,
+        "octets": 5798,
+        "id": "f0bdd4e9-97ae-5859-ab78-4a339ca0be52"
+      },
+      {
+        "type": "contrat_fournisseur",
+        "titre": "Contrat cadre d'approvisionnement — Bennis Logistique",
+        "fichier": "SC4_contrat_fournisseur_04.pdf",
+        "emplacement": "output/pdfs/SC4_contrat_fournisseur_04.pdf",
+        "pages": 2,
+        "octets": 5758,
+        "id": "e46034c9-4160-5aea-a47f-b611ee7bb347"
+      },
+      {
+        "type": "contrat_fournisseur",
+        "titre": "Contrat cadre d'approvisionnement — Tazi Import",
+        "fichier": "SC4_contrat_fournisseur_05.pdf",
+        "emplacement": "output/pdfs/SC4_contrat_fournisseur_05.pdf",
+        "pages": 2,
+        "octets": 5759,
+        "id": "853bd2fa-6a1d-5c09-9423-eb8500a1455e"
+      },
+      {
+        "type": "contrat_fournisseur",
+        "titre": "Contrat cadre d'approvisionnement — El Fassi Industrie",
+        "fichier": "SC4_contrat_fournisseur_06.pdf",
+        "emplacement": "output/pdfs/SC4_contrat_fournisseur_06.pdf",
+        "pages": 2,
+        "octets": 5792,
+        "id": "b42026dc-336a-5fbc-bc20-e31cd8798383"
+      },
+      {
+        "type": "contrat_fournisseur",
+        "titre": "Contrat cadre d'approvisionnement — Berrada Agro",
+        "fichier": "SC4_contrat_fournisseur_07.pdf",
+        "emplacement": "output/pdfs/SC4_contrat_fournisseur_07.pdf",
+        "pages": 2,
+        "octets": 5777,
+        "id": "b782179b-2d0c-5395-b7fb-9d874d9e4744"
+      },
+      {
+        "type": "contrat_fournisseur",
+        "titre": "Contrat cadre d'approvisionnement — Zniber Technologies",
+        "fichier": "SC4_contrat_fournisseur_08.pdf",
+        "emplacement": "output/pdfs/SC4_contrat_fournisseur_08.pdf",
+        "pages": 2,
+        "octets": 5796,
+        "id": "d56132ee-9043-5256-8be2-fac4ea01d1cb"
+      },
+      {
+        "type": "contrat_fournisseur",
+        "titre": "Contrat cadre d'approvisionnement — Lahlou Logistique",
+        "fichier": "SC4_contrat_fournisseur_09.pdf",
+        "emplacement": "output/pdfs/SC4_contrat_fournisseur_09.pdf",
+        "pages": 2,
+        "octets": 5779,
+        "id": "28026731-77e4-593f-985a-cc8e3a1378f6"
+      },
+      {
+        "type": "contrat_fournisseur",
+        "titre": "Contrat cadre d'approvisionnement — Sekkat Import",
+        "fichier": "SC4_contrat_fournisseur_10.pdf",
+        "emplacement": "output/pdfs/SC4_contrat_fournisseur_10.pdf",
+        "pages": 2,
+        "octets": 5763,
+        "id": "a9c347e5-808d-5852-a44b-956b3149637b"
+      },
+      {
+        "type": "procedure_entrepot",
+        "titre": "Procédure de réception et stockage — Entrepôt Atlas Tanger Med",
+        "fichier": "SC4_procedure_entrepot_01.pdf",
+        "emplacement": "output/pdfs/SC4_procedure_entrepot_01.pdf",
+        "pages": 2,
+        "octets": 5476,
+        "id": "901f532f-ee39-5ed6-bae6-68990cd5bddb"
+      },
+      {
+        "type": "procedure_entrepot",
+        "titre": "Procédure de réception et stockage — Entrepôt Atlas Salé",
+        "fichier": "SC4_procedure_entrepot_02.pdf",
+        "emplacement": "output/pdfs/SC4_procedure_entrepot_02.pdf",
+        "pages": 2,
+        "octets": 5470,
+        "id": "12c8eb91-f4a1-57a6-bdef-323cc8827b9f"
+      },
+      {
+        "type": "procedure_entrepot",
+        "titre": "Procédure de réception et stockage — Entrepôt Atlas Marrakech",
+        "fichier": "SC4_procedure_entrepot_03.pdf",
+        "emplacement": "output/pdfs/SC4_procedure_entrepot_03.pdf",
+        "pages": 2,
+        "octets": 5474,
+        "id": "f8c4bdd1-ea4b-50e4-b371-fe213e814176"
+      },
+      {
+        "type": "procedure_entrepot",
+        "titre": "Procédure de réception et stockage — Entrepôt Atlas Fès",
+        "fichier": "SC4_procedure_entrepot_04.pdf",
+        "emplacement": "output/pdfs/SC4_procedure_entrepot_04.pdf",
+        "pages": 2,
+        "octets": 5471,
+        "id": "d826e3e4-545f-5593-9190-6dc251e78861"
+      },
+      {
+        "type": "procedure_entrepot",
+        "titre": "Procédure de réception et stockage — Entrepôt Atlas Casablanca",
+        "fichier": "SC4_procedure_entrepot_05.pdf",
+        "emplacement": "output/pdfs/SC4_procedure_entrepot_05.pdf",
+        "pages": 2,
+        "octets": 5470,
+        "id": "a2ce2c00-d9ee-5f5e-adff-f78f108976ed"
+      },
+      {
+        "type": "procedure_entrepot",
+        "titre": "Procédure de réception et stockage — Entrepôt Atlas Tanger Med",
+        "fichier": "SC4_procedure_entrepot_06.pdf",
+        "emplacement": "output/pdfs/SC4_procedure_entrepot_06.pdf",
+        "pages": 2,
+        "octets": 5478,
+        "id": "07db0853-e0ed-522e-a8fd-e7747323421e"
+      },
+      {
+        "type": "procedure_entrepot",
+        "titre": "Procédure de réception et stockage — Entrepôt Atlas Salé",
+        "fichier": "SC4_procedure_entrepot_07.pdf",
+        "emplacement": "output/pdfs/SC4_procedure_entrepot_07.pdf",
+        "pages": 2,
+        "octets": 5471,
+        "id": "c86bda0b-f02b-5284-8d94-598548601018"
+      },
+      {
+        "type": "procedure_entrepot",
+        "titre": "Procédure de réception et stockage — Entrepôt Atlas Marrakech",
+        "fichier": "SC4_procedure_entrepot_08.pdf",
+        "emplacement": "output/pdfs/SC4_procedure_entrepot_08.pdf",
+        "pages": 2,
+        "octets": 5474,
+        "id": "0c3eed33-c01d-5feb-b287-bdf083cc952b"
+      },
+      {
+        "type": "procedure_entrepot",
+        "titre": "Procédure de réception et stockage — Entrepôt Atlas Fès",
+        "fichier": "SC4_procedure_entrepot_09.pdf",
+        "emplacement": "output/pdfs/SC4_procedure_entrepot_09.pdf",
+        "pages": 2,
+        "octets": 5473,
+        "id": "824816a7-d8eb-50c7-83b2-a13e71cff7d4"
+      },
+      {
+        "type": "procedure_entrepot",
+        "titre": "Procédure de réception et stockage — Entrepôt Atlas Casablanca",
+        "fichier": "SC4_procedure_entrepot_10.pdf",
+        "emplacement": "output/pdfs/SC4_procedure_entrepot_10.pdf",
+        "pages": 2,
+        "octets": 5470,
+        "id": "eccca224-7844-50b0-a419-760ba32128fa"
+      },
+      {
+        "type": "bon_livraison",
+        "titre": "Bon de livraison — SNC Bouazza Épicerie El Jadida",
+        "fichier": "SC4_bon_livraison_01.pdf",
+        "emplacement": "output/pdfs/SC4_bon_livraison_01.pdf",
+        "pages": 2,
+        "octets": 4825,
+        "id": "694c0e43-ab7b-516c-9ef9-84fac79abe49"
+      },
+      {
+        "type": "bon_livraison",
+        "titre": "Bon de livraison — SNC Ouali Hôtellerie Casablanca",
+        "fichier": "SC4_bon_livraison_02.pdf",
+        "emplacement": "output/pdfs/SC4_bon_livraison_02.pdf",
+        "pages": 2,
+        "octets": 4833,
+        "id": "d11c327c-0218-51a8-9f87-96586e4635c9"
+      },
+      {
+        "type": "bon_livraison",
+        "titre": "Bon de livraison — SARL Sqalli Menuiserie Casablanca",
+        "fichier": "SC4_bon_livraison_03.pdf",
+        "emplacement": "output/pdfs/SC4_bon_livraison_03.pdf",
+        "pages": 2,
+        "octets": 4826,
+        "id": "980e9e34-21ef-519c-8e64-b9951aec49eb"
+      },
+      {
+        "type": "bon_livraison",
+        "titre": "Bon de livraison — SARL AU Hassouni Garage Tanger",
+        "fichier": "SC4_bon_livraison_04.pdf",
+        "emplacement": "output/pdfs/SC4_bon_livraison_04.pdf",
+        "pages": 2,
+        "octets": 4809,
+        "id": "2de17f63-c467-5901-9a2b-5f3e78a6b053"
+      },
+      {
+        "type": "bon_livraison",
+        "titre": "Bon de livraison — SA Kabbaj Hôtellerie Casablanca",
+        "fichier": "SC4_bon_livraison_05.pdf",
+        "emplacement": "output/pdfs/SC4_bon_livraison_05.pdf",
+        "pages": 2,
+        "octets": 4808,
+        "id": "c3c4785f-090d-5040-93b0-30bee4b32588"
+      },
+      {
+        "type": "bon_livraison",
+        "titre": "Bon de livraison — Auto-entrepreneur Lazrak Hôtellerie Tanger",
+        "fichier": "SC4_bon_livraison_06.pdf",
+        "emplacement": "output/pdfs/SC4_bon_livraison_06.pdf",
+        "pages": 2,
+        "octets": 4846,
+        "id": "78bf4e77-f74e-526e-9f87-56f7cae756ee"
+      },
+      {
+        "type": "bon_livraison",
+        "titre": "Bon de livraison — SARL AU Zeroual Distribution Casablanca",
+        "fichier": "SC4_bon_livraison_07.pdf",
+        "emplacement": "output/pdfs/SC4_bon_livraison_07.pdf",
+        "pages": 2,
+        "octets": 4810,
+        "id": "a739615c-3a64-5767-82b6-08bd24643ef2"
+      },
+      {
+        "type": "bon_livraison",
+        "titre": "Bon de livraison — Marouane Lamrani",
+        "fichier": "SC4_bon_livraison_08.pdf",
+        "emplacement": "output/pdfs/SC4_bon_livraison_08.pdf",
+        "pages": 2,
+        "octets": 4805,
+        "id": "4da5c401-5a85-5ad2-91a2-c4a78a028ad3"
+      },
+      {
+        "type": "bon_livraison",
+        "titre": "Bon de livraison — SA Belkadi Boutique Rabat",
+        "fichier": "SC4_bon_livraison_09.pdf",
+        "emplacement": "output/pdfs/SC4_bon_livraison_09.pdf",
+        "pages": 2,
+        "octets": 4830,
+        "id": "68ed6270-6941-579f-b8f3-a5a581c494e7"
+      },
+      {
+        "type": "bon_livraison",
+        "titre": "Bon de livraison — SA Ziani Textile Rabat",
+        "fichier": "SC4_bon_livraison_10.pdf",
+        "emplacement": "output/pdfs/SC4_bon_livraison_10.pdf",
+        "pages": 2,
+        "octets": 4801,
+        "id": "45dc3ce7-3b8a-5dcc-934e-4bcce23f9901"
+      },
+      {
+        "type": "contrat_affacturage",
+        "titre": "Contrat d'affacturage — Karim Sefrioui",
+        "fichier": "SC4_contrat_affacturage_01.pdf",
+        "emplacement": "output/pdfs/SC4_contrat_affacturage_01.pdf",
+        "pages": 2,
+        "octets": 5091,
+        "id": "d149eb9f-e832-5895-8838-2fa18d9bef68"
+      },
+      {
+        "type": "contrat_affacturage",
+        "titre": "Contrat d'affacturage — Ikram Cherkaoui",
+        "fichier": "SC4_contrat_affacturage_02.pdf",
+        "emplacement": "output/pdfs/SC4_contrat_affacturage_02.pdf",
+        "pages": 2,
+        "octets": 5095,
+        "id": "210a7c58-2bb2-5f60-972c-c1ad302dd047"
+      },
+      {
+        "type": "contrat_affacturage",
+        "titre": "Contrat d'affacturage — SNC Mansouri Pharmacie Meknès",
+        "fichier": "SC4_contrat_affacturage_03.pdf",
+        "emplacement": "output/pdfs/SC4_contrat_affacturage_03.pdf",
+        "pages": 2,
+        "octets": 5139,
+        "id": "68049ae8-15d0-59e1-8e2b-f501e66f0dee"
+      },
+      {
+        "type": "contrat_affacturage",
+        "titre": "Contrat d'affacturage — Youssef El Fassi",
+        "fichier": "SC4_contrat_affacturage_04.pdf",
+        "emplacement": "output/pdfs/SC4_contrat_affacturage_04.pdf",
+        "pages": 2,
+        "octets": 5096,
+        "id": "d71cdec7-95a0-5a0b-afd9-78b1ab43285d"
+      },
+      {
+        "type": "contrat_affacturage",
+        "titre": "Contrat d'affacturage — Auto-entrepreneur Belghiti Textile Casablanca",
+        "fichier": "SC4_contrat_affacturage_05.pdf",
+        "emplacement": "output/pdfs/SC4_contrat_affacturage_05.pdf",
+        "pages": 2,
+        "octets": 5144,
+        "id": "e19e9655-3f8c-5256-a16a-1c503902db5a"
+      },
+      {
+        "type": "contrat_affacturage",
+        "titre": "Contrat d'affacturage — Said Boukhris",
+        "fichier": "SC4_contrat_affacturage_06.pdf",
+        "emplacement": "output/pdfs/SC4_contrat_affacturage_06.pdf",
+        "pages": 2,
+        "octets": 5090,
+        "id": "c94874fa-0925-5e14-91ec-44df6b20066c"
+      },
+      {
+        "type": "contrat_affacturage",
+        "titre": "Contrat d'affacturage — SNC Sbai Pâtisserie Tanger",
+        "fichier": "SC4_contrat_affacturage_07.pdf",
+        "emplacement": "output/pdfs/SC4_contrat_affacturage_07.pdf",
+        "pages": 2,
+        "octets": 5133,
+        "id": "1128fd08-5e3b-59c1-a91c-fc62ace8b529"
+      },
+      {
+        "type": "contrat_affacturage",
+        "titre": "Contrat d'affacturage — Younes Ait Taleb",
+        "fichier": "SC4_contrat_affacturage_08.pdf",
+        "emplacement": "output/pdfs/SC4_contrat_affacturage_08.pdf",
+        "pages": 2,
+        "octets": 5096,
+        "id": "3db2c5f3-c782-595f-a8f7-e7b7af1ff655"
+      },
+      {
+        "type": "contrat_affacturage",
+        "titre": "Contrat d'affacturage — Auto-entrepreneur Bennis Restauration Casablanca",
+        "fichier": "SC4_contrat_affacturage_09.pdf",
+        "emplacement": "output/pdfs/SC4_contrat_affacturage_09.pdf",
+        "pages": 2,
+        "octets": 5147,
+        "id": "e28d6078-c5c5-5efc-b8f3-9592e32a768d"
+      },
+      {
+        "type": "contrat_affacturage",
+        "titre": "Contrat d'affacturage — Amina Sekkat",
+        "fichier": "SC4_contrat_affacturage_10.pdf",
+        "emplacement": "output/pdfs/SC4_contrat_affacturage_10.pdf",
+        "pages": 2,
+        "octets": 5086,
+        "id": "9646dbd8-035d-5a6c-918e-424f764132bb"
+      }
+    ]
+  }
+}

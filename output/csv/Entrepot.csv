@@ -1,0 +1,6 @@
+idEntrepot,nom,adresse,capacite,uniteCapacite,actif
+f7866a54-1735-5fcb-b34b-ae173141db66,Entrepôt Atlas Casablanca,"Zone industrielle Sidi Bernoussi, Lot 214, Casablanca",52000.0,m3,True
+7ddf0539-b5a3-5d78-9272-fc328cd6899b,Entrepôt Atlas Tanger Med,"Zone franche logistique, Parc 7, Tanger Med, Tanger",38000.0,m3,True
+89e8e192-dded-524c-9cb8-6b5a800da0ee,Entrepôt Atlas Salé,"Zone industrielle Bettana, Rue 12, Salé",21000.0,m3,True
+032fe350-3b4d-5202-b542-37819f4ed072,Entrepôt Atlas Marrakech,"Zone industrielle Sidi Ghanem, Lot 88, Marrakech",24000.0,m3,True
+00bcf60e-8d62-53a0-8ab6-7501161f8b1c,Entrepôt Atlas Fès,"Zone industrielle Sidi Brahim, Avenue 4, Fès",19000.0,m3,True

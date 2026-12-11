@@ -1,0 +1,151 @@
+{
+  "project": "SmartSupply AI — Synthetic Dataset",
+  "deliverable": "Sprint 1 · G5",
+  "company": {
+    "nom": "Atlas Distribution Logistics",
+    "forme": "SARL AU",
+    "pays": "Maroc",
+    "secteur": "Distribution et logistique multi-entrepôts",
+    "devise": "MAD",
+    "domaine_email": "atlas-logistics.example"
+  },
+  "seed": 42,
+  "reference_date": "2026-12-10",
+  "history_days": 180,
+  "locale": "fr_MA",
+  "fictional_data_only": true,
+  "warehouses": [
+    {
+      "code": "CAS",
+      "nom": "Entrepôt Atlas Casablanca",
+      "ville": "Casablanca",
+      "adresse": "Zone industrielle Sidi Bernoussi, Lot 214, Casablanca",
+      "capacite": 52000,
+      "uniteCapacite": "m3"
+    },
+    {
+      "code": "TNG",
+      "nom": "Entrepôt Atlas Tanger Med",
+      "ville": "Tanger",
+      "adresse": "Zone franche logistique, Parc 7, Tanger Med, Tanger",
+      "capacite": 38000,
+      "uniteCapacite": "m3"
+    },
+    {
+      "code": "SAL",
+      "nom": "Entrepôt Atlas Salé",
+      "ville": "Salé",
+      "adresse": "Zone industrielle Bettana, Rue 12, Salé",
+      "capacite": 21000,
+      "uniteCapacite": "m3"
+    },
+    {
+      "code": "MRK",
+      "nom": "Entrepôt Atlas Marrakech",
+      "ville": "Marrakech",
+      "adresse": "Zone industrielle Sidi Ghanem, Lot 88, Marrakech",
+      "capacite": 24000,
+      "uniteCapacite": "m3"
+    },
+    {
+      "code": "FES",
+      "nom": "Entrepôt Atlas Fès",
+      "ville": "Fès",
+      "adresse": "Zone industrielle Sidi Brahim, Avenue 4, Fès",
+      "capacite": 19000,
+      "uniteCapacite": "m3"
+    }
+  ],
+  "roles": [
+    { "id_role": 1, "code": "ADMINISTRATEUR", "NomRole": "Administrateur", "DescriptionRole": "Gestion des comptes, des profils et des permissions." },
+    { "id_role": 2, "code": "DIRECTEUR", "NomRole": "Directeur", "DescriptionRole": "Pilotage stratégique et indicateurs de performance." },
+    { "id_role": 3, "code": "RESPONSABLE_LOGISTIQUE", "NomRole": "Responsable Logistique", "DescriptionRole": "Flotte, expéditions, livraisons et optimisation des tournées." },
+    { "id_role": 4, "code": "RESPONSABLE_FINANCIER", "NomRole": "Responsable Financier", "DescriptionRole": "Facturation, trésorerie et simulations de financement." },
+    { "id_role": 5, "code": "RESPONSABLE_STOCKS", "NomRole": "Responsable Stocks", "DescriptionRole": "Produits, entrepôts, stocks et mouvements." },
+    { "id_role": 6, "code": "RESPONSABLE_ACHATS", "NomRole": "Responsable Achats", "DescriptionRole": "Fournisseurs et commandes d'approvisionnement." },
+    { "id_role": 7, "code": "RESPONSABLE_COMMERCIAL", "NomRole": "Responsable Commercial", "DescriptionRole": "Clients et commandes clients." }
+  ],
+  "payment_terms": {
+    "fournisseur_jours": 30,
+    "client_jours": 60,
+    "contrat_penalite_pourcent": 1.5,
+    "contrat_penalite_heures": 48
+  },
+  "volumes": {
+    "Role": 7,
+    "Utilisateur": 25,
+    "Administrateur": 1,
+    "Directeur": 2,
+    "ResponsableLogistique": 4,
+    "ResponsableFinancier": 3,
+    "ResponsableStocks": 5,
+    "ResponsableAchats": 4,
+    "ResponsableCommercial": 6,
+    "categorieProduit": 15,
+    "Produit": 500,
+    "client": 1000,
+    "Fournisseur": 50,
+    "Entrepot": 5,
+    "Stock": 2500,
+    "MouvementStock": 12000,
+    "vehicule": 30,
+    "CommandeClient": 18500,
+    "commandeFournisseur": 1500,
+    "LigneCommandeClient": 55500,
+    "ligneCommandeFournisseur": 4500,
+    "Expedition": 15000,
+    "Livraison": 15000,
+    "evenementLivraison": 45000,
+    "Facture": 5000,
+    "PaiementSimule": 3,
+    "DocumentPDF": 40,
+    "PassageDocument": 0,
+    "questionDocumentaire": 0,
+    "reponseRAG": 0,
+    "Citation": 0
+  },
+  "splits": {
+    "Facture": { "client": 4200, "fournisseur": 800 }
+  },
+  "scenario_1_stockout": {
+    "produits_references": ["ADL-PRD-0001", "ADL-PRD-0002", "ADL-PRD-0003"],
+    "entrepot_ville": "Casablanca",
+    "stock_min": 3,
+    "stock_max": 12,
+    "seuil_reapprovisionnement": 120,
+    "commandes_afflux": 60,
+    "fenetre_jours": 7
+  },
+  "scenario_2_vrp": {
+    "nb_commandes": 20,
+    "statut": "VALIDEE",
+    "ville": "Casablanca",
+    "nb_vehicules_mobilises": 3
+  },
+  "scenario_3_cashflow": {
+    "factures_fournisseur": 10,
+    "delai_paiement_fournisseur_jours": 30,
+    "echeance_fournisseur_jours": 3,
+    "factures_client": 15,
+    "delai_paiement_client_jours": 60,
+    "echeance_client_jours": 40
+  },
+  "scenario_4_rag": {
+    "nb_pdf": 40,
+    "types": {
+      "contrat_fournisseur": 10,
+      "procedure_entrepot": 10,
+      "bon_livraison": 10,
+      "contrat_affacturage": 10
+    },
+    "statutIndexation": "EN_ATTENTE",
+    "penalite_pourcent": 1.5,
+    "penalite_heures": 48
+  },
+  "paths": {
+    "csv": "output/csv",
+    "sql": "output/sql",
+    "pdfs": "output/pdfs",
+    "docs": "docs"
+  }
+}
